@@ -480,7 +480,11 @@
     [data-theme="dark"] .nav-links.open { background: #0B0F1A; border-bottom-color: var(--gray-200); }
     [data-theme="dark"] .nav-links.open a { color: var(--gray-700); border-bottom-color: var(--gray-200); white-space: nowrap; }
     [data-theme="dark"] .nav-links.open a:hover, [data-theme="dark"] .nav-links.open a:active { background: rgba(99,102,241,.12); color: var(--blue); }
-  </style>
+  
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
+</style>
 
   <script type="application/ld+json">
 {
@@ -593,8 +597,8 @@
 
         <div class="platform-pills">
           <span class="platform-pill baidu">🔵 百度PPC</span>
-          <span class="platform-pill ppc">🖱️ CPCモデル</span>
-          <span class="platform-pill search">🔍 リスティング広告</span>
+          <span class="platform-pill ppc"><img class="bpp-icon" src="/assets/icons/mouse.svg" alt="" aria-hidden="true"> CPCモデル</span>
+          <span class="platform-pill search"><img class="bpp-icon" src="/assets/icons/search.svg" alt="" aria-hidden="true"> リスティング広告</span>
         </div>
 
         <div class="stats-grid">
@@ -620,7 +624,7 @@
           </div>
         </div>
 
-        <h2>🎯 品質スコアとは？</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/target.svg" alt="" aria-hidden="true"> 品質スコアとは？</h2>
 
         <p>品質スコアは、キーワード、広告文、ランディングページが広告を表示されるユーザーにとってどの程度関連性が高いかを百度が評価したものです。「この広告はユーザーに適切に提供されているか？」という質問に対する百度の答えと考えてください。</p>
 
@@ -630,7 +634,7 @@
           品質スコアは単なる表示用の指標ではありません。広告の掲載位置とコストに直接影響します。高いQSは、より低い価格でより良い掲載位置を意味します。キャンペーン効率を向上させる最も効果的なレバーです。
         </blockquote>
 
-        <h3>📋 品質スコアを決定する要素</h3>
+        <h3><img class="bpp-icon" src="/assets/icons/clipboard-list.svg" alt="" aria-hidden="true"> 品質スコアを決定する要素</h3>
 
         <p>百度の品質スコアは4つの要素に基づいています：</p>
 
@@ -647,14 +651,14 @@
         </table>
 
         <div class="callout callout-tip">
-          <span class="callout-icon">💡</span>
+          <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/lightbulb.svg" alt="" aria-hidden="true"></span>
           <div>
             <strong>ヒント：</strong> 品質スコアが低いキーワードを放置しないでください。すべてのキーワードがアカウントの総合パフォーマンススコアに貢献しています。パフォーマンスの低いキーワードを最適化すると、アカウント全体の評価が向上し、好調なキーワードのパフォーマンスも引き上げられます。
           </div>
         </div>
 
         <div class="visual-gauge">
-          <h4>📊 品質スコアスケール：スコアがコストに与える影響</h4>
+          <h4><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"> 品質スコアスケール：スコアがコストに与える影響</h4>
           <div class="gauge-bar">
             <div class="gauge-seg low">1</div>
             <div class="gauge-seg low">2</div>
@@ -667,24 +671,24 @@
             <div class="gauge-seg top">9</div>
             <div class="gauge-seg top">10</div>
           </div>
-          <div class="gauge-labels"><span>⚠️ 低 — 高CPC</span><span>⚡ 良好 — 中程度CPC</span><span>🏆 優秀 — 最低CPC</span></div>
+          <div class="gauge-labels"><span><img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"> 低 — 高CPC</span><span><img class="bpp-icon" src="/assets/icons/zap.svg" alt="" aria-hidden="true"> 良好 — 中程度CPC</span><span><img class="bpp-icon" src="/assets/icons/trophy.svg" alt="" aria-hidden="true"> 優秀 — 最低CPC</span></div>
         </div>
 
-        <h3>⚡ 品質スコアを改善する方法</h3>
+        <h3><img class="bpp-icon" src="/assets/icons/zap.svg" alt="" aria-hidden="true"> 品質スコアを改善する方法</h3>
 
         <div class="tip-cards">
           <div class="tip-card">
-            <div class="tip-icon">✍️</div>
+            <div class="tip-icon"><img class="bpp-icon" src="/assets/icons/pen-line.svg" alt="" aria-hidden="true"></div>
             <h4>関連性の高い広告文を作成</h4>
             <p>ターゲットキーワードをタイトルと説明文に含めます。広告はユーザーの検索意図に直接応える必要があります。</p>
           </div>
           <div class="tip-card">
-            <div class="tip-icon">📂</div>
+            <div class="tip-icon"><img class="bpp-icon" src="/assets/icons/folder-open.svg" alt="" aria-hidden="true"></div>
             <h4>キーワードをテーマ別にグループ化</h4>
             <p>無関係なキーワードを50個も1つの広告グループに入れないでください。各グループは共通の検索意図を持つべきです。</p>
           </div>
           <div class="tip-card">
-            <div class="tip-icon">🌐</div>
+            <div class="tip-icon"><img class="bpp-icon" src="/assets/icons/globe.svg" alt="" aria-hidden="true"></div>
             <h4>ランディングページを最適化</h4>
             <p>ランディングページは広告の約束を果たす必要があります。広告文とページ内容の不一致は、QSを最も早く下げる要因です。</p>
           </div>
@@ -696,13 +700,13 @@
         </div>
 
         <div class="callout callout-insight">
-          <span class="callout-icon">💡</span>
+          <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/lightbulb.svg" alt="" aria-hidden="true"></span>
           <div>
             <strong>QSの影響：</strong> 同じキーワードに同じ金額を入札している2人の広告主が、全く異なるCPCを支払う可能性があります。QS 10の広告主はクリック単価<strong>¥2.50</strong>、QS 5の広告主は<strong>¥5.00</strong>を支払うかもしれません。これは品質スコアだけで2倍の差が生まれます。QS最適化に時間を投資することは、百度PPC管理で最もROIが高い活動です。
           </div>
         </div>
 
-        <h2>📊 ランキング（広告掲載位置）とは？</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"> ランキング（広告掲載位置）とは？</h2>
 
         <p>ランキングは、リスティング広告の中で広告がどこに表示されるかを指します。以前、百度は検索結果ページの左側（上位5枠）と右側の両方に広告を表示していました。2016年半ば以降、百度は右側の広告枠をすべて削除しました。現在、すべての有料検索結果は左側に表示され、広告枠の数は制限されています。</p>
 
@@ -726,12 +730,12 @@
 
         <p>より良いランキングは、検索ユーザーからの注目を集めます。ユーザーは自然に上から下へスキャンするため、1位の位置は通常最も高いCTRを獲得し、それがさらに高い品質スコアへとフィードバックされ、好循環を生み出します。</p>
 
-        <h2>💰 入札価格とは？</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/coins.svg" alt="" aria-hidden="true"> 入札価格とは？</h2>
 
         <p>入札価格は、広告の1回のクリックに対して支払う意思のある最大金額です。これは上限であり、実際に支払う金額ではありません。</p>
 
         <div class="callout callout-warning">
-          <span class="callout-icon">⚠️</span>
+          <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"></span>
           <div>
             <strong>重要な区別：</strong> 入札価格は実際のCPCではありません。承認する最大入札と考えてください。実際のCPCはオークションを通じて動的に計算され、常に入札額以下になります。
           </div>
@@ -739,7 +743,7 @@
 
         <p>入札はランキングに影響するいくつかの要素の一つですが、唯一の要素ではありません。低い入札でも高い品質スコアがあれば、高い入札で低い品質スコアの広告を上回ることができます。これが、単に入札を上げるよりも品質スコアを最適化する方が費用対効果が高い理由です。</p>
 
-        <h2>💲 CPC（クリック単価）とは？</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/dollar-sign.svg" alt="" aria-hidden="true"> CPC（クリック単価）とは？</h2>
 
         <p>CPCは、ユーザーが広告をクリックしたときに実際に支払う価格です。設定する固定金額である入札とは異なり、CPCは検索の瞬間のリアルタイムのオークション条件に基づいて動的に計算される数値です。</p>
 
@@ -761,13 +765,13 @@
         <p>つまり、CPCは自分の品質スコアだけでなく、競合他社の入札や品質スコアなど、自分ではコントロールできない要素にも依存します。競争環境が変化するため、同じキーワードでも時間によって異なるCPCになる可能性があります。</p>
 
         <div class="callout callout-insight">
-          <span class="callout-icon">🔬</span>
+          <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/microscope.svg" alt="" aria-hidden="true"></span>
           <div>
             <strong>洞察：</strong> CPCは動的な指標です。競合他社が入札を上げたり品質スコアを改善したりすると、あなたが何も変更していなくてもCPCが上昇する可能性があります。定期的なアカウント監視とQS最適化はオプションではなく、コスト効率を維持するために必須です。
           </div>
         </div>
 
-        <h2>🔢 まとめ：実例で理解する</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/hash.svg" alt="" aria-hidden="true"> まとめ：実例で理解する</h2>
 
         <p>3つの用語が実際のシナリオでどのように相互作用するか見てみましょう：</p>
 
@@ -787,7 +791,7 @@
         <p>これは、単に入札を上げるよりも品質スコアを改善する方が常に良い戦略である理由を示しています。</p>
 
         <div class="takeaway-box">
-          <h3>✅ まとめ</h3>
+          <h3><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> まとめ</h3>
           <ul>
             <li><strong>品質スコア</strong> = 広告の関連性。高いQS = 低いCPC + より良い掲載位置。</li>
             <li><strong>ランキング</strong> = QS × 入札。両方の要素が同等に重要。</li>

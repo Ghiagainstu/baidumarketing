@@ -452,7 +452,11 @@
     [data-theme="dark"] .nav-links.open { background: #0B0F1A; border-bottom-color: var(--gray-200); }
     [data-theme="dark"] .nav-links.open a { color: var(--gray-700); border-bottom-color: var(--gray-200); white-space: nowrap; }
     [data-theme="dark"] .nav-links.open a:hover, [data-theme="dark"] .nav-links.open a:active { background: rgba(99,102,241,.12); color: var(--blue); }
-  </style>
+  
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
+</style>
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Baidu、コンバージョン計測の重複排除機能を追加：B2Bキャンペーンにおける正確なデータの重要性 — Baidu PPC Pro Blog" />
@@ -551,25 +555,25 @@
   <section class="article-section">
     <div class="container">
       <article class="article-content">
-      <h2>📊 重複計測の問題点</h2>
+      <h2><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"> 重複計測の問題点</h2>
 <p>BPPでよく見られるシナリオです。クライアントがBaiduで「ワンクリックチャット問い合わせ」をコンバージョン目標に設定。チャットウィジェットとリードAPIの両方で接続すれば、より確実に計測できると考えます。結果は？同じコンバージョンが2回カウントされます。 </p>
 <p>Baiduのシステム内では、実際の10件に対してoCPCは20件のコンバージョンとして認識します。実在しない指標に向けて最適化が行われ、CPAは実際の半分に見え、予算判断は水増しされたデータに基づきます。 </p>
 <p>同じコンバージョンタイプに複数のアクセス方法を使用しているキャンペーンは、すべてこのリスクに直面します。 </p>
-<h2>📊 Baiduが修正した点</h2>
+<h2><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"> Baiduが修正した点</h2>
 <p>2021年11月より、Baiduのコンバージョン計測に<strong>重複排除機能</strong>が組み込まれました。同一のコンバージョンイベントが複数のチャネルで報告された場合、システムが自動的に重複を除外します。 </p>
 <div class="stats-grid">
   <div class="stat-card">
-    <div class="stat-icon">🔍</div>
+    <div class="stat-icon"><img class="bpp-icon" src="/assets/icons/search.svg" alt="" aria-hidden="true"></div>
     <div class="stat-number">自動検出</div>
     <div class="stat-label">重複コンバージョンを自動特定</div>
   </div>
   <div class="stat-card">
-    <div class="stat-icon">📊</div>
+    <div class="stat-icon"><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"></div>
     <div class="stat-number">クリーンデータ</div>
     <div class="stat-label">実際のコンバージョン数をレポートに反映</div>
   </div>
   <div class="stat-card">
-    <div class="stat-icon">🎯</div>
+    <div class="stat-icon"><img class="bpp-icon" src="/assets/icons/target.svg" alt="" aria-hidden="true"></div>
     <div class="stat-number">賢いoCPC</div>
     <div class="stat-label">実在データに基づくアルゴリズム最適化</div>
   </div>
@@ -578,7 +582,7 @@
 <ul><li>チャットツール認証 + リードAPI で同一コンバージョン目標を計測</li>
 <li>同じページイベントで複数のトラッキングスクリプトが発火</li>
 <li>クロスプラットフォームピクセルの重複</li></ul>
-<h2>📊 キャンペーンパフォーマンスへの影響</h2>
+<h2><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"> キャンペーンパフォーマンスへの影響</h2>
 <table class="comparison-table">
   <thead>
     <tr><th>指標</th><th>重複あり</th><th>重複排除後</th></tr>
@@ -591,19 +595,19 @@
   </tbody>
 </table>
 <div class="callout callout-tip">
-  <strong>💡 実践アドバイス:</strong> 自動重複排除が導入されても、四半期に一度はコンバージョン計測の設定を監査してください。各コンバージョン目標に対して計測方法が1つだけであることを確認しましょう。冗長性は稼働率に良いですが、データ精度には悪影響です。
+  <strong><img class="bpp-icon" src="/assets/icons/lightbulb.svg" alt="" aria-hidden="true"> 実践アドバイス:</strong> 自動重複排除が導入されても、四半期に一度はコンバージョン計測の設定を監査してください。各コンバージョン目標に対して計測方法が1つだけであることを確認しましょう。冗長性は稼働率に良いですが、データ精度には悪影響です。
 </div>
-<h2>📊 海外ブランドにとっての壁</h2>
+<h2><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"> 海外ブランドにとっての壁</h2>
 <p>Baiduのコンバージョン計測エコシステムは中国国内向けです。適切な計測を設定するには、以下が必要です。 1. Baidu広告アカウント（中国の営業許可証が必要） 2. Baiduの計測SDK/APIとの技術的統合 3. Baiduのコンバージョンアトリビューションの仕組みの理解（Google Adsとは異なります） </p>
 <p>中国に現地法人を持たない海外チームにとって、ステップ1だけでも大きな課題です。つまり、クリーンなコンバージョンデータは最初から手の届かないものなのです。 </p>
-<h2>📊 BPPがクリーンなコンバージョンデータを実現する方法</h2>
+<h2><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"> BPPがクリーンなコンバージョンデータを実現する方法</h2>
 <div class="takeaway">
-  <h4>🎯 BPPのソリューション</h4>
+  <h4><img class="bpp-icon" src="/assets/icons/target.svg" alt="" aria-hidden="true"> BPPのソリューション</h4>
   <ul>
-    <ul><li>✅ 初日から正しい方法でBaiduアカウントを開設し、コンバージョン計測を設定 -- 1目標1計測方式</li>
-    <li>✅ 既存設定を監査し、データを歪める重複計測の問題を特定・修正</li>
-    <li>✅ BaiduのコンバージョンAPIと既存のCRMや分析基盤を連携</li>
-    <li>✅ 毎月、Baiduのコンバージョンデータと社内システムのデータを照合し、整合性を検証</li></ul>
+    <ul><li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 初日から正しい方法でBaiduアカウントを開設し、コンバージョン計測を設定 -- 1目標1計測方式</li>
+    <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 既存設定を監査し、データを歪める重複計測の問題を特定・修正</li>
+    <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> BaiduのコンバージョンAPIと既存のCRMや分析基盤を連携</li>
+    <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 毎月、Baiduのコンバージョンデータと社内システムのデータを照合し、整合性を検証</li></ul>
 </div>
 <div class="cta-box">
 <h2>クリーンなデータが、より賢い意思決定を導きます。BPPがあなたのBaiduコンバージョンデータを正確に保ちます。</h2>

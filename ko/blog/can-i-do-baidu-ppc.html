@@ -266,7 +266,11 @@
     html[lang="ko"] .nav-links { gap: 12px; font-size: .8rem; }
     html[lang="ko"] .nav-links a { white-space: nowrap; }
     html[lang="ko"] .nav-cta { font-size: .82rem; padding: 8px 18px; }
-  </style>
+  
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
+</style>
 
   <script type="application/ld+json">
 {
@@ -473,13 +477,13 @@
 
         <table class="prohibited-table">
           <thead>
-            <tr><th>🚫 카테고리</th><th>예시</th><th>상태</th></tr>
+            <tr><th><img class="bpp-icon" src="/assets/icons/ban.svg" alt="" aria-hidden="true"> 카테고리</th><th>예시</th><th>상태</th></tr>
           </thead>
           <tbody>
-            <tr><td><strong>도박</strong></td><td>온라인 카지노, 스포츠 베팅 사이트</td><td><span class="note-blocked">⛔ 금지</span></td></tr>
-            <tr><td><strong>복권</strong></td><td>복권 판매, 예측 서비스</td><td><span class="note-blocked">⛔ 금지</span></td></tr>
-            <tr><td><strong>불법 물품</strong></td><td>위조 상품, 불법 서비스</td><td><span class="note-blocked">⛔ 무관용</span></td></tr>
-            <tr><td><strong>규제 업종</strong></td><td>의료, 금융, 교육(특수 라이선스 필요)</td><td><span class="note-restricted">⚠️ 사례별 검토</span></td></tr>
+            <tr><td><strong>도박</strong></td><td>온라인 카지노, 스포츠 베팅 사이트</td><td><span class="note-blocked"><img class="bpp-icon" src="/assets/icons/no-entry.svg" alt="" aria-hidden="true"> 금지</span></td></tr>
+            <tr><td><strong>복권</strong></td><td>복권 판매, 예측 서비스</td><td><span class="note-blocked"><img class="bpp-icon" src="/assets/icons/no-entry.svg" alt="" aria-hidden="true"> 금지</span></td></tr>
+            <tr><td><strong>불법 물품</strong></td><td>위조 상품, 불법 서비스</td><td><span class="note-blocked"><img class="bpp-icon" src="/assets/icons/no-entry.svg" alt="" aria-hidden="true"> 무관용</span></td></tr>
+            <tr><td><strong>규제 업종</strong></td><td>의료, 금융, 교육(특수 라이선스 필요)</td><td><span class="note-restricted"><img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"> 사례별 검토</span></td></tr>
           </tbody>
         </table>
 

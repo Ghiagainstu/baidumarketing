@@ -258,7 +258,11 @@
     [data-theme="dark"] .nav-links.open a { color: var(--gray-700); border-bottom-color: var(--gray-200); white-space: nowrap; }
     [data-theme="dark"] .nav-links.open a:hover, [data-theme="dark"] .nav-links.open a:active { background: rgba(99,102,241,.12); color: var(--blue); }
     .nav-mobile-panel { display: none; }
-  </style>
+  
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
+</style>
 
   <script type="application/ld+json">
 {
@@ -357,7 +361,7 @@
 
     <p>本稿では、発表された事実と推論を分けます。根拠とする一次情報は三つです。11月12日付の新華社による大会報道、13日付で政府系の技術ポータルが伝えた二つの応用モデルの解説、そして同じ発表を扱った Pandaily の英語記事です。これらに書かれていないことは、その都度明示します。</p>
 
-    <h2>📰 11月12日に実際に発表されたこと</h2>
+    <h2><img class="bpp-icon" src="/assets/icons/newspaper.svg" alt="" aria-hidden="true"> 11月12日に実際に発表されたこと</h2>
 
     <p>新華社は「チップ・クラウド・モデル・エージェント」の四層構成に沿って発表項目を列挙しています。モデル取引基盤「詞元所」の開始、文心大模型 5.5 Flash プレビューの公開、二つの応用モデルの発表、四つのエージェントの強化、クラウド部門による 1024 カードのスーパーノード、Kunlunxin チップの製品計画です。</p>
 
@@ -365,7 +369,7 @@
 
     <p>新華社は過去一年の社内利用状況も伝えています。百度内部の日次アクティブエージェント数は平均 5000 から 3 万 7000 に、週次の有効タスク完了数は 8 万 4000 から 100 万超に増え、4300 の Workspace と 2 万超の組織 Skill が整備されたとしています。</p>
 
-    <h2>🔍 「検索向けに設計された」モデルが持つ意味</h2>
+    <h2><img class="bpp-icon" src="/assets/icons/search.svg" alt="" aria-hidden="true"> 「検索向けに設計された」モデルが持つ意味</h2>
 
     <p>政府系ポータルの記事に、捉え方を変える一文があります。文心閃電は開発当初、百度検索での利用を想定していたというものです。同記事は百度検索が音声・画像・文字の入力を扱い、情報の答えを出すだけでなく、エージェントへの接続やツールの呼び出しによって複雑な任務をこなす、と説明しています。</p>
 
@@ -373,7 +377,7 @@
 
     <p>ブランド側から見れば方向性は明確です。最適化の対象が「リンクの一覧」から「ツールも呼びうるシステムが組み立てる答え」へ移りつつある、という点です。ただし方向性は製品仕様ではなく、まして広告の発表ではありません。</p>
 
-    <h2>🧭 海外ブランドが読み取れること、読み取れないこと</h2>
+    <h2><img class="bpp-icon" src="/assets/icons/compass.svg" alt="" aria-hidden="true"> 海外ブランドが読み取れること、読み取れないこと</h2>
 
     <p>主要一次情報のいずれにも、広告形式・広告枠・広告価格の変更は記載されていません。検索画面の変化を扱う記事の後で最も起こりやすい誤りは、広告枠も一緒に変わったと決めつけることです。三つの記事が扱っているのはモデル、エージェント、モデル取引基盤、クラウド機器、社内の生産性であり、広告製品ではありません。</p>
 
@@ -383,7 +387,7 @@
 
     <p>ブランド可視性への示唆は仮定であり、発表された製品変更ではありません。中国の購入者が最初に目にするものが答えの層になるなら、その答えの中で引用されうることは価値を持ちます。しかしそれは方向についての仮説です。新しい広告枠が開いた、競売の仕組みが変わった、海外アカウントの審査が変わった、という主張ではありません。</p>
 
-    <h2>📊 数字を過大に読まないために</h2>
+    <h2><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"> 数字を過大に読まないために</h2>
 
     <p>報道に出る四つの数値は、混同しやすいものの、それぞれ別の対象を指しています。</p>
 
@@ -409,7 +413,7 @@
 
     <p>社内利用の数値には基準が示されている点は、販売側の数値としては評価できます。日次 5000 から 3 万 7000、週次 8 万 4000 から 100 万超は、出発点と到達点がそろっています。それでも記述しているのは百度自社の組織であり、市場全体ではありません。</p>
 
-    <h2>✅ 次の説明資料までに準備すること</h2>
+    <h2><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 次の説明資料までに準備すること</h2>
 
     <p>答えの層の比重が高まるなら、効果のある作業は地味で、未発表の広告製品を当てにしないものです。</p>
 
@@ -428,22 +432,22 @@
 </ol>
     <div class="stats-grid">
   <div class="stat-card">
-    <div class="stat-icon">🧮</div>
+    <div class="stat-icon"><img class="bpp-icon" src="/assets/icons/calculator.svg" alt="" aria-hidden="true"></div>
     <div class="stat-number">2800億</div>
     <div class="stat-label">文心 5.5 Flash の総パラメータ</div>
   </div>
   <div class="stat-card">
-    <div class="stat-icon">⚙️</div>
+    <div class="stat-icon"><img class="bpp-icon" src="/assets/icons/settings.svg" alt="" aria-hidden="true"></div>
     <div class="stat-number">140億</div>
     <div class="stat-label">トークンあたりの起動パラメータ</div>
   </div>
   <div class="stat-card">
-    <div class="stat-icon">📏</div>
+    <div class="stat-icon"><img class="bpp-icon" src="/assets/icons/measure.svg" alt="" aria-hidden="true"></div>
     <div class="stat-number">100万</div>
     <div class="stat-label">最大文脈長（トークン）</div>
   </div>
   <div class="stat-card">
-    <div class="stat-icon">📚</div>
+    <div class="stat-icon"><img class="bpp-icon" src="/assets/icons/books.svg" alt="" aria-hidden="true"></div>
     <div class="stat-number">3</div>
     <div class="stat-label">用いた主要一次情報</div>
   </div>
@@ -464,7 +468,7 @@
 
 </ul>
             <div class="takeaway-box" data-bpp-enhance="1">
-        <h4>📋 確認事項</h4>
+        <h4><img class="bpp-icon" src="/assets/icons/clipboard-list.svg" alt="" aria-hidden="true"> 確認事項</h4>
         <ul>
           <li>事実を機械が読める形にする。</li>
           <li>形容詞ではなく検証できる記述を出す。</li>

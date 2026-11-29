@@ -248,6 +248,10 @@
 .breadcrumb a { color: var(--blue); text-decoration: none; }
 .breadcrumb a:hover { text-decoration: underline; }
 
+
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
 </style>
 
   <script type="application/ld+json">
@@ -354,17 +358,17 @@
         <h2>The Timeline</h2>
         <div class="stats-grid">
           <div class="stat-card">
-            <div class="stat-icon">📢</div>
+            <div class="stat-icon"><img class="bpp-icon" src="/assets/icons/megaphone.svg" alt="" aria-hidden="true"></div>
             <div class="stat-number">May 22</div>
             <div class="stat-label">Retirement announcement published</div>
           </div>
           <div class="stat-card">
-            <div class="stat-icon">🚫</div>
+            <div class="stat-icon"><img class="bpp-icon" src="/assets/icons/ban.svg" alt="" aria-hidden="true"></div>
             <div class="stat-number">June 5</div>
             <div class="stat-label">No new/edited creative URLs</div>
           </div>
           <div class="stat-card">
-            <div class="stat-icon">🗑️</div>
+            <div class="stat-icon"><img class="bpp-icon" src="/assets/icons/trash.svg" alt="" aria-hidden="true"></div>
             <div class="stat-number">Transition Period</div>
             <div class="stat-label">Existing URLs still work; can be deleted</div>
           </div>
@@ -374,23 +378,23 @@
         <table class="comparison-table">
           <thead><tr><th>Scenario</th><th>Your Setup</th><th>Action Required</th></tr></thead>
           <tbody>
-            <tr><td><strong>1</strong></td><td>Creative URL = Ad Group URL</td><td>✅ No action needed.</td></tr>
-            <tr><td><strong>2</strong></td><td>Creative URL = Ad Group URL + tracking params</td><td>⚠️ Use <code>{creative}</code> wildcard at ad group level to track different creatives.</td></tr>
-            <tr><td><strong>3</strong></td><td>Creative URL = Ad Group URL, but same URL across all creatives</td><td>⚠️ Move the URL up to ad group level.</td></tr>
-            <tr><td><strong>4</strong></td><td>Different URLs per creative</td><td>🔧 Reorganize: one product per ad group. Set URLs at keyword or ad group level.</td></tr>
+            <tr><td><strong>1</strong></td><td>Creative URL = Ad Group URL</td><td><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> No action needed.</td></tr>
+            <tr><td><strong>2</strong></td><td>Creative URL = Ad Group URL + tracking params</td><td><img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"> Use <code>{creative}</code> wildcard at ad group level to track different creatives.</td></tr>
+            <tr><td><strong>3</strong></td><td>Creative URL = Ad Group URL, but same URL across all creatives</td><td><img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"> Move the URL up to ad group level.</td></tr>
+            <tr><td><strong>4</strong></td><td>Different URLs per creative</td><td><img class="bpp-icon" src="/assets/icons/wrench.svg" alt="" aria-hidden="true"> Reorganize: one product per ad group. Set URLs at keyword or ad group level.</td></tr>
           </tbody>
         </table>
         <div class="callout tip">
-          <strong>💡 Migration Deadline:</strong> June 5, 2025. After this date, you can no longer add or edit creative-level URLs. Existing creative URLs will still serve, but you cannot modify them — only delete. Start the migration now to avoid forced downtime.
+          <strong><img class="bpp-icon" src="/assets/icons/lightbulb.svg" alt="" aria-hidden="true"> Migration Deadline:</strong> June 5, 2025. After this date, you can no longer add or edit creative-level URLs. Existing creative URLs will still serve, but you cannot modify them — only delete. Start the migration now to avoid forced downtime.
         </div>
 
         <h2>What Happens After June 5</h2>
         <ul>
-          <li>❌ Cannot add new creative-level URLs</li>
-          <li>❌ Cannot edit existing creative-level URLs</li>
-          <li>✅ Can delete existing creative-level URLs</li>
-          <li>✅ Existing creative URLs continue to serve until deleted</li>
-          <li>✅ Ad group-level and keyword-level URLs are fully supported</li>
+          <li><img class="bpp-icon" src="/assets/icons/x.svg" alt="" aria-hidden="true"> Cannot add new creative-level URLs</li>
+          <li><img class="bpp-icon" src="/assets/icons/x.svg" alt="" aria-hidden="true"> Cannot edit existing creative-level URLs</li>
+          <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> Can delete existing creative-level URLs</li>
+          <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> Existing creative URLs continue to serve until deleted</li>
+          <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> Ad group-level and keyword-level URLs are fully supported</li>
         </ul>
 
         <h2>Practical Migration Steps</h2>
@@ -413,11 +417,11 @@
 
         <h2>How BPP Handles This</h2>
         <div class="takeaway">
-          <h4>🎯 Migration Checklist</h4>
+          <h4><img class="bpp-icon" src="/assets/icons/target.svg" alt="" aria-hidden="true"> Migration Checklist</h4>
           <ul>
-            <li>✅ Audit your account to identify which scenario applies</li>
-            <li>✅ Migrate URLs before June 5 to avoid interruption</li>
-            <li>✅ BPP handles the entire migration for managed accounts</li>
+            <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> Audit your account to identify which scenario applies</li>
+            <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> Migrate URLs before June 5 to avoid interruption</li>
+            <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> BPP handles the entire migration for managed accounts</li>
           </ul>
         </div>
         <p>If BPP manages your Baidu account, we handle platform migrations like this one — you do not need to read Chinese platform announcements or figure out migration procedures.</p>

@@ -258,7 +258,11 @@
     [data-theme="dark"] .nav-links.open a { color: var(--gray-700); border-bottom-color: var(--gray-200); white-space: nowrap; }
     [data-theme="dark"] .nav-links.open a:hover, [data-theme="dark"] .nav-links.open a:active { background: rgba(99,102,241,.12); color: var(--blue); }
     .nav-mobile-panel { display: none; }
-  </style>
+  
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
+</style>
 
   <script type="application/ld+json">
 {
@@ -353,7 +357,7 @@
   <section class="article-section">
     <div class="container">
       <article class="article-content">
-    <h2 data-bpp-enh="1">🔀 百度はワンクリック配信拡大を AIMax へ統合した</h2>
+    <h2 data-bpp-enh="1"><img class="bpp-icon" src="/assets/icons/shuffle.svg" alt="" aria-hidden="true"> 百度はワンクリック配信拡大を AIMax へ統合した</h2>
 
     <p>百度は、フィード広告で最も使われてきた手動のレバーの一つ、すなわち配信を押し上げたいときに計画へ追加予算を投じる「ワンクリック配信拡大」を、自動入札モードである AIMax の中へ統合しました。今回の変更により、<strong>手動の配信モードではワンクリック配信拡大を新たに設定できなくなります</strong>。</p>
 
@@ -363,12 +367,12 @@
 
     
     <div class="stats-grid">
-      <div class="stat-card"><div class="stat-number">10〜20%</div><div class="stat-label">💰 システムが呼び出しうる予算</div></div>
-      <div class="stat-card"><div class="stat-number">44.2%</div><div class="stat-label">📊 広告主浸透率</div></div>
-      <div class="stat-card"><div class="stat-number">6,000</div><div class="stat-label">🏢 全委託アカウント</div></div>
-      <div class="stat-card"><div class="stat-number">3</div><div class="stat-label">⚙️ 通知のアップグレード数</div></div>
+      <div class="stat-card"><div class="stat-number">10〜20%</div><div class="stat-label"><img class="bpp-icon" src="/assets/icons/coins.svg" alt="" aria-hidden="true"> システムが呼び出しうる予算</div></div>
+      <div class="stat-card"><div class="stat-number">44.2%</div><div class="stat-label"><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"> 広告主浸透率</div></div>
+      <div class="stat-card"><div class="stat-number">6,000</div><div class="stat-label"><img class="bpp-icon" src="/assets/icons/building.svg" alt="" aria-hidden="true"> 全委託アカウント</div></div>
+      <div class="stat-card"><div class="stat-number">3</div><div class="stat-label"><img class="bpp-icon" src="/assets/icons/settings.svg" alt="" aria-hidden="true"> 通知のアップグレード数</div></div>
     </div>
-<h2 data-bpp-enh="1">📋 この通知は何を変え、どこに適用されるか</h2>
+<h2 data-bpp-enh="1"><img class="bpp-icon" src="/assets/icons/clipboard-list.svg" alt="" aria-hidden="true"> この通知は何を変え、どこに適用されるか</h2>
 
     <p>文書は三つの機能アップグレードを示し、<strong>いずれもフィード広告の AIMax モードに作用する</strong>と明記しています。</p>
 
@@ -380,7 +384,7 @@
 
     <p>読み進める前に押さえるべき境界が一つあります。<strong>この通知が扱うのはフィード広告です。</strong> AIMax という製品は検索とフィードの両方にまたがりますが、ここで述べられている三つの変更はフィード側です。本文書は検索側の入札の仕組みを変えません。</p>
 
-    <h2 data-bpp-enh="1">🎛️ ワンクリック配信拡大は AIMax の中にしか存在しなくなった</h2>
+    <h2 data-bpp-enh="1"><img class="bpp-icon" src="/assets/icons/sliders.svg" alt="" aria-hidden="true"> ワンクリック配信拡大は AIMax の中にしか存在しなくなった</h2>
 
     <p>「新規設定できなくなる」が何を意味するかは正確に押さえる価値があります。どちらにも読み過ごせます。</p>
 
@@ -390,7 +394,7 @@
 
     <p>実務上の問いは、いま自社アカウントの何割の計画が手動モードのワンクリック配信拡大に依存しているかです。それらは動き続け、そして<strong>動かなくなるまで</strong>動き続けます。棚卸しをしていないアカウントは、<strong>終わりが告知され、日付が告知されていない</strong>仕組みに依存していることになります。</p>
 
-    <h2 data-bpp-enh="1">💰 10〜20%、そしてそれを有効にする既定値</h2>
+    <h2 data-bpp-enh="1"><img class="bpp-icon" src="/assets/icons/coins.svg" alt="" aria-hidden="true"> 10〜20%、そしてそれを有効にする既定値</h2>
 
     <p>ここは二度読むべき条項であり、二つの層を分ける必要があります。</p>
 
@@ -405,8 +409,8 @@
     <p>通知はカスタムモードも用意しています。即時反映、配信時間帯の予約、週次の繰り返しを対象とし、条件は運用者が設定します。<strong>プロジェクト階層は自動が既定、プラン階層はオフが既定</strong>です。</p>
 
     
-    <div class="callout callout-warning"><strong>⚠️ 既定値は二つあり、安心できるのは片方だけです</strong><p>スマート配信拡大はプロジェクト階層で既定オフなので、誰かがオンにしない限り課金は発生しません。しかしその下のモードの既定は自動で、自動モードこそがプロジェクト予算の 10〜20% を呼び出すとシステムが決める場所です。モードを確認せずに試しにオンにすることは、手動ではなく自動の予算呼び出しを選ぶことになります。</p></div>
-<h2 data-bpp-enh="1">🖼️ 素材衍生はスイッチになった。切るのには代償がある</h2>
+    <div class="callout callout-warning"><strong><img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"> 既定値は二つあり、安心できるのは片方だけです</strong><p>スマート配信拡大はプロジェクト階層で既定オフなので、誰かがオンにしない限り課金は発生しません。しかしその下のモードの既定は自動で、自動モードこそがプロジェクト予算の 10〜20% を呼び出すとシステムが決める場所です。モードを確認せずに試しにオンにすることは、手動ではなく自動の予算呼び出しを選ぶことになります。</p></div>
+<h2 data-bpp-enh="1"><img class="bpp-icon" src="/assets/icons/image.svg" alt="" aria-hidden="true"> 素材衍生はスイッチになった。切るのには代償がある</h2>
 
     <p>派生生成のスイッチは、不快な驚きを生みやすい変更です。<strong>二つの方向が対称ではない</strong>からです。</p>
 
@@ -418,7 +422,7 @@
 
     <p>除外が二つ示されています。「コピーのみ・派生なし」リスト内のアカウントと<strong>金融業界</strong>のアカウントは、AIMax を有効にしたとき<strong>派生スイッチが既定でオフ</strong>になります。より保守的な設定が既定になる、という扱いです。</p>
 
-    <h2 data-bpp-enh="1">🎯 海外ブランドのアカウントで何が変わるか</h2>
+    <h2 data-bpp-enh="1"><img class="bpp-icon" src="/assets/icons/target.svg" alt="" aria-hidden="true"> 海外ブランドのアカウントで何が変わるか</h2>
 
     <p>三つの調整を、効いてくる順に挙げます。</p>
 
@@ -430,7 +434,7 @@
 
     <p>特別な話ではありません。プラットフォームが既定の経路を自動化へ寄せていく中で、アカウントの制御を保つという、ごく普通の作業です。</p>
 
-    <h2 data-bpp-enh="1">🏢 Baidu PPC Pro の役割</h2>
+    <h2 data-bpp-enh="1"><img class="bpp-icon" src="/assets/icons/building.svg" alt="" aria-hidden="true"> Baidu PPC Pro の役割</h2>
 
     <p>この中国側には4つの前提があり、製品通知によってそのどれも変わりません。</p>
 
@@ -442,7 +446,7 @@
 
     <p><strong>検索に答えるランディングページ。</strong> 利用者が直前に打ち込んだ比較を解消する中国語ページです。翻訳と分かるページへの流入は、すでに支払い済みで失われた流入です。</p>
 
-    <h2 data-bpp-enh="1">📅 追うべきこと、出典について</h2>
+    <h2 data-bpp-enh="1"><img class="bpp-icon" src="/assets/icons/calendar.svg" alt="" aria-hidden="true"> 追うべきこと、出典について</h2>
 
     <p>未解決の点を決着させる材料は4つです。</p>
 

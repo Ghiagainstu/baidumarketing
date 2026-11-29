@@ -458,7 +458,11 @@
     [data-theme="dark"] .nav-links.open { background: #0B0F1A; border-bottom-color: var(--gray-200); }
     [data-theme="dark"] .nav-links.open a { color: var(--gray-700); border-bottom-color: var(--gray-200); white-space: nowrap; }
     [data-theme="dark"] .nav-links.open a:hover, [data-theme="dark"] .nav-links.open a:active { background: rgba(99,102,241,.12); color: var(--blue); }
-  </style>
+  
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
+</style>
 
   <script type="application/ld+json">
 {
@@ -576,7 +580,7 @@
         </table>
 
         <div class="callout callout-warning">
-          <strong>⚠️ 重要なルール:</strong> ユーザーの検索語がマーケティングポイントと一致する場合、検索語に否定キーワードが含まれていても、否定キーワードは広告をブロックしない。マーケティングポイントが常に優先される。
+          <strong><img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"> 重要なルール:</strong> ユーザーの検索語がマーケティングポイントと一致する場合、検索語に否定キーワードが含まれていても、否定キーワードは広告をブロックしない。マーケティングポイントが常に優先される。
         </div>
 
         <h2>「衝突否定キーワード」とは？</h2>
@@ -605,17 +609,17 @@
         <h2>パフォーマンスへの影響</h2>
         <div class="stats-grid">
           <div class="stat-card">
-            <div class="stat-icon">🎯</div>
+            <div class="stat-icon"><img class="bpp-icon" src="/assets/icons/target.svg" alt="" aria-hidden="true"></div>
             <div class="stat-number">優先度</div>
             <div class="stat-label">マーケティングポイント > 否定キーワード</div>
           </div>
           <div class="stat-card">
-            <div class="stat-icon">⚠️</div>
+            <div class="stat-icon"><img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"></div>
             <div class="stat-number">衝突</div>
             <div class="stat-label">アカウント内の不活性</div>
           </div>
           <div class="stat-card">
-            <div class="stat-icon">📊</div>
+            <div class="stat-icon"><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"></div>
             <div class="stat-number">枠</div>
             <div class="stat-label">否定キーワード制限に適用</div>
           </div>
@@ -629,13 +633,13 @@
 
         <h2>BPP推奨</h2>
         <div class="takeaway">
-          <h4>🎯 最適化チェックリスト</h4>
+          <h4><img class="bpp-icon" src="/assets/icons/target.svg" alt="" aria-hidden="true"> 最適化チェックリスト</h4>
           <ul>
-            <li>✅ 月次で衝突キーワードスキャンを実行</li>
-            <li>✅ 全衝突否定キーワードを削除——機能していない</li>
-            <li>✅ 否定キーワードを通すためにマーケティングポイントを削除しない</li>
-            <li>✅ 否定キーワードリストは最小限に。過剰なブロックはAIのリーチを制限</li>
-            <li>✅ プラットフォームのAIターゲティングを信頼——データが増えるほど精度が向上</li>
+            <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 月次で衝突キーワードスキャンを実行</li>
+            <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 全衝突否定キーワードを削除——機能していない</li>
+            <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 否定キーワードを通すためにマーケティングポイントを削除しない</li>
+            <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 否定キーワードリストは最小限に。過剰なブロックはAIのリーチを制限</li>
+            <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> プラットフォームのAIターゲティングを信頼——データが増えるほど精度が向上</li>
           </ul>
         </div>
 

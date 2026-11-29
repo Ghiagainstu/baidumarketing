@@ -258,7 +258,11 @@
     [data-theme="dark"] .nav-links.open a { color: var(--gray-700); border-bottom-color: var(--gray-200); white-space: nowrap; }
     [data-theme="dark"] .nav-links.open a:hover, [data-theme="dark"] .nav-links.open a:active { background: rgba(99,102,241,.12); color: var(--blue); }
     .nav-mobile-panel { display: none; }
-  </style>
+  
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
+</style>
 
   <script type="application/ld+json">
 {
@@ -399,7 +403,7 @@
       </ul>
 
     <div class="callout callout-tip">
-    <span class="callout-icon">💡</span>
+    <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/lightbulb.svg" alt="" aria-hidden="true"></span>
     <div><p>関心カテゴリには、資産運用、不動産、旅行、自動車、教育、健康、美容、ファッション、ゲーム、飲食、ビジネスサービス、家電などが含まれます。商品が特定の関心バケットに適合する場合、それを主要なターゲティングフィルターとして使用してください。</p></div>
     </div>
 
@@ -416,7 +420,7 @@
       </ul>
 
     <div class="callout callout-tip">
-    <span class="callout-icon">✅</span>
+    <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"></span>
     <div><strong>プロのヒント</strong><p>検索履歴ターゲティングは、百度で最も活用されていない機能の一つです。ほとんどの広告主はキーワードマッチのみに依存していますが、すでに関連用語を検索したユーザーをターゲットにすることで、キーワードのみの入札では得られない意図面での優位性が生まれます。</p></div>
     </div>
 
@@ -426,11 +430,11 @@
 
     <div class="stats-grid">
     <div class="stat-card">
-    <div class="stat-number">📱 オフィス・日常</div>
+    <div class="stat-number"><img class="bpp-icon" src="/assets/icons/smartphone.svg" alt="" aria-hidden="true"> オフィス・日常</div>
     <div class="stat-label">効率化オフィス / 教育・研修 / 旅行・ナビ / 資産運用 / オンラインショッピング / 美容ケア / 医療健康 / ソーシャルコミュニケーション / ニュース・読書</div>
     </div>
     <div class="stat-card">
-    <div class="stat-number">🎮 ゲームカテゴリ</div>
+    <div class="stat-number"><img class="bpp-icon" src="/assets/icons/gamepad.svg" alt="" aria-hidden="true"> ゲームカテゴリ</div>
     <div class="stat-label">カジュアルパズル / スポーツ競技 / アクションシューティング / チェス・ボード / RPG / ストラテジー / レーシング / 栄養・フィットネス / コスプレ・着せ替え / その他</div>
     </div>
     </div>
@@ -451,7 +455,7 @@
     </table>
 
     <div class="callout callout-warning">
-    <span class="callout-icon">⚠️</span>
+    <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"></span>
     <div><strong>重要</strong><p>IDターゲティングには、このデータをすでに保有している必要があります。既存顧客のユーザーIDや電話番号を収集していない場合は、まず属性ターゲティングと行動ターゲティングから始め、データが蓄積されるにつれてIDターゲティングへと段階的に移行してください。</p></div>
     </div>
 

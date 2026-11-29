@@ -245,7 +245,11 @@
     [data-theme="dark"] .nav-links.open a { color: var(--gray-700); border-bottom-color: var(--gray-200); white-space: nowrap; }
     [data-theme="dark"] .nav-links.open a:hover, [data-theme="dark"] .nav-links.open a:active { background: rgba(99,102,241,.12); color: var(--blue); }
     .nav-mobile-panel { display: none; }
-  </style>
+  
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
+</style>
 
   <script type="application/ld+json">
 {
@@ -386,7 +390,7 @@
     <h2>Why This Matters More for International Brands Than Local Ones</h2>
 
     <div class="callout callout-insight">
-      <span class="callout-icon">💡</span>
+      <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/lightbulb.svg" alt="" aria-hidden="true"></span>
       <div><strong>The time zone problem is real.</strong> A B2B inquiry from Guangzhou at 3 PM local time arrives at 3 AM in New York. Without human handoff, either the AI gives a generic answer (and the lead goes cold) or the inquiry sits unanswered until your team wakes up (and the lead contacts someone else).</div>
     </div>
 
@@ -479,7 +483,7 @@
     <h2>The Catch: You Still Need Chinese</h2>
 
     <div class="callout callout-warning">
-      <span class="callout-icon">⚠️</span>
+      <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"></span>
       <div><strong>The Merchant Agent operates entirely in Chinese.</strong> Your human handoff team — whoever receives those escalated conversations — needs Chinese language capability. The AI handles the initial filtering, but the human still needs to close the deal in Chinese.</div>
     </div>
 

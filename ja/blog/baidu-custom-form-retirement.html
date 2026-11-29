@@ -195,6 +195,10 @@ footer { background: #1F2937; color: #D1D5DB; padding: 56px 0 24px; }
 .related-card h4 { font-size: .95rem; font-weight: 600; color: #111827; margin: 8px 0; line-height: 1.4; }
 .related-card p { font-size: .8rem; color: #6B7280; line-height: 1.5; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 @media (max-width: 768px) { .related-grid { grid-template-columns: 1fr; } }
+
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
 </style>
 
   <script type="application/ld+json">
@@ -316,7 +320,7 @@ footer { background: #1F2937; color: #D1D5DB; padding: 56px 0 24px; }
       <p>Baiduは定期的に、パフォーマンスの低い旧式のクリエイティブコンポーネントを廃止している。今回の対象は、2024年7月に段階的に廃止されるカスタムフォーム（自定义表单）クリエイティブコンポーネントだ。</p>
       <p>大多数の広告主にとって、これは問題にならない——これらのコンポーネントはコンバージョン率が低く、ユーザー体験を損なっていた。ただし使用していた場合は、以下が対応だ。</p>
 
-      <h2>📋 廃止対象</h2>
+      <h2><img class="bpp-icon" src="/assets/icons/clipboard-list.svg" alt="" aria-hidden="true"> 廃止対象</h2>
       <p>カスタムフォームクリエイティブコンポーネントは、広告主が検索広告内に直接フォームを埋め込める機能。ユーザーはBaidu検索結果ページを離れずに入力・送信できた。</p>
       <p>Baiduの判断：</p>
       <ul>
@@ -325,23 +329,23 @@ footer { background: #1F2937; color: #D1D5DB; padding: 56px 0 24px; }
         <li>他のクリエイティブタイプと比べてパフォーマンスが低い</li>
       </ul>
 
-      <h2>📅 廃止スケジュール</h2>
+      <h2><img class="bpp-icon" src="/assets/icons/calendar.svg" alt="" aria-hidden="true"> 廃止スケジュール</h2>
       <div class="callout callout-tip">
-        <strong>⚠️ 重要日程</strong><br>
+        <strong><img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"> 重要日程</strong><br>
         <strong>2024年7月26日</strong>: カスタムフォーム・フォームコンポーネントの新規作成を停止<br>
         <strong>2024年7月31日</strong>: 既存のカスタムフォーム表示を停止。管理ポータル閉鎖。
       </div>
 
-      <h2>📊 廃止の対象範囲</h2>
+      <h2><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"> 廃止の対象範囲</h2>
       <table class="comparison-table">
         <thead><tr><th>コンポーネント</th><th>新規作成</th><th>既存表示</th><th>データレポート</th></tr></thead>
         <tbody>
-          <tr><td><strong>カスタムフォーム (自定义表单)</strong></td><td>❌ 7月26日停止</td><td>❌ 7月31日停止</td><td>✅ 27ヶ月保持</td></tr>
-          <tr><td><strong>フォーム (表单)</strong></td><td>❌ 7月26日停止</td><td>既に停止中</td><td>✅ 27ヶ月保持</td></tr>
+          <tr><td><strong>カスタムフォーム (自定义表单)</strong></td><td><img class="bpp-icon" src="/assets/icons/x.svg" alt="" aria-hidden="true"> 7月26日停止</td><td><img class="bpp-icon" src="/assets/icons/x.svg" alt="" aria-hidden="true"> 7月31日停止</td><td><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 27ヶ月保持</td></tr>
+          <tr><td><strong>フォーム (表单)</strong></td><td><img class="bpp-icon" src="/assets/icons/x.svg" alt="" aria-hidden="true"> 7月26日停止</td><td>既に停止中</td><td><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 27ヶ月保持</td></tr>
         </tbody>
       </table>
 
-      <h2>🤔 影響を受けるか？</h2>
+      <h2><img class="bpp-icon" src="/assets/icons/thought-bubble.svg" alt="" aria-hidden="true"> 影響を受けるか？</h2>
       <p><strong>おそらく受けない。</strong> 今回の廃止は以下に限定：</p>
       <ul>
         <li>「カスタムフォーム」クリエイティブコンポーネントタイプ</li>
@@ -356,9 +360,9 @@ footer { background: #1F2937; color: #D1D5DB; padding: 56px 0 24px; }
       </ul>
       <p>大多数の広告主は対応不要。</p>
 
-      <h2>✅ カスタムフォームを使用していた場合</h2>
+      <h2><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> カスタムフォームを使用していた場合</h2>
       <div class="takeaway-box">
-        <h4>🎯 対応チェックリスト</h4>
+        <h4><img class="bpp-icon" src="/assets/icons/target.svg" alt="" aria-hidden="true"> 対応チェックリスト</h4>
         <ul>
           <li>アクティブなカスタムフォームがあるか確認（多くの広告主にはない）</li>
           <li>ある場合、7月31日までに履歴データをエクスポート</li>
@@ -367,7 +371,7 @@ footer { background: #1F2937; color: #D1D5DB; padding: 56px 0 24px; }
         </ul>
       </div>
 
-      <h2>💡 なぜ好材料なのか</h2>
+      <h2><img class="bpp-icon" src="/assets/icons/lightbulb.svg" alt="" aria-hidden="true"> なぜ好材料なのか</h2>
       <p>このようなコンポーネント廃止はプラットフォーム健全性のシグナル。Baiduは低パフォーマンスの広告フォーマットを積極的に削除し、以下を改善している：</p>
       <ol>
         <li><strong>検索結果ページのユーザー体験</strong></li>
@@ -376,16 +380,16 @@ footer { background: #1F2937; color: #D1D5DB; padding: 56px 0 24px; }
       </ol>
       <p>整理整頓しないプラットフォームは停滞する。この廃止はBaiduが広告エコシステムを積極的に管理している証拠。</p>
 
-      <h2>🌏 海外広告主への意味</h2>
+      <h2><img class="bpp-icon" src="/assets/icons/earth.svg" alt="" aria-hidden="true"> 海外広告主への意味</h2>
       <p>海外ブランドにとって、こうしたプラットフォーム変更は見落とされがち。1%のアカウントに影響するコンポーネント廃止の中国語発表を読まないのが普通だ。</p>
       <p>しかしカスタムフォームに依存していた場合——中国語LPの構築が複雑に感じられたからかもしれない——この廃止は、適切なLP構築が必要になることを意味する。</p>
 
-      <h2>🤝 BPPの対応</h2>
+      <h2><img class="bpp-icon" src="/assets/icons/handshake.svg" alt="" aria-hidden="true"> BPPの対応</h2>
       <p>BPP管理アカウントは既にLPフォームを使用しており、広告内フォームコンポーネントは使用していない。この廃止は当社クライアントにゼロ影響。</p>
       <p>自身でBaidu広告を運用し、中国語LP構築を避けるためにカスタムフォームに依存していた場合——今がLP構築のタイミング。または当社に相談を。</p>
 
       <div class="cta-box">
-        <h3>🚀 BPPチームに問い合わせる</h3>
+        <h3><img class="bpp-icon" src="/assets/icons/rocket.svg" alt="" aria-hidden="true"> BPPチームに問い合わせる</h3>
         <p>国際ブランドのBaidu広告運用を代行します。ビジネスに集中できます。</p>
         <a href="/ja/contact" class="cta-btn">BPPチームに問い合わせる →</a>
       </div>

@@ -266,7 +266,11 @@
     html[lang="ko"] .nav-links { gap: 12px; font-size: .8rem; }
     html[lang="ko"] .nav-links a { white-space: nowrap; }
     html[lang="ko"] .nav-cta { font-size: .82rem; padding: 8px 18px; }
-  </style>
+  
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
+</style>
 
   <script type="application/ld+json">
 {
@@ -374,19 +378,19 @@
 
         <div class="platforms-grid">
           <div class="platform-card">
-            <div class="icon">🔍</div>
+            <div class="icon"><img class="bpp-icon" src="/assets/icons/search.svg" alt="" aria-hidden="true"></div>
             <div class="name">바이두 앱</div>
             <div class="metric">708M</div>
             <div class="desc">월간 활성 사용자(MAU)</div>
           </div>
           <div class="platform-card">
-            <div class="icon">📰</div>
+            <div class="icon"><img class="bpp-icon" src="/assets/icons/newspaper.svg" alt="" aria-hidden="true"></div>
             <div class="name">바이두 피드</div>
             <div class="metric">15B+</div>
             <div class="desc">일일 배포 횟수</div>
           </div>
           <div class="platform-card">
-            <div class="icon">🗺️</div>
+            <div class="icon"><img class="bpp-icon" src="/assets/icons/map.svg" alt="" aria-hidden="true"></div>
             <div class="name">바이두 맵</div>
             <div class="metric">3.4B</div>
             <div class="desc">전 세계 POI(장소) 커버리지</div>

@@ -422,6 +422,10 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
 .level-check-item strong { color: var(--gray-800); min-width: 100px; }
 .level-check-item::before { content: '✓'; width: 20px; height: 20px; border-radius: 50%; background: #D1FAE5; color: #059669; font-size: .7rem; font-weight: 800; display: grid; place-items: center; flex-shrink: 0; }
 [data-theme="dark"] .level-check-item { background: var(--gray-100); border-color: var(--gray-200); }
+
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
 </style>
 
   <script type="application/ld+json">
@@ -550,22 +554,22 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
           </div>
         </div>
 
-        <h2>📋 Quick Reference: All 5 Account Statuses</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/clipboard-list.svg" alt="" aria-hidden="true"> Quick Reference: All 5 Account Statuses</h2>
 
         <table class="comparison-table">
           <thead>
             <tr><th>Status</th><th>Can Ads Serve?</th><th>Action Required</th></tr>
           </thead>
           <tbody>
-            <tr><td><span class="status-badge badge-pending">The funds have not arrived</span></td><td><span class="serve-no">❌ No</span></td><td>Complete payment and wait for confirmation</td></tr>
-            <tr><td><span class="status-badge badge-warning">Zero balance</span></td><td><span class="serve-no">❌ No</span></td><td>Top up the account immediately</td></tr>
-            <tr><td><span class="status-badge badge-info">Under review</span></td><td><span class="serve-no">❌ No</span></td><td>Wait for Baidu to complete verification</td></tr>
-            <tr><td><span class="status-badge badge-success">Activate</span></td><td><span class="serve-yes">✅ Yes</span><br><small>(if campaigns are also active)</small></td><td>Check campaign and ad group levels</td></tr>
-            <tr><td><span class="status-badge badge-danger">Rejected</span></td><td><span class="serve-no">❌ No</span></td><td>Fix compliance issues and resubmit</td></tr>
+            <tr><td><span class="status-badge badge-pending">The funds have not arrived</span></td><td><span class="serve-no"><img class="bpp-icon" src="/assets/icons/x.svg" alt="" aria-hidden="true"> No</span></td><td>Complete payment and wait for confirmation</td></tr>
+            <tr><td><span class="status-badge badge-warning">Zero balance</span></td><td><span class="serve-no"><img class="bpp-icon" src="/assets/icons/x.svg" alt="" aria-hidden="true"> No</span></td><td>Top up the account immediately</td></tr>
+            <tr><td><span class="status-badge badge-info">Under review</span></td><td><span class="serve-no"><img class="bpp-icon" src="/assets/icons/x.svg" alt="" aria-hidden="true"> No</span></td><td>Wait for Baidu to complete verification</td></tr>
+            <tr><td><span class="status-badge badge-success">Activate</span></td><td><span class="serve-yes"><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> Yes</span><br><small>(if campaigns are also active)</small></td><td>Check campaign and ad group levels</td></tr>
+            <tr><td><span class="status-badge badge-danger">Rejected</span></td><td><span class="serve-no"><img class="bpp-icon" src="/assets/icons/x.svg" alt="" aria-hidden="true"> No</span></td><td>Fix compliance issues and resubmit</td></tr>
           </tbody>
         </table>
 
-        <h2>💰 1. The Funds Have Not Arrived</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/coins.svg" alt="" aria-hidden="true"> 1. The Funds Have Not Arrived</h2>
 
         <div class="status-card">
           <span class="status-badge badge-pending">Pending</span>
@@ -598,7 +602,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
         <h3>How long does this status last?</h3>
         <p>Typically 1-3 business days after Baidu receives your payment. Once payment is confirmed, the system automatically begins identity verification and moves the account to "Under review".</p>
 
-        <h2>⚠️ 2. Zero Balance</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"> 2. Zero Balance</h2>
 
         <div class="status-card">
           <span class="status-badge badge-warning">Warning</span>
@@ -627,7 +631,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
         <h3>How long does this status last?</h3>
         <p>Until you top up. Ads resume serving within hours after your new payment is confirmed and the account has sufficient balance.</p>
 
-        <h2>🔍 3. Under Review</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/search.svg" alt="" aria-hidden="true"> 3. Under Review</h2>
 
         <div class="status-card">
           <span class="status-badge badge-info">In Progress</span>
@@ -658,7 +662,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
         <h3>How long does this status last?</h3>
         <p>Typically 1-3 business days for standard reviews. Regulated industries may take 5-7 business days. You will receive a system notification once the review is complete.</p>
 
-        <h2>✅ 4. Activate</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 4. Activate</h2>
 
         <div class="status-card">
           <span class="status-badge badge-success">Active</span>
@@ -690,7 +694,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
         <h3>How long does this status last?</h3>
         <p>Indefinitely, as long as you maintain a positive balance, comply with Baidu policies, and do not let your campaigns pause due to budget exhaustion.</p>
 
-        <h2>❌ 5. Rejected</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/x.svg" alt="" aria-hidden="true"> 5. Rejected</h2>
 
         <div class="status-card">
           <span class="status-badge badge-danger">Rejected</span>
@@ -729,7 +733,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
         <h3>How long does this status last?</h3>
         <p>Until you fix the compliance issues and resubmit. The re-review typically takes 1-3 business days after you submit corrected information.</p>
 
-        <h2>🔄 Status Flow: How Accounts Move Between States</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/refresh-cw.svg" alt="" aria-hidden="true"> Status Flow: How Accounts Move Between States</h2>
 
         <div class="svg-chart-wrapper">
           <svg width="680" height="280" viewBox="0 0 680 280" xmlns="http://www.w3.org/2000/svg">
@@ -794,7 +798,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
           </svg>
         </div>
 
-        <h2>🛠️ Common Troubleshooting Scenarios</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/tools.svg" alt="" aria-hidden="true"> Common Troubleshooting Scenarios</h2>
 
         <p>Here are the most frequent questions we hear from advertisers about account status, and how to resolve them.</p>
 

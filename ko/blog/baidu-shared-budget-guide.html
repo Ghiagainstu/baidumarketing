@@ -257,7 +257,11 @@
     [data-theme="dark"] .stat-value { background: linear-gradient(135deg, #818CF8, #A78BFA); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
     .blockquote-highlight { margin: 30px 0; padding: 20px 24px; border-left: 4px solid var(--blue); background: var(--gray-50); border-radius: 0 var(--radius) var(--radius) 0; font-style: italic; color: var(--gray-700); font-size: 1.05rem; line-height: 1.7; }
     [data-theme="dark"] .blockquote-highlight { background: var(--gray-100); color: var(--gray-700); }
-  </style>
+  
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
+</style>
 
   <script type="application/ld+json">
 {
@@ -371,12 +375,12 @@
 
         <div class="stats-grid">
           <div class="stat-card">
-            <div class="stat-icon">🔄</div>
+            <div class="stat-icon"><img class="bpp-icon" src="/assets/icons/refresh-cw.svg" alt="" aria-hidden="true"></div>
             <div class="stat-value">자동</div>
             <div class="stat-label">예산 재분배</div>
           </div>
           <div class="stat-card">
-            <div class="stat-icon">📊</div>
+            <div class="stat-icon"><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"></div>
             <div class="stat-value">안정적</div>
             <div class="stat-label">oCPC 집행</div>
           </div>
@@ -398,7 +402,7 @@
         <p>공유 예산을 oCPC 입찰 전략에 할당하면, 스마트 입찰 모델이 캠페인별 인위적인 상한에 부딪히지 않고 전환 기회를 탐색할 수 있습니다. 예산은 동일한 전환 비용 기대치 아래에서 캠페인 사이를 유연하게 이동합니다. 질이 좋고 볼륨이 큰 캠페인이 도중에 끊기는 일이 사라집니다. 그 결과: 더 안정적인 트래픽, 더 일관된 전환량, 그리고 비용 급등이 줄어듭니다.</p>
 
         <div class="callout callout-insight">
-          <span class="callout-icon">🎯</span>
+          <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/target.svg" alt="" aria-hidden="true"></span>
           <div><strong>핵심 포인트:</strong> 공유 예산은 oCPC 광고주에게 특히 유용합니다. 이 기능이 없으면, 캠페인 단위 예산 한도가 전략 단위 최적화 로직과 충돌하여 입찰 모델이 일관된 성과를 낼 수 없습니다.</div>
         </div>
 
@@ -407,7 +411,7 @@
         <p>공유 예산을 사용하면 시스템이 배분을 지능적으로 처리합니다. 동일한 비즈니스 목표 아래의 고품질 광고는 자동으로 더 많은 노출을 얻습니다. 이는 트래픽이 예측 불가능하게 급증하고 수동 예산 조정이 따라가지 못하는 연휴 프로모션과 세일 기간에 특히 유용합니다.</p>
 
         <div class="callout callout-tip">
-          <span class="callout-icon">✅</span>
+          <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"></span>
           <div><strong>언제 사용할까요:</strong> 공유 예산은 동일한 전환 목표를 가진 여러 캠페인이 있을 때 가장 효과적입니다. 특히 이들이 oCPC 입찰 전략을 공유한다면 더욱 그렇습니다. 목표가 근본적으로 다른 캠페인(예: 브랜드 인지도 vs. 직접 반응)처럼 별도의 예산 통제가 필요한 경우에는 사용하지 마세요.</div>
         </div>
 
@@ -451,7 +455,7 @@
         </table>
 
         <div class="callout callout-warning">
-          <span class="callout-icon">⚠️</span>
+          <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"></span>
           <div><strong>주의:</strong> 캠페인을 공유 예산으로 옮기면 개별 캠페인 단위 한도는 풀에 의해 덮어쓰기됩니다. 총 공유 예산을 올바르게 설정하세요. 너무 낮게 설정하면 모든 캠페인이 동시에 목표치 미달 성과를 낼 수 있습니다.</div>
         </div>
 
@@ -464,7 +468,7 @@
         </ul>
 
         <div class="takeaway-box">
-          <h3>📋 핵심 요약</h3>
+          <h3><img class="bpp-icon" src="/assets/icons/clipboard-list.svg" alt="" aria-hidden="true"> 핵심 요약</h3>
           <ul>
             <li>공유 예산은 여러 캠페인의 일일 예산을 하나로 묶습니다 — 바이두가 자동으로 배분합니다</li>
             <li>oCPC 전략에 필수적: 캠페인 단위 예산 한도는 모델의 최적화 로직을 망칩니다</li>
@@ -474,14 +478,14 @@
           </ul>
         </div>
 
-        <h2>🤔 공유 예산이 귀하의 계정 구조에 맞을까요?</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/thought-bubble.svg" alt="" aria-hidden="true"> 공유 예산이 귀하의 계정 구조에 맞을까요?</h2>
 
         <p>바이두에서 공유 예산을 설정하려면 캠페인들이 계정 구조 내에서 어떻게 상호작용하는지 이해해야 합니다. 잘못된 캠페인을 공유 풀에 넣으면 성과가 희석될 수 있고, 풀 규모를 잘못 설정하면 예산을 제대로 활용하지 못하게 됩니다.</p>
 
         <p>Baidu PPC Pro(BPP)에서는 계정 구조를 감사하고 캠페인 목표에 맞는 예산 전략을 추천합니다. oCPC로 여러 캠페인을 운영 중인데 집행이 불안정하다면, 공유 예산이 해결책일 가능성이 큽니다. 그리고 저희가 올바르게 도입하는 것을 도와드릴 수 있습니다.</p>
 
         <div class="cta-box">
-          <h3>🚀 바이두 예산 전략을 최적화하세요</h3>
+          <h3><img class="bpp-icon" src="/assets/icons/rocket.svg" alt="" aria-hidden="true"> 바이두 예산 전략을 최적화하세요</h3>
           <p>귀하의 계정 구조를 알려주세요. 공유 예산이 귀하의 캠페인에 적합한지 추천해 드리고, 설정까지 도와드리겠습니다.</p>
           <a href="/contact" class="cta-btn">문의하기 &rarr;</a>
         </div>

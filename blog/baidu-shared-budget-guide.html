@@ -352,6 +352,10 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
     [data-theme="dark"] .article-content h2 { color: var(--gray-900); }
     [data-theme="dark"] .article-content h3 { color: var(--gray-700); }
     [data-theme="dark"] .article-meta { color: var(--gray-400); }
+
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
 </style>
 
   <script type="application/ld+json">
@@ -466,12 +470,12 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
 
         <div class="stats-grid">
           <div class="stat-card">
-            <div class="stat-icon">🔄</div>
+            <div class="stat-icon"><img class="bpp-icon" src="/assets/icons/refresh-cw.svg" alt="" aria-hidden="true"></div>
             <div class="stat-value">Auto</div>
             <div class="stat-label">Redistribution</div>
           </div>
           <div class="stat-card">
-            <div class="stat-icon">📊</div>
+            <div class="stat-icon"><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"></div>
             <div class="stat-value">Stable</div>
             <div class="stat-label">oCPC Delivery</div>
           </div>
@@ -493,7 +497,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
         <p>When you assign a shared budget to an oCPC bidding strategy, the smart bidding model can explore conversion opportunities without hitting artificial per-campaign ceilings. Budget flexibly shifts between campaigns under the same conversion cost expectation. High-quality, high-volume campaigns stop getting cut off mid-day. The result: more stable traffic, more consistent conversion volume, and fewer cost spikes.</p>
 
         <div class="callout callout-insight">
-          <span class="callout-icon">🎯</span>
+          <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/target.svg" alt="" aria-hidden="true"></span>
           <div><strong>Key point:</strong> Shared budget is especially valuable for oCPC advertisers. Without it, the bidding model cannot deliver consistent results because campaign-level budget caps conflict with the strategy-level optimization logic.</div>
         </div>
 
@@ -502,7 +506,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
         <p>With a shared budget, the system handles allocation intelligently. High-quality ads under the same business goal get more exposure automatically. This is particularly useful during holiday promotions and sales events, when traffic surges unpredictably and manual budget adjustments cannot keep up.</p>
 
         <div class="callout callout-tip">
-          <span class="callout-icon">✅</span>
+          <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"></span>
           <div><strong>When to use it:</strong> Shared budget works best when you have multiple campaigns serving the same conversion goal — especially if they share an oCPC bidding strategy. Do not use it for campaigns with fundamentally different objectives (e.g., brand awareness vs. direct response) where you need separate budget control.</div>
         </div>
 
@@ -546,7 +550,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
         </table>
 
         <div class="callout callout-warning">
-          <span class="callout-icon">⚠️</span>
+          <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"></span>
           <div><strong>Heads up:</strong> Once you move campaigns to a shared budget, individual campaign-level caps are overridden by the pool. Make sure your total shared budget is set correctly — if it is too low, all campaigns may underdeliver simultaneously.</div>
         </div>
 
@@ -559,7 +563,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
         </ul>
 
         <div class="takeaway-box">
-          <h3>📋 Key Takeaways</h3>
+          <h3><img class="bpp-icon" src="/assets/icons/clipboard-list.svg" alt="" aria-hidden="true"> Key Takeaways</h3>
           <ul>
             <li>Shared budget pools daily budget across multiple campaigns — Baidu allocates it automatically</li>
             <li>Critical for oCPC strategies: per-campaign budget caps break the model's optimization logic</li>
@@ -569,14 +573,14 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
           </ul>
         </div>
 
-        <h2>🤔 Is Shared Budget Right for Your Account Structure?</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/thought-bubble.svg" alt="" aria-hidden="true"> Is Shared Budget Right for Your Account Structure?</h2>
 
         <p>Setting up shared budgets on Baidu requires understanding how your campaigns interact within your account structure. Moving the wrong campaigns into a shared pool can dilute performance, and setting the wrong pool size can leave money on the table.</p>
 
         <p>At Baidu PPC Pro, we audit account structures and recommend budget strategies that match your campaign goals. If you are running multiple campaigns on oCPC and seeing unstable delivery, shared budget is likely the fix — and we can help you implement it correctly.</p>
 
         <div class="cta-box">
-          <h3>🚀 Optimize Your Baidu Budget Strategy</h3>
+          <h3><img class="bpp-icon" src="/assets/icons/rocket.svg" alt="" aria-hidden="true"> Optimize Your Baidu Budget Strategy</h3>
           <p>Tell us about your account structure. We will recommend whether shared budget fits your campaigns and help you set it up.</p>
           <a href="/contact" class="cta-btn">Contact Us →</a>
         </div>

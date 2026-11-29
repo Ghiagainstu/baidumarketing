@@ -282,7 +282,11 @@
     .platform-card .desc { font-size: .85rem; color: var(--gray-600); }
     [data-theme="dark"] .platform-card { background: var(--gray-100); border-color: var(--gray-200); }
     /* ===== End of supplemental CSS ===== */
-  </style>
+  
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
+</style>
 
   <script type="application/ld+json">
 {
@@ -396,17 +400,17 @@
 
         <div class="platforms-grid">
           <div class="platform-card">
-            <div class="icon">🔗</div>
+            <div class="icon"><img class="bpp-icon" src="/assets/icons/link.svg" alt="" aria-hidden="true"></div>
             <div class="name">Tracking URL</div>
             <div class="desc">광고에 서드파티 tracking 도메인 추가</div>
           </div>
           <div class="platform-card">
-            <div class="icon">🔄</div>
+            <div class="icon"><img class="bpp-icon" src="/assets/icons/refresh-cw.svg" alt="" aria-hidden="true"></div>
             <div class="name">Domain Change</div>
             <div class="desc">계정에 등록된 도메인 변경 신청</div>
           </div>
           <div class="platform-card">
-            <div class="icon">➕</div>
+            <div class="icon"><img class="bpp-icon" src="/assets/icons/plus.svg" alt="" aria-hidden="true"></div>
             <div class="name">New Account</div>
             <div class="desc">다른 도메인용 별도 계정 개설</div>
           </div>
@@ -430,7 +434,7 @@
         <p>tracking URL을 준비했다면 Baidu 고객 서비스 또는 대행사에 보냅니다. Baidu 심의 팀이 이를 검토하며, 보통 며칠이 소요됩니다. 승인 후에는 추적 도구가 계정과 동기화될 수 있습니다.</p>
 
         <div class="callout callout-tip">
-          <span class="callout-icon">✅</span>
+          <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"></span>
           <div><strong>핵심 규칙:</strong> tracking URL은 반드시 등록된 도메인으로 다시 리다이렉트되어야 합니다. 다른 도메인으로 리다이렉트할 수 없습니다. 추적 설정이 사용자를 다른 곳으로 보내려 하면 Baidu가 차단합니다.</div>
         </div>
 
@@ -445,7 +449,7 @@
 
         <div class="option-compare">
           <div class="option-row">
-            <div class="option-row-label"><span class="icon">🔗</span><span class="name">Tracking URL</span></div>
+            <div class="option-row-label"><span class="icon"><img class="bpp-icon" src="/assets/icons/link.svg" alt="" aria-hidden="true"></span><span class="name">Tracking URL</span></div>
             <div class="option-row-meta">
               <div class="option-meta-cell"><div class="option-meta-label">적합 대상</div><div class="option-meta-value">서드파티 추적 도구</div></div>
               <div class="option-meta-cell"><div class="option-meta-label">소요 기간</div><div class="option-meta-value">며칠</div></div>
@@ -453,7 +457,7 @@
             </div>
           </div>
           <div class="option-row">
-            <div class="option-row-label"><span class="icon">🔄</span><span class="name">Domain Change</span></div>
+            <div class="option-row-label"><span class="icon"><img class="bpp-icon" src="/assets/icons/refresh-cw.svg" alt="" aria-hidden="true"></span><span class="name">Domain Change</span></div>
             <div class="option-row-meta">
               <div class="option-meta-cell"><div class="option-meta-label">적합 대상</div><div class="option-meta-value">리브랜딩 또는 사이트 이전</div></div>
               <div class="option-meta-cell"><div class="option-meta-label">소요 기간</div><div class="option-meta-value">상황에 따라 상이(신청 기반)</div></div>
@@ -461,7 +465,7 @@
             </div>
           </div>
           <div class="option-row">
-            <div class="option-row-label"><span class="icon">➕</span><span class="name">New Account</span></div>
+            <div class="option-row-label"><span class="icon"><img class="bpp-icon" src="/assets/icons/plus.svg" alt="" aria-hidden="true"></span><span class="name">New Account</span></div>
             <div class="option-row-meta">
               <div class="option-meta-cell"><div class="option-meta-label">적합 대상</div><div class="option-meta-value">여러 도메인 동시 운영</div></div>
               <div class="option-meta-cell"><div class="option-meta-label">소요 기간</div><div class="option-meta-value">1~2주</div></div>
@@ -471,12 +475,12 @@
         </div>
 
         <div class="callout callout-warning">
-          <span class="callout-icon">⚠️</span>
+          <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"></span>
           <div><strong>주의:</strong> 두 번째 계정을 등록하면 두 계정의 Baidu 데이터를 별도로 모니터링하고 관리해야 합니다. 기본적으로 계정 간 통합 리포팅은 제공되지 않으므로, 리포팅 구성을 그에 맞춰 계획하세요.</div>
         </div>
 
         <div class="takeaway-box">
-          <h3>📋 핵심 요약</h3>
+          <h3><img class="bpp-icon" src="/assets/icons/clipboard-list.svg" alt="" aria-hidden="true"> 핵심 요약</h3>
           <ul>
             <li>서드파티 추적 도구가 Baidu와 동기화되려면 tracking URL 승인이 먼저 필요합니다</li>
             <li>tracking URL은 등록된 도메인으로 리다이렉트되어야 하며, 다른 목적지는 허용되지 않습니다</li>
@@ -486,7 +490,7 @@
           </ul>
         </div>
 
-        <h2>🤔 어떤 옵션이 귀하의 상황에 맞나요?</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/thought-bubble.svg" alt="" aria-hidden="true"> 어떤 옵션이 귀하의 상황에 맞나요?</h2>
 
         <p>Baidu의 도메인 규정은 다도메인 추적이 단순한 Google이나 Meta 출신의 해외 광고주에게 특히 자주 걸림돌이 됩니다. 승인 절차, 법인 검증, 업종 제한은 Baidu의 컴플라이언스 요건에 고유한 것입니다.</p>
 

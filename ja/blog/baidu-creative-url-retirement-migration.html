@@ -454,7 +454,11 @@
     [data-theme="dark"] .nav-links.open { background: #0B0F1A; border-bottom-color: var(--gray-200); }
     [data-theme="dark"] .nav-links.open a { color: var(--gray-700); border-bottom-color: var(--gray-200); white-space: nowrap; }
     [data-theme="dark"] .nav-links.open a:hover, [data-theme="dark"] .nav-links.open a:active { background: rgba(99,102,241,.12); color: var(--blue); }
-  </style>
+  
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
+</style>
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Baidu、クリエイティブ層URLの提供終了——広告主向け移行ガイド — Baidu PPC Pro Blog" />
@@ -562,17 +566,17 @@
 <h2>移行スケジュール</h2>
 <div class="stats-grid">
   <div class="stat-card">
-    <div class="stat-icon">📢</div>
+    <div class="stat-icon"><img class="bpp-icon" src="/assets/icons/megaphone.svg" alt="" aria-hidden="true"></div>
     <div class="stat-number">5月22日</div>
     <div class="stat-label">下線予告発表</div>
   </div>
   <div class="stat-card">
-    <div class="stat-icon">🚫</div>
+    <div class="stat-icon"><img class="bpp-icon" src="/assets/icons/ban.svg" alt="" aria-hidden="true"></div>
     <div class="stat-number">6月5日</div>
     <div class="stat-label">新規追加/編集禁止</div>
   </div>
   <div class="stat-card">
-    <div class="stat-icon">🗑️</div>
+    <div class="stat-icon"><img class="bpp-icon" src="/assets/icons/trash.svg" alt="" aria-hidden="true"></div>
     <div class="stat-number">移行期間</div>
     <div class="stat-label">既存URLは有効、削除可</div>
   </div>
@@ -581,22 +585,22 @@
 <table class="comparison-table">
   <thead><tr><th>シナリオ</th><th>現在の設定</th><th>必要な対応</th></tr></thead>
   <tbody>
-    <tr><td><strong>1</strong></td><td>クリエイティブURL = 広告グループURL</td><td>✅ 対応不要。</td></tr>
-    <tr><td><strong>2</strong></td><td>クリエイティブURL = 広告グループURL + トラッキングパラメータ</td><td>⚠️ 広告グループ層で <code>{creative}</code> ワイルドカードを使用し、各クリエイティブを追跡。</td></tr>
-    <tr><td><strong>3</strong></td><td>クリエイティブURL ≠ 広告グループURL、ただし全クリエイティブで同じURL</td><td>⚠️ URLを広告グループ層に移動。</td></tr>
-    <tr><td><strong>4</strong></td><td>各クリエイティブで異なるURL</td><td>🔧 再編成：1製品=1広告グループ。URLはキーワード層または広告グループ層で設定。</td></tr>
+    <tr><td><strong>1</strong></td><td>クリエイティブURL = 広告グループURL</td><td><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 対応不要。</td></tr>
+    <tr><td><strong>2</strong></td><td>クリエイティブURL = 広告グループURL + トラッキングパラメータ</td><td><img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"> 広告グループ層で <code>{creative}</code> ワイルドカードを使用し、各クリエイティブを追跡。</td></tr>
+    <tr><td><strong>3</strong></td><td>クリエイティブURL ≠ 広告グループURL、ただし全クリエイティブで同じURL</td><td><img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"> URLを広告グループ層に移動。</td></tr>
+    <tr><td><strong>4</strong></td><td>各クリエイティブで異なるURL</td><td><img class="bpp-icon" src="/assets/icons/wrench.svg" alt="" aria-hidden="true"> 再編成：1製品=1広告グループ。URLはキーワード層または広告グループ層で設定。</td></tr>
   </tbody>
 </table>
 <div class="callout callout-tip" style="flex-direction:column;">
-  <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px;"><span class="callout-icon">💡</span><strong>移行期限</strong></div>
+  <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px;"><span class="callout-icon"><img class="bpp-icon" src="/assets/icons/lightbulb.svg" alt="" aria-hidden="true"></span><strong>移行期限</strong></div>
   <p style="margin:0;">2025年6月5日。この日以降、クリエイティブ層URLの新規追加・編集は不可。既存URLは引き続き配信されるが、修正不可——削除のみ可能。今すぐ移行を開始し、強制的な停止を回避してください。</p>
 </div>
 <h2>6月5日以降の変更点</h2>
-<ul><li>❌ 新規クリエイティブ層URLの追加不可</li>
-<li>❌ 既存クリエイティブ層URLの編集不可</li>
-<li>✅ 既存クリエイティブ層URLの削除可</li>
-<li>✅ 既存URLは削除まで引き続き配信</li>
-<li>✅広告グループ層・キーワード層URLは完全サポート</li></ul>
+<ul><li><img class="bpp-icon" src="/assets/icons/x.svg" alt="" aria-hidden="true"> 新規クリエイティブ層URLの追加不可</li>
+<li><img class="bpp-icon" src="/assets/icons/x.svg" alt="" aria-hidden="true"> 既存クリエイティブ層URLの編集不可</li>
+<li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 既存クリエイティブ層URLの削除可</li>
+<li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 既存URLは削除まで引き続き配信</li>
+<li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true">広告グループ層・キーワード層URLは完全サポート</li></ul>
 <h2>実践的な移行ステップ</h2>
 <p>1. <strong>アカウントを監査。</strong> 全キャンペーンをエクスポートし、各広告グループがどのシナリオに該当するか確認。 </p>
 <p>2. <strong>シナリオ1アカウント：</strong> 対応不要。広告グループ層URLを既に統一的に使用している。 </p>
@@ -611,11 +615,11 @@
 <p>しかし移行には、Baiduプラットフォームを理解し、アカウントにアクセスできる担当者が必要。 </p>
 <h2>BPPの対応</h2>
 <div class="takeaway">
-  <h4>🎯 移行チェックリスト</h4>
+  <h4><img class="bpp-icon" src="/assets/icons/target.svg" alt="" aria-hidden="true"> 移行チェックリスト</h4>
   <ul>
-    <ul><li>✅アカウントを監査し、該当シナリオを確認</li>
-    <li>✅ 6月5日までに移行完了し、中断を回避</li>
-    <li>✅ BPP管理アカウントでは移行作業を完全代行</li></ul>
+    <ul><li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true">アカウントを監査し、該当シナリオを確認</li>
+    <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 6月5日までに移行完了し、中断を回避</li>
+    <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> BPP管理アカウントでは移行作業を完全代行</li></ul>
 </div>
 <p>BPPがBaiduアカウントを運用している場合、このようなプラットフォーム移行もBPPが対応——中国語の公式発表を読む必要や移行手順を調べる必要はありません。 </p>
 <p>自身または他業者でBaidu広告を運用している場合、今すぐクリエイティブURL設定を監査することをお勧めします。特にシナリオ4アカウントは再編成に時間が必要。 </p>

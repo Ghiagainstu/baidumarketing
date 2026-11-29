@@ -326,7 +326,11 @@
       .spec-grid { grid-template-columns: 1fr; }
       .spec-row:nth-child(5), .spec-row:nth-child(6) { grid-column: span 1; }
     }
-  </style>
+  
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
+</style>
 
   <script type="application/ld+json">
 {
@@ -438,8 +442,8 @@
 
         <div class="platform-pills">
           <span class="platform-pill baidu">🔵 Baidu PPC</span>
-          <span class="platform-pill video">🎬 검색 비디오 광고</span>
-          <span class="platform-pill search">🔍 검색 광고</span>
+          <span class="platform-pill video"><img class="bpp-icon" src="/assets/icons/film.svg" alt="" aria-hidden="true"> 검색 비디오 광고</span>
+          <span class="platform-pill search"><img class="bpp-icon" src="/assets/icons/search.svg" alt="" aria-hidden="true"> 검색 광고</span>
         </div>
 
         <div class="stats-grid">
@@ -465,7 +469,7 @@
           </div>
         </div>
 
-        <h2>🎬 검색광고에 비디오를 쓰는 이유</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/film.svg" alt="" aria-hidden="true"> 검색광고에 비디오를 쓰는 이유</h2>
 
         <p>바이두는 유료 검색에서 비디오 크리에이티브를 수년간 지원해 왔지만, 광고주의 도입률은 낮았습니다. 중국에서 숏폼이 폭발적으로 성장하면서 상황이 바뀌었습니다. Douyin(틱톡), Kuaishou, WeChat Channels가 사용자에게 검색 결과를 포함해 어디서나 비디오 콘텐츠를 기대하게 만들었습니다.</p>
 
@@ -480,7 +484,7 @@
           <p>아직 바이두 검색광고에 정적 이미지만 사용하고 있다면, 참여도와 노출을 놓치고 있는 것입니다. 비디오는 미래가 아니라, 대부분의 광고주가 아직 따라잡지 못한 현재의 표준입니다.</p>
         </blockquote>
 
-        <h2>⚙️ 비디오 광고 설정 방법</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/settings.svg" alt="" aria-hidden="true"> 비디오 광고 설정 방법</h2>
 
         <p>비디오 크리에이티브 설정은 바이두 유료 검색 계정 내 크리에이티브 관리 섹션에서 찾을 수 있습니다. 비디오는 제어 수준에 따라 3단계로 배포할 수 있습니다.</p>
 
@@ -496,28 +500,28 @@
         </table>
 
         <div class="callout callout-tip">
-          <span class="callout-icon">✅</span>
+          <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"></span>
           <div>
             <strong>권장 사항:</strong> 캠페인 수준에서 시작하세요. 계정 수준은 너무 광범위하고(모든 광고에 동일한 비디오 노출), 광고그룹 수준은 너무 많은 비디오 자산이 필요합니다. 캠페인 수준은 제작 파이프라인에 부담을 주지 않으면서도 의미 있는 제어를 제공합니다.
           </div>
         </div>
 
-        <h2>📐 비디오 사양</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/ruler.svg" alt="" aria-hidden="true"> 비디오 사양</h2>
 
         <p>사양을 정확히 맞추는 것이 매우 중요합니다. 바이두는 다양한 포맷을 받지만 크기, 재생 시간, 해상도에 엄격한 요건이 있습니다.</p>
 
         <div class="spec-box">
-          <h4>📐 지원 포맷</h4>
+          <h4><img class="bpp-icon" src="/assets/icons/ruler.svg" alt="" aria-hidden="true"> 지원 포맷</h4>
           <div class="spec-grid">
             <div class="spec-row">
-              <div class="spec-icon">🎬</div>
+              <div class="spec-icon"><img class="bpp-icon" src="/assets/icons/film.svg" alt="" aria-hidden="true"></div>
               <div class="spec-body">
                 <span class="spec-label">포맷</span>
                 <span class="spec-value">MP4, FLV, MOV, M3U8, 3GP, AVI, MPG, ASF, WMV, MKV, TS, WEBM, MXF</span>
               </div>
             </div>
             <div class="spec-row">
-              <div class="spec-icon">💾</div>
+              <div class="spec-icon"><img class="bpp-icon" src="/assets/icons/save.svg" alt="" aria-hidden="true"></div>
               <div class="spec-body">
                 <span class="spec-label">최대 파일 크기</span>
                 <span class="spec-value">500MB</span>
@@ -531,14 +535,14 @@
               </div>
             </div>
             <div class="spec-row">
-              <div class="spec-icon">🖥️</div>
+              <div class="spec-icon"><img class="bpp-icon" src="/assets/icons/monitor.svg" alt="" aria-hidden="true"></div>
               <div class="spec-body">
                 <span class="spec-label">데스크톱</span>
                 <span class="spec-value">16:9, ≥1280×720</span>
               </div>
             </div>
             <div class="spec-row">
-              <div class="spec-icon">📱</div>
+              <div class="spec-icon"><img class="bpp-icon" src="/assets/icons/smartphone.svg" alt="" aria-hidden="true"></div>
               <div class="spec-body">
                 <span class="spec-label">모바일 (세로)</span>
                 <span class="spec-value">9:16, ≥720×1280</span>
@@ -555,13 +559,13 @@
         </div>
 
         <div class="callout callout-warning">
-          <span class="callout-icon">⚠️</span>
+          <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"></span>
           <div>
             <strong>모바일 참고:</strong> 바이두의 모바일 검색 트래픽은 전체 검색 쿼리의 80% 이상을 차지합니다. 비디오를 하나만 제작할 수 있다면, 모바일 9:16 세로 포맷을 우선하세요. 가장 큰 잠재 고객층에 도달하고 피드 형태의 배치에서 더 잘 작동합니다.
           </div>
         </div>
 
-        <h2>🎥 비디오 자산이 없다면?</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/video.svg" alt="" aria-hidden="true"> 비디오 자산이 없다면?</h2>
 
         <p>비디오 제작 역량이 없어도 바이두에서 비디오 검색광고를 집행하는 데 걸림돌이 되지 않습니다. 플랫폼은 두 가지 무료 리소스를 제공합니다.</p>
 
@@ -576,13 +580,13 @@
         </table>
 
         <div class="callout callout-insight">
-          <span class="callout-icon">💡</span>
+          <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/lightbulb.svg" alt="" aria-hidden="true"></span>
           <div>
             <strong>실무 팁:</strong> 기존 광고 비디오가 바이두의 16:9 또는 9:16 비율에 맞지 않는다면, 외주를 주기 전에 바이두 비디오 편집기를 먼저 시도하세요. 자르기, 배경 채우기 추가, 포맷 변환 같은 일반적인 조정을 처리합니다. 대부분의 경우 1분 이내에 사양 불일치를 해결할 수 있습니다.
           </div>
         </div>
 
-        <h2>✨ 바이두 검색용 비디오 모범 사례</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/sparkles.svg" alt="" aria-hidden="true"> 바이두 검색용 비디오 모범 사례</h2>
 
         <p>캠페인 경험을 바탕으로 가장 좋은 결과를 내는 접근 방식은 다음과 같습니다.</p>
 
@@ -594,7 +598,7 @@
         </ul>
 
         <div class="takeaway-box">
-          <h3>✅ 핵심 요약</h3>
+          <h3><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 핵심 요약</h3>
           <ul>
             <li>바이두 알고리즘은 검색광고 배치에서 정적 Big Image보다 비디오를 우선 노출합니다.</li>
             <li>비디오는 정적 이미지 크리에이티브보다 일관되게 더 높은 CTR을 제공합니다.</li>

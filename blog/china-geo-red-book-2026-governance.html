@@ -269,7 +269,11 @@
     [data-theme="dark"] .platform-pill.doubao { background: rgba(154,52,18,.15); border-color: #F97316; color: #FDBA74; }
     [data-theme="dark"] .platform-pill.deepseek { background: rgba(6,95,70,.15); border-color: #10B981; color: #6EE7B7; }
     [data-theme="dark"] .platform-pill.tongyi { background: rgba(91,33,182,.15); border-color: #8B5CF6; color: #C4B5FD; }
-  </style>
+  
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
+</style>
 
   <script type="application/ld+json">
 {
@@ -371,28 +375,28 @@
     <p>This matters in two directions. First, it signals that China's AI search ecosystem is maturing beyond the "wild west" phase and into governance. Second, it means overseas brands doing GEO in China now have a compliance framework they ignore at their own risk — and that their GEO service providers need to know about.</p>
 
     <div class="platform-pills">
-      <span class="platform-pill baidu">🔍 Baidu AI Search</span>
-      <span class="platform-pill doubao">🤖 Doubao (ByteDance)</span>
-      <span class="platform-pill deepseek">🧠 DeepSeek</span>
-      <span class="platform-pill tongyi">📚 Tongyi Qianwen</span>
+      <span class="platform-pill baidu"><img class="bpp-icon" src="/assets/icons/search.svg" alt="" aria-hidden="true"> Baidu AI Search</span>
+      <span class="platform-pill doubao"><img class="bpp-icon" src="/assets/icons/bot.svg" alt="" aria-hidden="true"> Doubao (ByteDance)</span>
+      <span class="platform-pill deepseek"><img class="bpp-icon" src="/assets/icons/brain.svg" alt="" aria-hidden="true"> DeepSeek</span>
+      <span class="platform-pill tongyi"><img class="bpp-icon" src="/assets/icons/books.svg" alt="" aria-hidden="true"> Tongyi Qianwen</span>
     </div>
 
-    <h2>📈 The Context: Why GEO Governance is Happening Now</h2>
+    <h2><img class="bpp-icon" src="/assets/icons/trending-up.svg" alt="" aria-hidden="true"> The Context: Why GEO Governance is Happening Now</h2>
 
     <p>GEO has grown fast. By the end of 2025, China had over 600 million generative AI users. Market data from 2026 shows that over 70% of enterprises have already allocated GEO into their annual marketing budgets, with the market growing at more than 100% year-on-year and surpassing tens of billions of RMB in scale.</p>
 
     <div class="stats-grid">
-      <div class="stat-card"><div class="stat-number">600M+</div><div class="stat-label">👥 Generative AI Users (2025)</div></div>
-      <div class="stat-card"><div class="stat-number">70%+</div><div class="stat-label">📊 Enterprises with GEO Budget</div></div>
-      <div class="stat-card"><div class="stat-number">100%+</div><div class="stat-label">🚀 GEO Market YoY Growth</div></div>
-      <div class="stat-card"><div class="stat-number">40+</div><div class="stat-label">🏛️ Institutions Behind Red Book</div></div>
+      <div class="stat-card"><div class="stat-number">600M+</div><div class="stat-label"><img class="bpp-icon" src="/assets/icons/users.svg" alt="" aria-hidden="true"> Generative AI Users (2025)</div></div>
+      <div class="stat-card"><div class="stat-number">70%+</div><div class="stat-label"><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"> Enterprises with GEO Budget</div></div>
+      <div class="stat-card"><div class="stat-number">100%+</div><div class="stat-label"><img class="bpp-icon" src="/assets/icons/rocket.svg" alt="" aria-hidden="true"> GEO Market YoY Growth</div></div>
+      <div class="stat-card"><div class="stat-number">40+</div><div class="stat-label"><img class="bpp-icon" src="/assets/icons/landmark.svg" alt="" aria-hidden="true"> Institutions Behind Red Book</div></div>
     </div>
 
-    <p>When a market moves that fast without rules, problems multiply. The Red Book's authors describe a landscape where "unscrupulous optimization methods lead to AI poisoning," and where "a mixed market of GEO service providers with no methodological or quality standards leaves enterprises directionless."</p>
+    <p>When a market moves that fast without rules, problems multiply. The Red Book's authors describe a market where "unscrupulous optimization methods lead to AI poisoning," and where "a mixed market of GEO service providers with no methodological or quality standards leaves enterprises directionless."</p>
 
     <p>The Red Book's stated goal: let real information be correctly understood, let users make better decisions with less noise, and let competition return to capability and responsibility — not algorithm manipulation.</p>
 
-    <h2>📋 What the Red Book Defines</h2>
+    <h2><img class="bpp-icon" src="/assets/icons/clipboard-list.svg" alt="" aria-hidden="true"> What the Red Book Defines</h2>
 
     <p>The framework rests on a "Truth First, Governance for Safety" philosophy. It defines three major risk categories with nine specific risk types:</p>
 
@@ -435,9 +439,9 @@
     <table class="comparison-table">
       <thead><tr><th>Risk Category</th><th>Types</th><th>Key Concern for Overseas Brands</th></tr></thead>
       <tbody>
-        <tr><td>🏛️ A — Values & Ethics</td><td>1–6</td><td>Competition ethics, trust forgery, undisclosed paid placement, authority signal hijacking</td></tr>
-        <tr><td>📝 B — Information Quality</td><td>7</td><td>Unverified AI content, fabricated citations, exaggerated claims, keyword stuffing</td></tr>
-        <tr><td>🔐 C — Tech & System Security</td><td>8–9</td><td>Prompt injection, RAG poisoning, data layer contamination, model backdoors</td></tr>
+        <tr><td><img class="bpp-icon" src="/assets/icons/landmark.svg" alt="" aria-hidden="true"> A — Values & Ethics</td><td>1–6</td><td>Competition ethics, trust forgery, undisclosed paid placement, authority signal hijacking</td></tr>
+        <tr><td><img class="bpp-icon" src="/assets/icons/file-text.svg" alt="" aria-hidden="true"> B — Information Quality</td><td>7</td><td>Unverified AI content, fabricated citations, exaggerated claims, keyword stuffing</td></tr>
+        <tr><td><img class="bpp-icon" src="/assets/icons/key-round.svg" alt="" aria-hidden="true"> C — Tech & System Security</td><td>8–9</td><td>Prompt injection, RAG poisoning, data layer contamination, model backdoors</td></tr>
       </tbody>
     </table>
 
@@ -445,7 +449,7 @@
       <strong>Insight: The Red Book is not a law — it is a standard.</strong> But standards backed by 40+ authoritative organizations, including the National Advertising Research Institute and Xinhua's State Key Lab, have regulatory gravity. Platforms and regulators will reference this framework. GEO providers who ignore it expose their clients to compliance risk.
     </div>
 
-    <h2>⚠️ Why This Hits Overseas Brands Harder</h2>
+    <h2><img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"> Why This Hits Overseas Brands Harder</h2>
 
     <p>For overseas companies running GEO in China, the Red Book introduces three specific compliance pressures that don't apply equally to domestic players.</p>
 
@@ -453,9 +457,9 @@
 
     <p><strong>2️⃣ Pressure 2: Cross-language content governance.</strong> A common GEO tactic is to distribute consistent brand information across multiple platforms in multiple languages. But the Red Book's emphasis on "truth first" and "evidence-based content" means that information gaps between English source material and Chinese AI-facing content become a compliance risk. If your Chinese-language GEO content makes claims your English website doesn't substantiate, that's a Category B information quality issue.</p>
 
-    <p><strong>3️⃣ Pressure 3: Lack of internal monitoring capability.</strong> The Red Book recommends continuous monitoring of brand mention rates, ranking changes, and content drift in AI search results. Overseas brands without Chinese-language operations teams cannot realistically do this themselves. They are flying blind on GEO compliance unless they work with an operator who monitors the Chinese AI search landscape directly.</p>
+    <p><strong>3️⃣ Pressure 3: Lack of internal monitoring capability.</strong> The Red Book recommends continuous monitoring of brand mention rates, ranking changes, and content drift in AI search results. Overseas brands without Chinese-language operations teams cannot realistically do this themselves. They are flying blind on GEO compliance unless they work with an operator who monitors the Chinese AI search market directly.</p>
 
-    <h2>🔍 The Specific Risks Overseas Brands Should Audit Right Now</h2>
+    <h2><img class="bpp-icon" src="/assets/icons/search.svg" alt="" aria-hidden="true"> The Specific Risks Overseas Brands Should Audit Right Now</h2>
 
     <p>Based on the Red Book's risk framework, three items should be on every overseas brand's GEO compliance checklist:</p>
 
@@ -469,11 +473,11 @@
       <strong>Warning: GEO compliance risk is asymmetric for overseas brands.</strong> A Chinese GEO agency that triggers Red Book violations may face platform penalties or regulatory action — but the overseas brand whose name is on the content carries the reputational risk. Due diligence on your GEO provider is not optional; it is the minimum defense against a compliance exposure you cannot directly see.
     </div>
 
-    <h2>✅ What BPP Does About It</h2>
+    <h2><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> What BPP Does About It</h2>
 
     <p>The Red Book is not a law. It is a governance framework — an industry standard that regulators and platforms are increasingly likely to reference. For overseas brands, the practical question is: who handles your GEO compliance in a market where the rules are being written in real time?</p>
 
-    <p>BPP operates at the intersection of Baidu's search ecosystem and the GEO compliance landscape:</p>
+    <p>BPP operates at the intersection of Baidu's search ecosystem and the GEO compliance market:</p>
 
     <ul>
 

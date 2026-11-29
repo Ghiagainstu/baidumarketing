@@ -269,7 +269,11 @@
     [data-theme="dark"] .platform-pill.doubao { background: rgba(154,52,18,.15); border-color: #F97316; color: #FDBA74; }
     [data-theme="dark"] .platform-pill.deepseek { background: rgba(6,95,70,.15); border-color: #10B981; color: #6EE7B7; }
     [data-theme="dark"] .platform-pill.tongyi { background: rgba(91,33,182,.15); border-color: #8B5CF6; color: #C4B5FD; }
-  </style>
+  
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
+</style>
 
   <script type="application/ld+json">
 {
@@ -395,10 +399,10 @@
     <p>이 연표는 역사 수업이 아닙니다. 연대순 형태의 벤더 평가 체크리스트입니다. 각 사건은 정당한 GEO 제공업체가 이제 컴플라이언스를 입증할 수 있어야 할 의무를 도입했습니다. 제공업체가 이 규제 이정표에 어떻게 적응했는지 설명할 수 없다면, 주의를 기울이지 않았거나 적극적으로 정밀 조사를 피하고 있는 것입니다.</p>
 
     <div class="platform-pills">
-      <span class="platform-pill baidu">🔍 바이두 AI</span>
-      <span class="platform-pill doubao">🤖 더우바오</span>
-      <span class="platform-pill deepseek">🧠 DeepSeek</span>
-      <span class="platform-pill tongyi">📚 통이첸원</span>
+      <span class="platform-pill baidu"><img class="bpp-icon" src="/assets/icons/search.svg" alt="" aria-hidden="true"> 바이두 AI</span>
+      <span class="platform-pill doubao"><img class="bpp-icon" src="/assets/icons/bot.svg" alt="" aria-hidden="true"> 더우바오</span>
+      <span class="platform-pill deepseek"><img class="bpp-icon" src="/assets/icons/brain.svg" alt="" aria-hidden="true"> DeepSeek</span>
+      <span class="platform-pill tongyi"><img class="bpp-icon" src="/assets/icons/books.svg" alt="" aria-hidden="true"> 통이첸원</span>
     </div>
 
     <h2>6개 항목 평가 프레임워크</h2>
@@ -461,7 +465,7 @@
 
     </table>
             <div data-bpp-sources="1">
-        <p><strong>📚 출처</strong></p>
+        <p><strong><img class="bpp-icon" src="/assets/icons/books.svg" alt="" aria-hidden="true"> 출처</strong></p>
         <ul><li>출처: <a href="https://www.csdn.net/article/2026-07-01/162475749" target="_blank" rel="noopener nofollow">CSDN / AIIA / 중국광고협회</a></li></ul>
       </div>
 </article>

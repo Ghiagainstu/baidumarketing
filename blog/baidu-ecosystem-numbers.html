@@ -335,6 +335,10 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
 [data-theme="dark"] .key-stat { background: linear-gradient(135deg, #1E1B4B 0%, #312E81 50%, #4C1D95 100%); box-shadow: 0 16px 48px rgba(0,0,0,.3); }
 [data-theme="dark"] .platform-card { background: var(--gray-100); border-color: var(--gray-200); }
 
+
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
 </style>
 
   <script type="application/ld+json">
@@ -455,19 +459,19 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
 
         <div class="platforms-grid">
           <div class="platform-card">
-            <div class="icon">🔍</div>
+            <div class="icon"><img class="bpp-icon" src="/assets/icons/search.svg" alt="" aria-hidden="true"></div>
             <div class="name">Baidu App</div>
             <div class="metric">708M</div>
             <div class="desc">Monthly Active Users</div>
           </div>
           <div class="platform-card">
-            <div class="icon">📰</div>
+            <div class="icon"><img class="bpp-icon" src="/assets/icons/newspaper.svg" alt="" aria-hidden="true"></div>
             <div class="name">Baidu Feed</div>
             <div class="metric">15B+</div>
             <div class="desc">Daily Distributions</div>
           </div>
           <div class="platform-card">
-            <div class="icon">🗺️</div>
+            <div class="icon"><img class="bpp-icon" src="/assets/icons/map.svg" alt="" aria-hidden="true"></div>
             <div class="name">Baidu Maps</div>
             <div class="metric">3.4B</div>
             <div class="desc">Global POI Coverage</div>

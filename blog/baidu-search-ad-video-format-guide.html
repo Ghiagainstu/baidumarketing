@@ -393,6 +393,10 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
   .spec-grid { grid-template-columns: 1fr; }
   .spec-row:nth-child(5), .spec-row:nth-child(6) { grid-column: span 1; }
 }
+
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
 </style>
 
   <script type="application/ld+json">
@@ -505,8 +509,8 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
 
         <div class="platform-pills">
           <span class="platform-pill baidu">🔵 Baidu PPC</span>
-          <span class="platform-pill video">🎬 Search Video Ads</span>
-          <span class="platform-pill search">🔍 Paid Search</span>
+          <span class="platform-pill video"><img class="bpp-icon" src="/assets/icons/film.svg" alt="" aria-hidden="true"> Search Video Ads</span>
+          <span class="platform-pill search"><img class="bpp-icon" src="/assets/icons/search.svg" alt="" aria-hidden="true"> Paid Search</span>
         </div>
 
         <div class="stats-grid">
@@ -532,9 +536,9 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
           </div>
         </div>
 
-        <h2>🎬 Why Video on Search Ads?</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/film.svg" alt="" aria-hidden="true"> Why Video on Search Ads?</h2>
 
-        <p>Baidu has supported video creatives in paid search for years, but adoption remained low among advertisers. The landscape changed when short video exploded in China — Douyin (TikTok), Kuaishou, and WeChat Channels trained users to expect video content everywhere, including search results.</p>
+        <p>Baidu has supported video creatives in paid search for years, but adoption remained low among advertisers. The market changed when short video exploded in China — Douyin (TikTok), Kuaishou, and WeChat Channels trained users to expect video content everywhere, including search results.</p>
 
         <p>Baidu responded by adapting its search ad algorithm to favor video formats. From our experience managing Baidu accounts for overseas brands, we see two clear trends:</p>
 
@@ -547,7 +551,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
           If you are still only using static images on Baidu search ads, you are leaving engagement and impressions on the table. Video is not the future — it is the current standard that most advertisers have not caught up to yet.
         </blockquote>
 
-        <h2>⚙️ How to Set Up Video Ads</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/settings.svg" alt="" aria-hidden="true"> How to Set Up Video Ads</h2>
 
         <p>Video creative settings are found under the creative management section inside your Baidu paid search account. You can deploy video at three levels, each offering different degrees of control:</p>
 
@@ -563,28 +567,28 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
         </table>
 
         <div class="callout callout-tip">
-          <span class="callout-icon">✅</span>
+          <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"></span>
           <div>
             <strong>Recommendation:</strong> Start at the campaign level. Account-level is too broad (all your ads show the same video), and ad group level requires too many video assets. Campaign-level gives you meaningful control without overwhelming your production pipeline.
           </div>
         </div>
 
-        <h2>📐 Video Specifications</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/ruler.svg" alt="" aria-hidden="true"> Video Specifications</h2>
 
         <p>Getting the specs right is critical. Baidu accepts a wide range of formats but has strict requirements for size, duration, and dimensions.</p>
 
         <div class="spec-box">
-          <h4>📐 Supported Formats</h4>
+          <h4><img class="bpp-icon" src="/assets/icons/ruler.svg" alt="" aria-hidden="true"> Supported Formats</h4>
           <div class="spec-grid">
             <div class="spec-row">
-              <div class="spec-icon">🎬</div>
+              <div class="spec-icon"><img class="bpp-icon" src="/assets/icons/film.svg" alt="" aria-hidden="true"></div>
               <div class="spec-body">
                 <span class="spec-label">Formats</span>
                 <span class="spec-value">MP4, FLV, MOV, M3U8, 3GP, AVI, MPG, ASF, WMV, MKV, TS, WEBM, MXF</span>
               </div>
             </div>
             <div class="spec-row">
-              <div class="spec-icon">💾</div>
+              <div class="spec-icon"><img class="bpp-icon" src="/assets/icons/save.svg" alt="" aria-hidden="true"></div>
               <div class="spec-body">
                 <span class="spec-label">Max File Size</span>
                 <span class="spec-value">500MB</span>
@@ -598,14 +602,14 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
               </div>
             </div>
             <div class="spec-row">
-              <div class="spec-icon">🖥️</div>
+              <div class="spec-icon"><img class="bpp-icon" src="/assets/icons/monitor.svg" alt="" aria-hidden="true"></div>
               <div class="spec-body">
                 <span class="spec-label">Desktop</span>
                 <span class="spec-value">16:9, ≥1280×720</span>
               </div>
             </div>
             <div class="spec-row">
-              <div class="spec-icon">📱</div>
+              <div class="spec-icon"><img class="bpp-icon" src="/assets/icons/smartphone.svg" alt="" aria-hidden="true"></div>
               <div class="spec-body">
                 <span class="spec-label">Mobile (vertical)</span>
                 <span class="spec-value">9:16, ≥720×1280</span>
@@ -622,13 +626,13 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
         </div>
 
         <div class="callout callout-warning">
-          <span class="callout-icon">⚠️</span>
+          <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"></span>
           <div>
             <strong>Note on mobile:</strong> Baidu's mobile search traffic now accounts for over 80% of total search queries. If you can only produce one video, prioritize the mobile 9:16 vertical format. It reaches the largest audience segment and performs better in feed-style placements.
           </div>
         </div>
 
-        <h2>🎥 What If You Do Not Have Video Assets?</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/video.svg" alt="" aria-hidden="true"> What If You Do Not Have Video Assets?</h2>
 
         <p>Lacking video production capability is not a barrier to running video search ads on Baidu. The platform offers two free resources:</p>
 
@@ -643,13 +647,13 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
         </table>
 
         <div class="callout callout-insight">
-          <span class="callout-icon">💡</span>
+          <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/lightbulb.svg" alt="" aria-hidden="true"></span>
           <div>
             <strong>Practical tip:</strong> If your existing ad video does not fit Baidu's 16:9 or 9:16 aspect ratio, try the Baidu video editor before outsourcing the work. It handles common adjustments like cropping, adding background fill, and format conversion. In most cases, it can fix spec mismatches in under a minute.
           </div>
         </div>
 
-        <h2>✨ Video Best Practices for Baidu Search</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/sparkles.svg" alt="" aria-hidden="true"> Video Best Practices for Baidu Search</h2>
 
         <p>Based on our campaign experience, here are the approaches that deliver the best results:</p>
 
@@ -661,7 +665,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
         </ul>
 
         <div class="takeaway-box">
-          <h3>✅ Key Takeaways</h3>
+          <h3><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> Key Takeaways</h3>
           <ul>
             <li>Baidu's algorithm now prioritizes video over static Big Image in search ad placements.</li>
             <li>Video consistently delivers higher CTR than static image creatives in our campaigns.</li>

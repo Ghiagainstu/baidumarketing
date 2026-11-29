@@ -269,7 +269,11 @@
     [data-theme="dark"] .platform-pill.doubao { background: rgba(154,52,18,.15); border-color: #F97316; color: #FDBA74; }
     [data-theme="dark"] .platform-pill.deepseek { background: rgba(6,95,70,.15); border-color: #10B981; color: #6EE7B7; }
     [data-theme="dark"] .platform-pill.tongyi { background: rgba(91,33,182,.15); border-color: #8B5CF6; color: #C4B5FD; }
-  </style>
+  
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
+</style>
 
   <script type="application/ld+json">
 {
@@ -371,28 +375,28 @@
     <p>これは2つの方向で重要です。第一に、中国のAI検索エコシステムが「無法地帯」段階を超えてガバナンス段階に入りつつあることを示します。第二に、中国でGEOを行う海外ブランドは、無視すれば自己責任となるコンプライアンスフレームワークを持ち、そのGEOサービスプロバイダーが知っておく必要があることを意味します。</p>
 
     <div class="platform-pills">
-      <span class="platform-pill baidu">🔍 百度AI検索</span>
-      <span class="platform-pill doubao">🤖 豆包（バイトダンス）</span>
-      <span class="platform-pill deepseek">🧠 DeepSeek</span>
-      <span class="platform-pill tongyi">📚 通義千問</span>
+      <span class="platform-pill baidu"><img class="bpp-icon" src="/assets/icons/search.svg" alt="" aria-hidden="true"> 百度AI検索</span>
+      <span class="platform-pill doubao"><img class="bpp-icon" src="/assets/icons/bot.svg" alt="" aria-hidden="true"> 豆包（バイトダンス）</span>
+      <span class="platform-pill deepseek"><img class="bpp-icon" src="/assets/icons/brain.svg" alt="" aria-hidden="true"> DeepSeek</span>
+      <span class="platform-pill tongyi"><img class="bpp-icon" src="/assets/icons/books.svg" alt="" aria-hidden="true"> 通義千問</span>
     </div>
 
-    <h2>📈 背景：なぜGEOガバナンスが今起こっているのか</h2>
+    <h2><img class="bpp-icon" src="/assets/icons/trending-up.svg" alt="" aria-hidden="true"> 背景：なぜGEOガバナンスが今起こっているのか</h2>
 
     <p>GEOは急速に成長しました。2025年末までに、中国の生成AIユーザーは6億人を超えました。2026年の市場データによると、70%以上の企業がすでにGEOを年間マーケティング予算に組み入れており、市場は前年比100%以上のペースで成長し、数百億元の規模を突破しています。</p>
 
     <div class="stats-grid">
-      <div class="stat-card"><div class="stat-number">6億+</div><div class="stat-label">👥 生成AIユーザー（2025年）</div></div>
-      <div class="stat-card"><div class="stat-number">70%+</div><div class="stat-label">📊 GEO予算計上企業</div></div>
-      <div class="stat-card"><div class="stat-number">100%+</div><div class="stat-label">🚀 GEO市場前年比成長</div></div>
-      <div class="stat-card"><div class="stat-number">40+</div><div class="stat-label">🏛️ レッドブック背後機関</div></div>
+      <div class="stat-card"><div class="stat-number">6億+</div><div class="stat-label"><img class="bpp-icon" src="/assets/icons/users.svg" alt="" aria-hidden="true"> 生成AIユーザー（2025年）</div></div>
+      <div class="stat-card"><div class="stat-number">70%+</div><div class="stat-label"><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"> GEO予算計上企業</div></div>
+      <div class="stat-card"><div class="stat-number">100%+</div><div class="stat-label"><img class="bpp-icon" src="/assets/icons/rocket.svg" alt="" aria-hidden="true"> GEO市場前年比成長</div></div>
+      <div class="stat-card"><div class="stat-number">40+</div><div class="stat-label"><img class="bpp-icon" src="/assets/icons/landmark.svg" alt="" aria-hidden="true"> レッドブック背後機関</div></div>
     </div>
 
     <p>ルールなしで市場がこれほど速く動くと、問題は倍増します。レッドブックの著者は、「不適切な最適化手法がAI汚染を引き起こす」状況と、「方法論や品質基準のないGEOサービスプロバイダーの混合市場が企業を方向性に欠かせる」状況を描写しています。</p>
 
     <p>レッドブックの掲げる目標：真実の情報を正しく理解させ、ユーザーがより少ないノイズでより良い判断を下せるようにし、競争を能力と責任に回帰させること — アルゴリズム操作ではありません。</p>
 
-    <h2>📋 レッドブックが定義するもの</h2>
+    <h2><img class="bpp-icon" src="/assets/icons/clipboard-list.svg" alt="" aria-hidden="true"> レッドブックが定義するもの</h2>
 
     <p>このフレームワークは「真実優先、安全ガバナンス」の理念に基づいています。3つの主要リスクカテゴリと9つの具体的なリスクタイプを定義します：</p>
 
@@ -435,9 +439,9 @@
     <table class="comparison-table">
       <thead><tr><th>リスクカテゴリ</th><th>タイプ</th><th>海外ブランドへの主な懸念</th></tr></thead>
       <tbody>
-        <tr><td>🏛️ A — 価値観と倫理</td><td>1–6</td><td>競争倫理、信頼偽造、未開示有料掲載、権威シグナル乗っ取り</td></tr>
-        <tr><td>📝 B — 情報品質</td><td>7</td><td>未検証AIコンテンツ、架空引用、誇張主張、キーワード詰め込み</td></tr>
-        <tr><td>🔐 C — 技術・セキュリティ</td><td>8–9</td><td>プロンプトインジェクション、RAG汚染、データ層汚染、モデルバックドア</td></tr>
+        <tr><td><img class="bpp-icon" src="/assets/icons/landmark.svg" alt="" aria-hidden="true"> A — 価値観と倫理</td><td>1–6</td><td>競争倫理、信頼偽造、未開示有料掲載、権威シグナル乗っ取り</td></tr>
+        <tr><td><img class="bpp-icon" src="/assets/icons/file-text.svg" alt="" aria-hidden="true"> B — 情報品質</td><td>7</td><td>未検証AIコンテンツ、架空引用、誇張主張、キーワード詰め込み</td></tr>
+        <tr><td><img class="bpp-icon" src="/assets/icons/key-round.svg" alt="" aria-hidden="true"> C — 技術・セキュリティ</td><td>8–9</td><td>プロンプトインジェクション、RAG汚染、データ層汚染、モデルバックドア</td></tr>
       </tbody>
     </table>
 
@@ -445,7 +449,7 @@
       <strong>インサイト：レッドブックは法律ではなく、標準です。</strong> しかし、国家広告研究院や新華社国家重点実験室を含む40以上の権威機関が支持する標準には規制上の重みがあります。プラットフォームと規制当局はこのフレームワークを参照します。これを無視するGEOプロバイダーは、クライアントをコンプライアンスリスクにさらします。
     </div>
 
-    <h2>⚠️ なぜ海外ブランドにとって影響が大きいのか</h2>
+    <h2><img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"> なぜ海外ブランドにとって影響が大きいのか</h2>
 
     <p>中国でGEOを実施する海外企業にとって、レッドブックは国内プレイヤーに等しく適用されない3つの特定のコンプライアンス圧力を導入します。</p>
 
@@ -455,7 +459,7 @@
 
     <p><strong>3️⃣ 圧力3：内部モニタリング能力の欠如。</strong> レッドブックは、AI検索結果におけるブランド言及率、ランキング変化、コンテンツのずれの継続的なモニタリングを推奨しています。中国語の運営チームを持たない海外ブランドは、これを自力で現実的に行うことはできません。中国のAI検索ランドスケープを直接監視するオペレーターと協力しない限り、GEOコンプライアンスにおいて盲目飛行していることになります。</p>
 
-    <h2>🔍 海外ブランドが今すぐ監査すべき具体的リスク</h2>
+    <h2><img class="bpp-icon" src="/assets/icons/search.svg" alt="" aria-hidden="true"> 海外ブランドが今すぐ監査すべき具体的リスク</h2>
 
     <p>レッドブックのリスクフレームワークに基づき、3つの項目がすべての海外ブランドのGEOコンプライアンスチェックリストに載るべきです：</p>
 
@@ -469,7 +473,7 @@
       <strong>警告：GEOコンプライアンスリスクは海外ブランドに対して非対称です。</strong> レッドブック違反を引き起こした中国のGEOエージェンシーはプラットフォームの罰則や規制措置に直面する可能性がありますが — コンテンツに名前が表示されている海外ブランドがレピュテーションリスクを負います。GEOプロバイダーのデューデリジェンスは任意ではなく、直接見ることができないコンプライアンスエクスポージャーに対する最小限の防御です。
     </div>
 
-    <h2>✅ BPPがそれに対して行うこと</h2>
+    <h2><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> BPPがそれに対して行うこと</h2>
 
     <p>レッドブックは法律ではありません。ガバナンスフレームワークです — 規制当局やプラットフォームがますます参照する可能性が高い業界標準です。海外ブランドにとって、実践的な問題は：ルールがリアルタイムで書かれている市場で、誰があなたのGEOコンプライアンスを処理するのか？</p>
 
@@ -491,7 +495,7 @@
       <strong>重要なポイント：</strong> 中国初のGEOガバナンスフレームワークが、40以上の権威機関により3カテゴリ9種類のリスクを定義しました。海外ブランドにとって、コンプライアンスリスクは非対称です — 直接管理できないGEO戦術について評判リスクを負います。即時監査項目は3つ：権威シグナルの完全性、引用-証拠の整合性、サービスプロバイダーのデューデリジェンス。レッドブックは法律ではなく標準ですが、このレベルの制度的権威が支持する標準はプラットフォームの行動を形成します。
     </div>
             <div data-bpp-sources="1">
-        <p><strong>📚 出典</strong></p>
+        <p><strong><img class="bpp-icon" src="/assets/icons/books.svg" alt="" aria-hidden="true"> 出典</strong></p>
         <ul><li>出典: <a href="https://www.nbd.com.cn/articles/2026-06-11/4423660.html" target="_blank" rel="noopener nofollow">毎日経済新聞 / 毎経AIシンクタンク</a></li></ul>
       </div>
 </article>

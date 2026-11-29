@@ -452,7 +452,11 @@
     [data-theme="dark"] .nav-links.open { background: #0B0F1A; border-bottom-color: var(--gray-200); }
     [data-theme="dark"] .nav-links.open a { color: var(--gray-700); border-bottom-color: var(--gray-200); white-space: nowrap; }
     [data-theme="dark"] .nav-links.open a:hover, [data-theme="dark"] .nav-links.open a:active { background: rgba(99,102,241,.12); color: var(--blue); }
-  </style>
+  
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
+</style>
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Baiduのクリック不正防止機能がIPv4ブロックを追加：悪質なクリックを阻止する方法 — Baidu PPC Pro Blog" />
@@ -551,27 +555,27 @@
   <section class="article-section">
     <div class="container">
       <article class="article-content">
-      <h2>📊 Baiduにおけるクリック不正問題</h2>
+      <h2><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"> Baiduにおけるクリック不正問題</h2>
 <p>クリック不正は中国の検索プラットフォームにおいて現実的かつ持続的な問題です。競合他社は予算を消耗させるためにあなたの広告をクリックします。自動化されたボットは有料リンクを通じてランディングページを巡回します。不正なクリックはすべてお金を無駄にし、キャンペーンデータを歪めます——oCPCアルゴリズムが実在しないユーザーに向けて最適化されてしまいます。 </p>
 <p>Baiduの内蔵クリック不正防止ツール<strong>商盾</strong>は、長年IPベースのブロックを提供してきました。しかしこれまではIPv6アドレスのみをサポートしており——ほとんどのWebサイト（そして中国の悪意あるトラフィックの大部分）は依然としてIPv4上で動作しています。 </p>
 <p>つまり、保護にギャップがあったのです。重要なギャップが。 </p>
-<h2>📊 変更点（2020年12月）</h2>
+<h2><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"> 変更点（2020年12月）</h2>
 <p>Baiduは商盾の手動表示ブロックに<strong>IPv4ブロック</strong>を追加しました。以下をブロックできます。 </p>
 <ul><li>個別のIPv4アドレス</li>
 <li>IPv4アドレス範囲（最大3つのIPブロック）</li></ul>
 <div class="stats-grid">
   <div class="stat-card">
-    <div class="stat-icon">🛡️</div>
+    <div class="stat-icon"><img class="bpp-icon" src="/assets/icons/shield.svg" alt="" aria-hidden="true"></div>
     <div class="stat-number">最大1,000件</div>
     <div class="stat-label">合計ブロック上限（IP + ID + リアルタイム）</div>
   </div>
   <div class="stat-card">
-    <div class="stat-icon">🌐</div>
+    <div class="stat-icon"><img class="bpp-icon" src="/assets/icons/globe.svg" alt="" aria-hidden="true"></div>
     <div class="stat-number">IPv4 + IPv6</div>
     <div class="stat-label">デュアルプロトコル対応</div>
   </div>
   <div class="stat-card">
-    <div class="stat-icon">⚡</div>
+    <div class="stat-icon"><img class="bpp-icon" src="/assets/icons/zap.svg" alt="" aria-hidden="true"></div>
     <div class="stat-number">ほぼリアルタイム</div>
     <div class="stat-label">ブロックは数分以内に有効化</div>
   </div>
@@ -579,18 +583,18 @@
 <p><strong>仕組み:</strong></p>
 <p>1. クリックデータから不審なIPを特定（繰り返しクリック、ゼロコンバージョン、異常なパターン） 2. それらを商盾の手動ブロックリストに追加 3. それらのIPはPC / モバイル問わず検索広告を表示されなくなる </p>
 <strong>重要な制限:</strong> 商盾はユーザーがBaiduに接続する際のIPに基づいてブロックします。BaiduのIPv6展開（中国工業情報化部の要請による）のため、ユーザーがBaiduにはIPv6でアクセスしつつランディングページにはIPv4でアクセスするエッジケースがあります。その場合ブロックが適用されない可能性があり——これらのギャップにはリアルタイムIPクリックブロックを補完的に使用してください。
-<h2>📊 海外ブランドにとっての壁</h2>
+<h2><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"> 海外ブランドにとっての壁</h2>
 <strong>商盾</strong>はBaiduの広告バックエンド内にあります。利用には以下が必要です。
 <p>1. Baidu広告アカウント 2. 商盾ツールへのアクセス（中国語インターフェース） 3. IPログの定期的な監視と、不正と正当な関心を見分ける知識 </p>
 <p>Baiduキャンペーンをリモートで運用する海外チームにとって、IPログ分析が優先されることは稀です——予算が消え始めるまでは。 </p>
-<h2>📊 BPPがあなたのBaidu予算を保護する方法</h2>
+<h2><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"> BPPがあなたのBaidu予算を保護する方法</h2>
 <div class="takeaway">
-  <h4>🎯 クリック不正に対するBPPの対策</h4>
+  <h4><img class="bpp-icon" src="/assets/icons/target.svg" alt="" aria-hidden="true"> クリック不正に対するBPPの対策</h4>
   <ul>
-    <ul><li>✅ 週次でBaidu IPクリックログを監視——予算を消耗する前に不審なパターンを特定</li>
-    <li>✅ 脅威の出現に応じて商盾ブロックリストをプロアクティブに維持・更新——IPv4とIPv6の両方</li>
-    <li>✅ 手動IPブロックとリアルタイムクリック保護を組み合わせた多層防御</li>
-    <li>✅ ブロックされたIP、推定節約額、継続的脅威を含む月次英語クリック不正レポートを提供</li></ul>
+    <ul><li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 週次でBaidu IPクリックログを監視——予算を消耗する前に不審なパターンを特定</li>
+    <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 脅威の出現に応じて商盾ブロックリストをプロアクティブに維持・更新——IPv4とIPv6の両方</li>
+    <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 手動IPブロックとリアルタイムクリック保護を組み合わせた多層防御</li>
+    <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> ブロックされたIP、推定節約額、継続的脅威を含む月次英語クリック不正レポートを提供</li></ul>
 </div>
 <div class="cta-box">
 <h2>競合他社によるBaidu広告のクリックが心配ですか？</h2>

@@ -340,6 +340,10 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
 [data-theme="dark"] .prohibited-table th { background: rgba(239,68,68,.12); color: #FCA5A5; border-bottom-color: rgba(239,68,68,.3); }
 [data-theme="dark"] .prohibited-table td { border-bottom-color: var(--gray-200); color: var(--gray-600); }
 [data-theme="dark"] .prohibited-table tr:hover { background: rgba(239,68,68,.06); }
+
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
 </style>
 
   <script type="application/ld+json">
@@ -504,7 +508,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
 
         <p>Yes. Baidu gives you full control over when your ads are shown. You can schedule promotions to align with your peak seasons and pause campaigns during off-peak periods. You are not locked into year-round spending.</p>
 
-        <p>Additionally, Baidu's traffic data tools help you understand when your audience is most active. For example, travel agencies typically see search volume spike 30-60 days before major holidays. An overseas travel brand can use this data to schedule their campaigns and optimize their budget ahead of the peak window.</p>
+        <p>Also, Baidu's traffic data tools help you understand when your audience is most active. For example, travel agencies typically see search volume spike 30-60 days before major holidays. An overseas travel brand can use this data to schedule their campaigns and optimize their budget ahead of the peak window.</p>
 
         <p>Seasonal businesses benefit from Baidu PPC precisely because it is flexible. You can scale up when demand is high and scale down (or pause) when it is not — without any long-term commitment.</p>
 
@@ -556,13 +560,13 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
 
         <table class="prohibited-table">
           <thead>
-            <tr><th>🚫 Category</th><th>Examples</th><th>Status</th></tr>
+            <tr><th><img class="bpp-icon" src="/assets/icons/ban.svg" alt="" aria-hidden="true"> Category</th><th>Examples</th><th>Status</th></tr>
           </thead>
           <tbody>
-            <tr><td><strong>Gambling</strong></td><td>Online casinos, sports betting sites</td><td><span class="note-blocked">⛔ Prohibited</span></td></tr>
-            <tr><td><strong>Lottery</strong></td><td>Lottery sales, prediction services</td><td><span class="note-blocked">⛔ Prohibited</span></td></tr>
-            <tr><td><strong>Illegal goods</strong></td><td>Counterfeit goods, illegal services</td><td><span class="note-blocked">⛔ Zero tolerance</span></td></tr>
-            <tr><td><strong>Restricted industries</strong></td><td>Healthcare, finance, education (require special licenses)</td><td><span class="note-restricted">⚠️ Case-by-case</span></td></tr>
+            <tr><td><strong>Gambling</strong></td><td>Online casinos, sports betting sites</td><td><span class="note-blocked"><img class="bpp-icon" src="/assets/icons/no-entry.svg" alt="" aria-hidden="true"> Prohibited</span></td></tr>
+            <tr><td><strong>Lottery</strong></td><td>Lottery sales, prediction services</td><td><span class="note-blocked"><img class="bpp-icon" src="/assets/icons/no-entry.svg" alt="" aria-hidden="true"> Prohibited</span></td></tr>
+            <tr><td><strong>Illegal goods</strong></td><td>Counterfeit goods, illegal services</td><td><span class="note-blocked"><img class="bpp-icon" src="/assets/icons/no-entry.svg" alt="" aria-hidden="true"> Zero tolerance</span></td></tr>
+            <tr><td><strong>Restricted industries</strong></td><td>Healthcare, finance, education (require special licenses)</td><td><span class="note-restricted"><img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"> Case-by-case</span></td></tr>
           </tbody>
         </table>
 

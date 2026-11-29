@@ -352,6 +352,10 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
     @media (max-width: 640px) {
       .pricing-cards { grid-template-columns: 1fr; }
     }
+
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
 </style>
 
   <script type="application/ld+json">
@@ -511,11 +515,11 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
           </div>
         </div>
 
-        <h2>🎯 Which Pricing Model Should You Use?</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/target.svg" alt="" aria-hidden="true"> Which Pricing Model Should You Use?</h2>
 
         <p><strong>For most lead generation campaigns:</strong> Start with oCPC. It delivers the best results because Baidu's AI factors in conversion probability. Set a realistic CPA target (based on your historical data or industry benchmarks) and let the system optimize.</p>
         <div class="callout callout-tip">
-              <span class="callout-icon">✅</span>
+              <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"></span>
               <div><strong>Pro Tip:</strong> Start with CPC for 2-3 weeks to gather conversion data, then switch to oCPC. The more conversion data Baidu has, the better its AI performs — typically 20+ conversions per week is the sweet spot.</div>
             </div>
 
@@ -523,13 +527,13 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
 
         <p><strong>For brand awareness:</strong> CPM or video view optimization makes sense when you're not optimizing for immediate conversions.</p>
         <div class="callout callout-insight">
-              <span class="callout-icon">💡</span>
+              <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/lightbulb.svg" alt="" aria-hidden="true"></span>
               <div><strong>Strategic Note:</strong> Many successful B2B campaigns use a layered approach: CPM for brand awareness, CPC for keyword testing, and oCPC for conversion optimization — all running simultaneously across different campaigns.</div>
             </div>
 
         
         <div class="takeaway-box">
-          <h3>📋 Key Takeaways</h3>
+          <h3><img class="bpp-icon" src="/assets/icons/clipboard-list.svg" alt="" aria-hidden="true"> Key Takeaways</h3>
           <ul>
               <li>Start new campaigns with CPC to gather data, then switch to oCPC</li>
               <li>oCPC delivers 20-40% lower CPA through AI-powered bid optimization</li>

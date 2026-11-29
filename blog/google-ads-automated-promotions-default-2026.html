@@ -258,7 +258,11 @@
     [data-theme="dark"] .nav-links.open a { color: var(--gray-700); border-bottom-color: var(--gray-200); white-space: nowrap; }
     [data-theme="dark"] .nav-links.open a:hover, [data-theme="dark"] .nav-links.open a:active { background: rgba(99,102,241,.12); color: var(--blue); }
     .nav-mobile-panel { display: none; }
-  </style>
+  
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
+</style>
 
   <script type="application/ld+json">
 {
@@ -353,7 +357,7 @@
   <section class="article-section">
     <div class="container">
       <article class="article-content">
-    <h2 data-bpp-enh="1">⚙️ A setting nobody has to touch</h2>
+    <h2 data-bpp-enh="1"><img class="bpp-icon" src="/assets/icons/settings.svg" alt="" aria-hidden="true"> A setting nobody has to touch</h2>
 
     <p>On 12 October 2026, Google Ads starts extracting promotional offers from advertiser websites and attaching them to eligible campaigns as promotion assets. The setting is on by default at the account level, and Google is enrolling accounts automatically. Advertisers who want out have to go and find the switch.</p>
 
@@ -365,12 +369,12 @@
 
     
     <div class="stats-grid">
-      <div class="stat-card"><div class="stat-number">12 Oct</div><div class="stat-label">📅 Effective date</div></div>
+      <div class="stat-card"><div class="stat-number">12 Oct</div><div class="stat-label"><img class="bpp-icon" src="/assets/icons/calendar.svg" alt="" aria-hidden="true"> Effective date</div></div>
       <div class="stat-card"><div class="stat-number">24h</div><div class="stat-label">⏳ Serving window</div></div>
-      <div class="stat-card"><div class="stat-number">3</div><div class="stat-label">✅ Eligibility conditions</div></div>
-      <div class="stat-card"><div class="stat-number">10%</div><div class="stat-label">⚖️ UK turnover ceiling</div></div>
+      <div class="stat-card"><div class="stat-number">3</div><div class="stat-label"><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> Eligibility conditions</div></div>
+      <div class="stat-card"><div class="stat-number">10%</div><div class="stat-label"><img class="bpp-icon" src="/assets/icons/scale.svg" alt="" aria-hidden="true"> UK turnover ceiling</div></div>
     </div>
-<h2 data-bpp-enh="1">📄 What Google documented in September, and what the email added in October</h2>
+<h2 data-bpp-enh="1"><img class="bpp-icon" src="/assets/icons/file.svg" alt="" aria-hidden="true"> What Google documented in September, and what the email added in October</h2>
 
     <p>The feature is not new. Google published help documentation on automated promotions on 7 September 2026. A help article that still carries step-by-step instructions for turning the setting on, ending with an option labelled "On (recommended)", suggests the switch previously required an active choice in at least some accounts. What the October email changed is the default and the date.</p>
 
@@ -398,7 +402,7 @@
 
     <p>Nor has Google said how many accounts already had the setting on, or whether an account that had previously chosen Off will keep that choice after 12 October. Checking the setting on or after the date is the only way to be sure.</p>
 
-    <h2 data-bpp-enh="1">🔍 The four details that decide your exposure</h2>
+    <h2 data-bpp-enh="1"><img class="bpp-icon" src="/assets/icons/search.svg" alt="" aria-hidden="true"> The four details that decide your exposure</h2>
 
     <p><strong>Eligibility is narrower than the headlines suggest.</strong> Three conditions have to hold: an active Search or Performance Max campaign, location assets attached, and no manual promotions currently running on that campaign. Google's help article says this includes Local Ad campaigns. A campaign already running a manual promotion is bypassed. If no campaign in the account has location assets linked, the feature does not apply at all.</p>
 
@@ -409,8 +413,8 @@
     <p><strong>Assets with zero impressions do not appear in reporting.</strong> Promotion assets appear in the Assets view only once they have served. An offer Google attached but never showed leaves no record. The audit trail covers what ran, not what was generated.</p>
 
     
-    <div class="callout callout-warning"><strong>💡 The cheapest control is your own page</strong><p>Google cannot yet read promotion start and end dates from a page, so the system's test of whether an offer is live is whether the offer is still visible. A sale banner left standing after the sale has ended still reads as a live offer to a machine. Before 12 October, search your own site for the percent sign, "off", "sale", "free" and "discount", and take down or clearly end anything that no longer applies.</p></div>
-<h2 data-bpp-enh="1">⚖️ Who carries the claim</h2>
+    <div class="callout callout-warning"><strong><img class="bpp-icon" src="/assets/icons/lightbulb.svg" alt="" aria-hidden="true"> The cheapest control is your own page</strong><p>Google cannot yet read promotion start and end dates from a page, so the system's test of whether an offer is live is whether the offer is still visible. A sale banner left standing after the sale has ended still reads as a live offer to a machine. Before 12 October, search your own site for the percent sign, "off", "sale", "free" and "discount", and take down or clearly end anything that no longer applies.</p></div>
+<h2 data-bpp-enh="1"><img class="bpp-icon" src="/assets/icons/scale.svg" alt="" aria-hidden="true"> Who carries the claim</h2>
 
     <p>This is where the change stops being an efficiency story.</p>
 
@@ -420,7 +424,7 @@
 
     <p>Google also says broader campaign performance "often improves significantly" when promotions run, even where clicks on the promotion itself look low. The help page offers no figures behind that. Third-party estimates of the click-through effect range from roughly 10% to 20% depending on the publisher. When a spread that wide circulates without a primary figure, the number worth trusting is the account's own.</p>
 
-    <h2 data-bpp-enh="1">✅ Three responses, and one audit</h2>
+    <h2 data-bpp-enh="1"><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> Three responses, and one audit</h2>
 
     <p><strong>Leave it on, and clean the website.</strong> The practical control is the page. Every expired offer still visible is a live input. Search your own site for "off", "sale", "free", "offer", "discount" and the percent sign, then take down or clearly end what no longer applies. Put an offer's conditions in the same sentence as the headline discount rather than in the small print, because the extraction reads what is prominent.</p>
 
@@ -430,7 +434,7 @@
 
     <p><strong>Then audit.</strong> In Assets, filter by asset type and select Promotion. Assets Google added carry "Google AI" in the Added by column, and hovering shows the sourcing detail. Check a week after any change rather than once — and remember the limit above: anything that never served will not be listed.</p>
 
-    <h2 data-bpp-enh="1">🌏 The same decision, decided the other way in China</h2>
+    <h2 data-bpp-enh="1"><img class="bpp-icon" src="/assets/icons/earth.svg" alt="" aria-hidden="true"> The same decision, decided the other way in China</h2>
 
     <p>This is the part that matters if China is on your roadmap.</p>
 
@@ -460,7 +464,7 @@
 
     <p>Neither posture travels. That is the finding.</p>
 
-    <h2 data-bpp-enh="1">🏢 Where Baidu PPC Pro comes in</h2>
+    <h2 data-bpp-enh="1"><img class="bpp-icon" src="/assets/icons/building.svg" alt="" aria-hidden="true"> Where Baidu PPC Pro comes in</h2>
 
     <p>The China side of that split has four prerequisites, and none of them change when Google changes a default.</p>
 
@@ -472,7 +476,7 @@
 
     <p><strong>Landing pages that answer the search.</strong> Chinese-language pages that resolve the comparison the user just typed. Traffic to a page that reads as translated is traffic already paid for and then lost.</p>
 
-    <h2 data-bpp-enh="1">📅 What to watch after 12 October, and notes on the source</h2>
+    <h2 data-bpp-enh="1"><img class="bpp-icon" src="/assets/icons/calendar.svg" alt="" aria-hidden="true"> What to watch after 12 October, and notes on the source</h2>
 
     <p>Three things are worth tracking once the default takes effect.</p>
 
@@ -512,7 +516,7 @@
 </div>
 
       <div data-bpp-sources="1">
-        <p><strong>📚 Sources</strong></p>
+        <p><strong><img class="bpp-icon" src="/assets/icons/books.svg" alt="" aria-hidden="true"> Sources</strong></p>
         <ul><li>Source: <a href="https://www.searchengineroundtable.com/" target="_blank" rel="noopener nofollow">Google Ads advertiser email, published by Search Engine Roundtable; Google Ads help article \&quot;About automated promotions\</a></li></ul>
       </div>
 </article>

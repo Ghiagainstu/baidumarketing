@@ -343,6 +343,10 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
 .platform-card .desc { font-size: .85rem; color: var(--gray-600); }
 [data-theme="dark"] .platform-card { background: var(--gray-100); border-color: var(--gray-200); }
 
+
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
 </style>
 
   <script type="application/ld+json">
@@ -457,17 +461,17 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
 
         <div class="platforms-grid">
           <div class="platform-card">
-            <div class="icon">🔗</div>
+            <div class="icon"><img class="bpp-icon" src="/assets/icons/link.svg" alt="" aria-hidden="true"></div>
             <div class="name">Tracking URL</div>
             <div class="desc">Add a third-party tracking domain to your ads</div>
           </div>
           <div class="platform-card">
-            <div class="icon">🔄</div>
+            <div class="icon"><img class="bpp-icon" src="/assets/icons/refresh-cw.svg" alt="" aria-hidden="true"></div>
             <div class="name">Domain Change</div>
             <div class="desc">Request to change your account's registered domain</div>
           </div>
           <div class="platform-card">
-            <div class="icon">➕</div>
+            <div class="icon"><img class="bpp-icon" src="/assets/icons/plus.svg" alt="" aria-hidden="true"></div>
             <div class="name">New Account</div>
             <div class="desc">Open a separate account for a different domain</div>
           </div>
@@ -489,7 +493,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
         <p>Once you have your tracking URL ready, send it to your Baidu customer service or your agency. Baidu's censorship team reviews it — this typically takes a few days. After approval, your tracking tool can sync with your account.</p>
 
         <div class="callout callout-tip">
-          <span class="callout-icon">✅</span>
+          <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"></span>
           <div><strong>Key rule:</strong> The tracking URL must redirect back to your registered domain. You cannot redirect to any other domain. If your tracking setup tries to send users anywhere else, Baidu will block it.</div>
         </div>
 
@@ -504,7 +508,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
 
         <div class="option-compare">
           <div class="option-row">
-            <div class="option-row-label"><span class="icon">🔗</span><span class="name">Tracking URL</span></div>
+            <div class="option-row-label"><span class="icon"><img class="bpp-icon" src="/assets/icons/link.svg" alt="" aria-hidden="true"></span><span class="name">Tracking URL</span></div>
             <div class="option-row-meta">
               <div class="option-meta-cell"><div class="option-meta-label">Best For</div><div class="option-meta-value">Third-party tracking tools</div></div>
               <div class="option-meta-cell"><div class="option-meta-label">Timeline</div><div class="option-meta-value">A few days</div></div>
@@ -512,7 +516,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
             </div>
           </div>
           <div class="option-row">
-            <div class="option-row-label"><span class="icon">🔄</span><span class="name">Domain Change</span></div>
+            <div class="option-row-label"><span class="icon"><img class="bpp-icon" src="/assets/icons/refresh-cw.svg" alt="" aria-hidden="true"></span><span class="name">Domain Change</span></div>
             <div class="option-row-meta">
               <div class="option-meta-cell"><div class="option-meta-label">Best For</div><div class="option-meta-value">Rebranding or site migration</div></div>
               <div class="option-meta-cell"><div class="option-meta-label">Timeline</div><div class="option-meta-value">Varies (request-based)</div></div>
@@ -520,7 +524,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
             </div>
           </div>
           <div class="option-row">
-            <div class="option-row-label"><span class="icon">➕</span><span class="name">New Account</span></div>
+            <div class="option-row-label"><span class="icon"><img class="bpp-icon" src="/assets/icons/plus.svg" alt="" aria-hidden="true"></span><span class="name">New Account</span></div>
             <div class="option-row-meta">
               <div class="option-meta-cell"><div class="option-meta-label">Best For</div><div class="option-meta-value">Multiple domains simultaneously</div></div>
               <div class="option-meta-cell"><div class="option-meta-label">Timeline</div><div class="option-meta-value">1–2 weeks</div></div>
@@ -530,12 +534,12 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
         </div>
 
         <div class="callout callout-warning">
-          <span class="callout-icon">⚠️</span>
+          <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"></span>
           <div><strong>Heads up:</strong> If you register a second account, you will have to monitor and manage your Baidu data separately across both accounts. There is no cross-account reporting by default — plan your reporting setup accordingly.</div>
         </div>
 
         <div class="takeaway-box">
-          <h3>📋 Key Takeaways</h3>
+          <h3><img class="bpp-icon" src="/assets/icons/clipboard-list.svg" alt="" aria-hidden="true"> Key Takeaways</h3>
           <ul>
             <li>Tracking URL approval is required before any third-party tracking tool can sync with Baidu</li>
             <li>The tracking URL must redirect to your registered domain — no other destination is allowed</li>
@@ -545,14 +549,14 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
           </ul>
         </div>
 
-        <h2>🤔 Which Option Fits Your Situation?</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/thought-bubble.svg" alt="" aria-hidden="true"> Which Option Fits Your Situation?</h2>
 
         <p>The domain rules on Baidu trip up a lot of foreign advertisers, especially those coming from Google or Meta where multi-domain tracking is straightforward. The approval processes, entity verification, and industry restrictions are specific to Baidu's compliance requirements.</p>
 
         <p>At Baidu PPC Pro, we handle domain requests for our clients regularly — tracking URL approvals, domain changes, and multi-account setups. If you are stuck on a domain issue, we can tell you which option applies and handle the paperwork.</p>
 
         <div class="cta-box">
-          <h3>🚀 Get Your Domain Situation Sorted</h3>
+          <h3><img class="bpp-icon" src="/assets/icons/rocket.svg" alt="" aria-hidden="true"> Get Your Domain Situation Sorted</h3>
           <p>Tell us what you are trying to do — tracking setup, domain change, or multi-account. We will guide you through Baidu's requirements.</p>
           <a href="/contact" class="cta-button">Contact Us &rarr;</a>
         </div>

@@ -248,7 +248,11 @@
       html[lang="ko"] .nav-links { gap: 12px; font-size: .8rem; }
     html[lang="ko"] .nav-links a { white-space: nowrap; }
     html[lang="ko"] .nav-cta { font-size: .82rem; padding: 8px 18px; }
-  </style>
+  
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
+</style>
 
   <script type="application/ld+json">
 {
@@ -364,17 +368,17 @@
 
 <div class="stats-grid">
   <div class="stat-card">
-    <div class="stat-icon">📢</div>
+    <div class="stat-icon"><img class="bpp-icon" src="/assets/icons/megaphone.svg" alt="" aria-hidden="true"></div>
     <div class="stat-number">5월 22일</div>
     <div class="stat-label">종료 예고 발표</div>
   </div>
   <div class="stat-card">
-    <div class="stat-icon">🚫</div>
+    <div class="stat-icon"><img class="bpp-icon" src="/assets/icons/ban.svg" alt="" aria-hidden="true"></div>
     <div class="stat-number">6월 5일</div>
     <div class="stat-label">신규 추가/수정 불가</div>
   </div>
   <div class="stat-card">
-    <div class="stat-icon">🗑️</div>
+    <div class="stat-icon"><img class="bpp-icon" src="/assets/icons/trash.svg" alt="" aria-hidden="true"></div>
     <div class="stat-number">이관 기간</div>
     <div class="stat-label">기존 URL 유효, 삭제 가능</div>
   </div>
@@ -382,23 +386,23 @@
 
 <h2>어떤 시나리오에 해당하는가?</h2>
 
-<p>| <strong>1</strong> | 광고 소재 URL = 광고 그룹 URL | ✅ 조치 불필요. |</p>
-<p>| <strong>2</strong> | 광고 소재 URL = 광고 그룹 URL + 트래킹 파라미터 | ⚠️ 광고 그룹 레벨에서 `{creative}` 와일드카드 사용하여 각 광고 소재 추적. |</p>
-<p>| <strong>3</strong> | 광고 소재 URL ≠ 광고 그룹 URL, 그러나 모든 광고 소재에서 동일 URL | ⚠️ URL을 광고 그룹 레벨로 이동. |</p>
-<p>| <strong>4</strong> | 각 광고 소재에서 다른 URL | 🔧 재구성: 1제품 = 1 광고 그룹. URL은 키워드 레벨 또는 광고 그룹 레벨에서 설정. |</p>
+<p>| <strong>1</strong> | 광고 소재 URL = 광고 그룹 URL | <img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 조치 불필요. |</p>
+<p>| <strong>2</strong> | 광고 소재 URL = 광고 그룹 URL + 트래킹 파라미터 | <img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"> 광고 그룹 레벨에서 `{creative}` 와일드카드 사용하여 각 광고 소재 추적. |</p>
+<p>| <strong>3</strong> | 광고 소재 URL ≠ 광고 그룹 URL, 그러나 모든 광고 소재에서 동일 URL | <img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"> URL을 광고 그룹 레벨로 이동. |</p>
+<p>| <strong>4</strong> | 각 광고 소재에서 다른 URL | <img class="bpp-icon" src="/assets/icons/wrench.svg" alt="" aria-hidden="true"> 재구성: 1제품 = 1 광고 그룹. URL은 키워드 레벨 또는 광고 그룹 레벨에서 설정. |</p>
 
 <div class="callout tip">
-  <strong>💡 이관 마감일:</strong> 2025년 6월 5일. 이날 이후, 광고 소재 레벨 URL 신규 추가/수정 불가. 기존 URL은 계속 게재되지만 수정 불가— 삭제만 가능. 지금 이관을 시작하여 강제 중단을 피하세요.
+  <strong><img class="bpp-icon" src="/assets/icons/lightbulb.svg" alt="" aria-hidden="true"> 이관 마감일:</strong> 2025년 6월 5일. 이날 이후, 광고 소재 레벨 URL 신규 추가/수정 불가. 기존 URL은 계속 게재되지만 수정 불가— 삭제만 가능. 지금 이관을 시작하여 강제 중단을 피하세요.
 </div>
 
 <h2>6월 5일 이후의 변화</h2>
 
 <ul>
-<li>❌ 신규 광고 소재 레벨 URL 추가 불가</li>
-<li>❌ 기존 광고 소재 레벨 URL 수정 불가</li>
-<li>✅ 기존 광고 소재 레벨 URL 삭제 가능</li>
-<li>✅ 기존 URL은 삭제까지 계속 게재</li>
-<li>✅ 광고 그룹 레벨·키워드 레벨 URL 완전 지원</li>
+<li><img class="bpp-icon" src="/assets/icons/x.svg" alt="" aria-hidden="true"> 신규 광고 소재 레벨 URL 추가 불가</li>
+<li><img class="bpp-icon" src="/assets/icons/x.svg" alt="" aria-hidden="true"> 기존 광고 소재 레벨 URL 수정 불가</li>
+<li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 기존 광고 소재 레벨 URL 삭제 가능</li>
+<li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 기존 URL은 삭제까지 계속 게재</li>
+<li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 광고 그룹 레벨·키워드 레벨 URL 완전 지원</li>
 
 </ul><h2>실용적인 이관 단계</h2>
 
@@ -427,12 +431,12 @@
 <h2>BPP의 대응</h2>
 
 <div class="takeaway">
-  <h4>🎯 이관 체크리스트</h4>
+  <h4><img class="bpp-icon" src="/assets/icons/target.svg" alt="" aria-hidden="true"> 이관 체크리스트</h4>
   <ul>
     <ul>
-<li>✅ 계정 점검하여 해당 시나리오 확인</li>
-    <li>✅ 6월 5일까지 이관 완료하여 중단 방지</li>
-    <li>✅ BPP 관리 계정에서 이관 작업 전담 대행</li>
+<li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 계정 점검하여 해당 시나리오 확인</li>
+    <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 6월 5일까지 이관 완료하여 중단 방지</li>
+    <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> BPP 관리 계정에서 이관 작업 전담 대행</li>
   </ul></ul>
 </div>
 

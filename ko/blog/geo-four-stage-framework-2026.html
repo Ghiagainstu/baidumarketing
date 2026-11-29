@@ -269,7 +269,11 @@
     [data-theme="dark"] .platform-pill.doubao { background: rgba(154,52,18,.15); border-color: #F97316; color: #FDBA74; }
     [data-theme="dark"] .platform-pill.deepseek { background: rgba(6,95,70,.15); border-color: #10B981; color: #6EE7B7; }
     [data-theme="dark"] .platform-pill.tongyi { background: rgba(91,33,182,.15); border-color: #8B5CF6; color: #C4B5FD; }
-  </style>
+  
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
+</style>
 
   <script type="application/ld+json">
 {
@@ -369,22 +373,22 @@
     <p>博枢知耀 연구팀이 발표한 이 연구는 Princeton KDD 2024의 GEO 방법론 논문과 GEO 레드북 2026의 통찰을 4단계 구현 프레임워크로 통합합니다. 이는 중국 시장에서의 첫 체계적 GEO 실행 방법론이며, 4.4억 명의 월간 활성 사용자가 정보 수집에 AI 애플리케이션을 활용하고 GEO 시장이 285억 위안에서 800억 위안으로 확장되는 시점에 도착했습니다.</p>
 
     <div class="platform-pills">
-      <span class="platform-pill baidu">🔍 바이두 AI</span>
-      <span class="platform-pill doubao">🤖 더우바오</span>
-      <span class="platform-pill deepseek">🧠 DeepSeek</span>
-      <span class="platform-pill tongyi">📚 통이첸원</span>
+      <span class="platform-pill baidu"><img class="bpp-icon" src="/assets/icons/search.svg" alt="" aria-hidden="true"> 바이두 AI</span>
+      <span class="platform-pill doubao"><img class="bpp-icon" src="/assets/icons/bot.svg" alt="" aria-hidden="true"> 더우바오</span>
+      <span class="platform-pill deepseek"><img class="bpp-icon" src="/assets/icons/brain.svg" alt="" aria-hidden="true"> DeepSeek</span>
+      <span class="platform-pill tongyi"><img class="bpp-icon" src="/assets/icons/books.svg" alt="" aria-hidden="true"> 통이첸원</span>
     </div>
 
     <p>해외 브랜드에게 이 프레임워크는 격려이자 냉철한 현실 인식입니다. 격려가 되는 것은 체계적인 접근이 효과가 있음을 확인하기 때문입니다——Princeton 연구는 올바른 방법 조합이 AI 생성 답변에서 브랜드 가시성을 약 40% 향상시킬 수 있음을 보여주었습니다. 냉철하게 만드는 것은 대부분의 해외 브랜드가 기껏해야 1단계에 머물러 있다는 사실입니다.</p>
 
     <div class="stats-grid">
-      <div class="stat-card"><div class="stat-number">4.4억+</div><div class="stat-label">👥 AI 앱 MAU (중국 2026)</div></div>
-      <div class="stat-card"><div class="stat-number">285→800억</div><div class="stat-label">📈 GEO 시장 확장 (위안)</div></div>
-      <div class="stat-card"><div class="stat-number">약40%</div><div class="stat-label">📊 가시성 향상 (올바른 방법)</div></div>
-      <div class="stat-card"><div class="stat-number">4단계</div><div class="stat-label">🏗️ 구현 프레임워크</div></div>
+      <div class="stat-card"><div class="stat-number">4.4억+</div><div class="stat-label"><img class="bpp-icon" src="/assets/icons/users.svg" alt="" aria-hidden="true"> AI 앱 MAU (중국 2026)</div></div>
+      <div class="stat-card"><div class="stat-number">285→800억</div><div class="stat-label"><img class="bpp-icon" src="/assets/icons/trending-up.svg" alt="" aria-hidden="true"> GEO 시장 확장 (위안)</div></div>
+      <div class="stat-card"><div class="stat-number">약40%</div><div class="stat-label"><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"> 가시성 향상 (올바른 방법)</div></div>
+      <div class="stat-card"><div class="stat-number">4단계</div><div class="stat-label"><img class="bpp-icon" src="/assets/icons/building-2.svg" alt="" aria-hidden="true"> 구현 프레임워크</div></div>
     </div>
 
-    <h2>🏗️ 프레임워크 개요</h2>
+    <h2><img class="bpp-icon" src="/assets/icons/building-2.svg" alt="" aria-hidden="true"> 프레임워크 개요</h2>
 
     <p>4단계 모델은 단순한 전제에 기반합니다: AI의 브랜드 인식은 계층적이며, 즉각적이지 않습니다. 상위 단계로 건너뛸 수 없습니다.</p>
 
@@ -414,7 +418,7 @@
       </tbody>
     </table>
 
-    <h2>📐 순서가 중요한 이유</h2>
+    <h2><img class="bpp-icon" src="/assets/icons/ruler.svg" alt="" aria-hidden="true"> 순서가 중요한 이유</h2>
 
     <p>이 연구의 가장 중요한 통찰은 4단계 자체가 아니라 그 순서에 있습니다. Princeton 연구는 일부 GEO 방법이 가시성 향상에 실패할 뿐만 아니라 잘못된 순서나 조합으로 적용될 때 적극적으로 저하시킨다는 것을 입증했습니다.</p>
 
@@ -424,7 +428,7 @@
       <strong>인사이트: 순서가 경쟁 우위입니다.</strong> Princeton 연구는 일부 GEO 방법이 잘못된 순서로 적용될 때 가시성을 적극적으로 저하시킨다는 것을 발견했습니다. 이는 1단계(정보 인프라)를 수정하기 전에 3단계(신뢰 네트워크 구축)로 서두르는 것이 아무것도 하지 않는 것보다 브랜드에 더 해로울 수 있음을 의미합니다. 단계를 체계적으로 밟는 해외 브랜드는 단계를 건너뛰는 국내 경쟁사를 능가할 수 있습니다.
     </div>
 
-    <h2>🚧 해외 브랜드가 막히는 지점</h2>
+    <h2><img class="bpp-icon" src="/assets/icons/construction.svg" alt="" aria-hidden="true"> 해외 브랜드가 막히는 지점</h2>
 
     <p>중국에서 사업을 하는 해외 기업에게 4단계 프레임워크는 국내 경쟁사와는 다른 세 가지 구체적 실패 지점을 드러냅니다.</p>
 
@@ -438,7 +442,7 @@
       <strong>경고: 대부분의 해외 브랜드는 0단계에 갇혀 있습니다.</strong> 4단계 프레임워크는 이미 GEO를 전략으로 채택했다고 가정합니다. 그러나 중국에 진출하는 해외 브랜드에게 전제 질문은: 1단계를 시작하기 위한 운영 인프라(사업체, 중국어 운영, 플랫폼 접근)를 갖추고 있습니까? 국내 운영자 없이는 프레임워크는 차 없는 지도일 뿐입니다.
     </div>
 
-    <h2>✅ BPP가 이에 대해 하는 일</h2>
+    <h2><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> BPP가 이에 대해 하는 일</h2>
 
     <p>4단계 프레임워크는 지도입니다. 해외 브랜드에게 문제는 누가 차를 운전하느냐입니다.</p>
 
@@ -462,7 +466,7 @@
       <strong>핵심 요점:</strong> 4단계 GEO 프레임워크(정보 인프라→콘텐츠→신뢰 네트워크→모니터링)는 중국 시장을 위한 최초의 체계적 구현 방법론입니다. 순서가 중요합니다: Princeton 연구는 잘못된 순서의 방법이 가시성을 저하시킨다는 것을 확인했습니다. 해외 브랜드는 세 가지 특정 실패 지점——기초 격차, 콘텐츠-언어 불일치, 신뢰 네트워크 접근 불능——에 직면하며, 올바른 순서로 전체 4단계를 실행할 국내 운영자가 필요합니다.
     </div>
             <div data-bpp-sources="1">
-        <p><strong>📚 출처</strong></p>
+        <p><strong><img class="bpp-icon" src="/assets/icons/books.svg" alt="" aria-hidden="true"> 출처</strong></p>
         <ul><li>출처: <a href="https://news.sohu.com/a/1044116916_122883513" target="_blank" rel="noopener nofollow">博枢知耀 / Princeton KDD 2024 / GEO 레드북 2026</a></li></ul>
       </div>
 </article>

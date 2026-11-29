@@ -249,7 +249,11 @@
     [data-theme="dark"] .nav-links.open a { color: var(--gray-700); border-bottom-color: var(--gray-200); white-space: nowrap; }
     [data-theme="dark"] .nav-links.open a:hover, [data-theme="dark"] .nav-links.open a:active { background: rgba(99,102,241,.12); color: var(--blue); }
     .nav-mobile-panel { display: none; }
-  </style>
+  
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
+</style>
 
   <script type="application/ld+json">
 {
@@ -352,12 +356,12 @@
 
 <div class="stats-grid">
   <div class="stat-card">
-    <div class="stat-icon">🔄</div>
+    <div class="stat-icon"><img class="bpp-icon" src="/assets/icons/refresh-cw.svg" alt="" aria-hidden="true"></div>
     <div class="stat-number">CRM 인계</div>
     <div class="stat-label">서드파티 CRM으로 실시간 대화 동기화</div>
   </div>
   <div class="stat-card">
-    <div class="stat-icon">📞</div>
+    <div class="stat-icon"><img class="bpp-icon" src="/assets/icons/phone.svg" alt="" aria-hidden="true"></div>
     <div class="stat-number">전화번호 공유</div>
     <div class="stat-label">상담원 전화번호를 리드에게 자동 전송</div>
   </div>
@@ -388,7 +392,7 @@
 <p>AiFanFan의 경우 상담원이 등록한 보안 전화번호를 자동 가져옵니다. 다른 CRM의 경우 상담원 프로필에 설정된 전화번호를 사용합니다.</p>
 
 <div class="callout tip">
-  <span class="callout-icon">💡</span>
+  <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/lightbulb.svg" alt="" aria-hidden="true"></span>
   <p><strong>핵심 인사이트:</strong> 이것은 상당한 변화입니다. 리드가 콜백을 기다리는 대신, 관심이 있는 바로 그 시점에 실제 사람과 직접 연결됩니다.</p>
 </div>
 
@@ -405,7 +409,7 @@
 <p>이 업데이트로 인계가 즉시 가능하고 가시화됩니다. CRM에 연결된 팀은 어디에 있든 대화를 실시간으로 확인하고 개입할 수 있습니다. 전화번호 공유로 리드는 폼 제출이 아니라 직접적인 연결을 얻습니다.</p>
 
 <div class="callout warning">
-  <span class="callout-icon">⚠️</span>
+  <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"></span>
   <p><strong>해외 기업의 과제:</strong> 이 기능을 사용하려면 바이두의 QiaoCang 플랫폼과 통합할 수 있는 CRM과 고객 서비스 상담원용 중국 전화번호가 필요합니다. 둘 다 없는 경우, 이 기능은 존재하지만 아직 사용할 수 없습니다.</p>
 </div>
 
@@ -437,7 +441,7 @@
     
       
               <div data-bpp-sources="1">
-        <p><strong>📚 출처</strong></p>
+        <p><strong><img class="bpp-icon" src="/assets/icons/books.svg" alt="" aria-hidden="true"> 출처</strong></p>
         <ul><li>출처: <a href="https://yingxiao.baidu.com/product/active/detail?detailId=2721&amp;from=oneweb" target="_blank" rel="noopener nofollow">百度营销学堂</a></li></ul>
       </div>
 </article>

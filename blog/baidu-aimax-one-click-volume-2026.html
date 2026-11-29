@@ -258,7 +258,11 @@
     [data-theme="dark"] .nav-links.open a { color: var(--gray-700); border-bottom-color: var(--gray-200); white-space: nowrap; }
     [data-theme="dark"] .nav-links.open a:hover, [data-theme="dark"] .nav-links.open a:active { background: rgba(99,102,241,.12); color: var(--blue); }
     .nav-mobile-panel { display: none; }
-  </style>
+  
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
+</style>
 
   <script type="application/ld+json">
 {
@@ -353,7 +357,7 @@
   <section class="article-section">
     <div class="container">
       <article class="article-content">
-    <h2 data-bpp-enh="1">🔀 Baidu moved one more manual control inside AIMax</h2>
+    <h2 data-bpp-enh="1"><img class="bpp-icon" src="/assets/icons/shuffle.svg" alt="" aria-hidden="true"> Baidu moved one more manual control inside AIMax</h2>
 
     <p>Baidu has consolidated one of the most-used manual levers in its feed advertising system — "one-click volume", the button that lets an operator push extra budget into a plan when it needs momentum — into AIMax, its automated bidding mode. Under the change, the manual mode will no longer accept new one-click volume settings.</p>
 
@@ -363,12 +367,12 @@
 
     
     <div class="stats-grid">
-      <div class="stat-card"><div class="stat-number">10–20%</div><div class="stat-label">💰 Budget the system may call</div></div>
-      <div class="stat-card"><div class="stat-number">44.2%</div><div class="stat-label">📊 Advertiser penetration</div></div>
-      <div class="stat-card"><div class="stat-number">6,000</div><div class="stat-label">🏢 Accounts fully delegated</div></div>
-      <div class="stat-card"><div class="stat-number">3</div><div class="stat-label">⚙️ Upgrades in the notice</div></div>
+      <div class="stat-card"><div class="stat-number">10–20%</div><div class="stat-label"><img class="bpp-icon" src="/assets/icons/coins.svg" alt="" aria-hidden="true"> Budget the system may call</div></div>
+      <div class="stat-card"><div class="stat-number">44.2%</div><div class="stat-label"><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"> Advertiser penetration</div></div>
+      <div class="stat-card"><div class="stat-number">6,000</div><div class="stat-label"><img class="bpp-icon" src="/assets/icons/building.svg" alt="" aria-hidden="true"> Accounts fully delegated</div></div>
+      <div class="stat-card"><div class="stat-number">3</div><div class="stat-label"><img class="bpp-icon" src="/assets/icons/settings.svg" alt="" aria-hidden="true"> Upgrades in the notice</div></div>
     </div>
-<h2 data-bpp-enh="1">📋 What the notice changes, and where it applies</h2>
+<h2 data-bpp-enh="1"><img class="bpp-icon" src="/assets/icons/clipboard-list.svg" alt="" aria-hidden="true"> What the notice changes, and where it applies</h2>
 
     <p>The document sets out three capability upgrades, and states that all three act on the AIMax mode in feed advertising.</p>
 
@@ -380,7 +384,7 @@
 
     <p>One boundary matters for reading the rest: this notice governs feed advertising. AIMax as a product spans both search and feed, but the three changes described here are feed-side. Nothing in this document alters search bidding mechanics.</p>
 
-    <h2 data-bpp-enh="1">🎛️ One-click volume now exists only inside AIMax</h2>
+    <h2 data-bpp-enh="1"><img class="bpp-icon" src="/assets/icons/sliders.svg" alt="" aria-hidden="true"> One-click volume now exists only inside AIMax</h2>
 
     <p>Worth being precise about what "no longer supported" means, because it is easy to overread in either direction.</p>
 
@@ -390,7 +394,7 @@
 
     <p>The practical question for an account is how many plans still depend on manual-mode one-click volume. Those will keep working, and they will keep working until they do not. An account that has not inventoried them is relying on a mechanism with an announced end and no announced date.</p>
 
-    <h2 data-bpp-enh="1">💰 Ten to twenty percent, and the default that enables it</h2>
+    <h2 data-bpp-enh="1"><img class="bpp-icon" src="/assets/icons/coins.svg" alt="" aria-hidden="true"> Ten to twenty percent, and the default that enables it</h2>
 
     <p>This is the clause to read twice, and it needs its two layers separated.</p>
 
@@ -405,8 +409,8 @@
     <p>The notice also provides a custom mode, covering immediate effect, scheduled windows and weekly cycles, where the operator sets the terms. Project level defaults to automatic; the plan level defaults to off.</p>
 
     
-    <div class="callout callout-warning"><strong>⚠️ Two defaults, and only one of them is reassuring</strong><p>Smart volume is off by default at project level, so nothing is charged unless someone turns it on. But the mode underneath defaults to automatic, and automatic mode is where the system decides to call 10 to 20 percent of the project budget. Switching the capability on to test it, without checking the mode, is opting into an automatic budget call rather than a manual one.</p></div>
-<h2 data-bpp-enh="1">🖼️ Creative derivation became a switch, and turning it off has a cost</h2>
+    <div class="callout callout-warning"><strong><img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"> Two defaults, and only one of them is reassuring</strong><p>Smart volume is off by default at project level, so nothing is charged unless someone turns it on. But the mode underneath defaults to automatic, and automatic mode is where the system decides to call 10 to 20 percent of the project budget. Switching the capability on to test it, without checking the mode, is opting into an automatic budget call rather than a manual one.</p></div>
+<h2 data-bpp-enh="1"><img class="bpp-icon" src="/assets/icons/image.svg" alt="" aria-hidden="true"> Creative derivation became a switch, and turning it off has a cost</h2>
 
     <p>The derivation switch is the change most likely to produce an unpleasant surprise, because the two directions are not symmetric.</p>
 
@@ -418,7 +422,7 @@
 
     <p>Two carve-outs are stated. Accounts on the no-derivation copying list, and financial-industry accounts, get the switch set to off by default when they enable AIMax — the more conservative setting is the default for them.</p>
 
-    <h2 data-bpp-enh="1">🎯 What this changes for an overseas brand's account</h2>
+    <h2 data-bpp-enh="1"><img class="bpp-icon" src="/assets/icons/target.svg" alt="" aria-hidden="true"> What this changes for an overseas brand's account</h2>
 
     <p>Three adjustments, ordered by how soon they bite.</p>
 
@@ -430,7 +434,7 @@
 
     <p>None of this is exotic. It is the ordinary work of keeping control of an account while a platform shifts the default path toward automation.</p>
 
-    <h2 data-bpp-enh="1">🏢 Where Baidu PPC Pro comes in</h2>
+    <h2 data-bpp-enh="1"><img class="bpp-icon" src="/assets/icons/building.svg" alt="" aria-hidden="true"> Where Baidu PPC Pro comes in</h2>
 
     <p>The China side of this has four prerequisites, and none of them changes with a product notice.</p>
 
@@ -442,7 +446,7 @@
 
     <p><strong>Landing pages that answer the search.</strong> Chinese-language pages that resolve the comparison the user just typed. Traffic to a page that reads as translated is traffic already paid for and then lost.</p>
 
-    <h2 data-bpp-enh="1">📅 What to watch, and notes on the source</h2>
+    <h2 data-bpp-enh="1"><img class="bpp-icon" src="/assets/icons/calendar.svg" alt="" aria-hidden="true"> What to watch, and notes on the source</h2>
 
     <p>Four things would settle what is still open.</p>
 

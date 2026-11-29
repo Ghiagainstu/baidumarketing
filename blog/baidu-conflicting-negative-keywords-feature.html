@@ -355,6 +355,10 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
     [data-theme="dark"] .article-content h2 { color: var(--gray-900); }
     [data-theme="dark"] .article-content h3 { color: var(--gray-700); }
     [data-theme="dark"] .article-meta { color: var(--gray-400); }
+
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
 </style>
 
   <script type="application/ld+json">
@@ -460,7 +464,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
         <p>Baidu's AI-powered advertising platform, Qingge, uses natural language prompts — not manual keyword lists — to find your target audience. This approach is powerful, but it creates a new problem: what happens when your negative keywords contradict what the AI thinks you want?</p>
         <p>Baidu just released a tool to answer that question.</p>
 
-        <h2>📋 The Basics: Marketing Points vs. Negative Keywords</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/clipboard-list.svg" alt="" aria-hidden="true"> The Basics: Marketing Points vs. Negative Keywords</h2>
         <table class="comparison-table">
           <thead><tr><th>Concept</th><th>What It Means</th><th>Priority</th></tr></thead>
           <tbody>
@@ -470,10 +474,10 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
         </table>
 
         <div class="callout callout-warning">
-          <strong>⚠️ Important Rule:</strong> When a user's search matches a Marketing Point, negative keywords do NOT block the ad — even if the search term contains them. Marketing Points always win.
+          <strong><img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"> Important Rule:</strong> When a user's search matches a Marketing Point, negative keywords do NOT block the ad — even if the search term contains them. Marketing Points always win.
         </div>
 
-        <h2>🔍 What Is a "Conflicting Negative Keyword"?</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/search.svg" alt="" aria-hidden="true"> What Is a "Conflicting Negative Keyword"?</h2>
         <p>A conflicting negative keyword is one that overlaps with your campaign's Marketing Points. For example:</p>
         <ul>
           <li>Your campaign has Marketing Point: <strong>"English speaking training"</strong></li>
@@ -496,20 +500,20 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
           </li>
         </ol>
 
-        <h2>📈 Why This Matters for Performance</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/trending-up.svg" alt="" aria-hidden="true"> Why This Matters for Performance</h2>
 <div class="stats-grid">
   <div class="stat-card">
-    <div class="stat-icon">🎯</div>
+    <div class="stat-icon"><img class="bpp-icon" src="/assets/icons/target.svg" alt="" aria-hidden="true"></div>
     <div class="stat-value">Priority</div>
     <div class="stat-label">Marketing Points > Negative Keywords</div>
   </div>
   <div class="stat-card">
-    <div class="stat-icon">⚠️</div>
+    <div class="stat-icon"><img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"></div>
     <div class="stat-value">Conflicts</div>
     <div class="stat-label">Dead weight in your account</div>
   </div>
   <div class="stat-card">
-    <div class="stat-icon">📊</div>
+    <div class="stat-icon"><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"></div>
     <div class="stat-value">Quota</div>
     <div class="stat-label">Negative keyword limit applies</div>
   </div>
@@ -521,24 +525,24 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
           <li><strong>They give false confidence.</strong> You think "English" is blocked, but it is not — because the AI prioritizes Marketing Points. This can lead to surprises in your search term reports.</li>
         </ol>
 
-        <h2>💡 What BPP Recommends</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/lightbulb.svg" alt="" aria-hidden="true"> What BPP Recommends</h2>
         <div class="takeaway-box">
-          <h4>🎯 Optimization Checklist</h4>
+          <h4><img class="bpp-icon" src="/assets/icons/target.svg" alt="" aria-hidden="true"> Optimization Checklist</h4>
           <ul>
-            <li>✅ Run the conflicting keywords scan monthly</li>
-            <li>✅ Remove all conflicting negative keywords — they are dead weight</li>
-            <li>✅ Do NOT delete Marketing Points just to make negative keywords work</li>
-            <li>✅ Keep negative keyword lists lean. Over-blocking restricts AI reach</li>
-            <li>✅ Trust the platform's AI targeting — it gets better with data</li>
+            <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> Run the conflicting keywords scan monthly</li>
+            <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> Remove all conflicting negative keywords — they are dead weight</li>
+            <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> Do NOT delete Marketing Points just to make negative keywords work</li>
+            <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> Keep negative keyword lists lean. Over-blocking restricts AI reach</li>
+            <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> Trust the platform's AI targeting — it gets better with data</li>
           </ul>
         </div>
 
-        <h2>🌐 The Bigger Picture</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/globe.svg" alt="" aria-hidden="true"> The Bigger Picture</h2>
         <p>This feature reflects where Baidu advertising is heading: <strong>AI-first, natural language campaign management.</strong></p>
         <p>The old model — manually building keyword lists and setting exact match rules — is being replaced by campaign prompts that describe what you sell and who you sell it to. The AI does the matching.</p>
         <p>This is efficient but less transparent. Features like "View Conflicting Negative Keywords" restore visibility — giving you back some control while keeping the AI's reach advantages.</p>
 
-        <h2>🌏 What Overseas Advertisers Should Know</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/earth.svg" alt="" aria-hidden="true"> What Overseas Advertisers Should Know</h2>
         <p>If you are managing Baidu PPC from outside China:</p>
         <ol>
           <li><strong>You need someone who reads Chinese platform announcements.</strong> Features like this are announced in Chinese — if you miss them, you miss performance gains.</li>
@@ -546,7 +550,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
           <li><strong>Platform nuance matters.</strong> Marketing Points vs. negative keywords is not something Google PPC prepares you for.</li>
         </ol>
 
-        <h2>🤝 How BPP Handles This</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/handshake.svg" alt="" aria-hidden="true"> How BPP Handles This</h2>
         <p>BPP-managed accounts use AI-powered campaign structures natively. We optimize for the platform as it is today — not as it was three years ago.</p>
         <p>If you are managing your own Baidu campaigns, we recommend auditing your negative keyword lists for conflicts. Dead negative keywords are costing you reach without providing protection.</p>
 

@@ -309,6 +309,10 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
 [data-theme="dark"] .callout-warning { background: linear-gradient(180deg, rgba(245,158,11,.15) 0%, rgba(17,24,39,1) 100%); }
 [data-theme="dark"] .callout-tip { background: linear-gradient(180deg, rgba(41,50,225,.12) 0%, rgba(17,24,39,1) 100%); }
 [data-theme="dark"] .callout-insight { background: linear-gradient(180deg, rgba(41,50,225,.12) 0%, rgba(17,24,39,1) 100%); }
+
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
 </style>
 
   <script type="application/ld+json">
@@ -424,7 +428,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
         <p>Let's unpack each one.</p>
 
         <div class="takeaway-box">
-          <h3>💡 One-Liner Summary</h3>
+          <h3><img class="bpp-icon" src="/assets/icons/lightbulb.svg" alt="" aria-hidden="true"> One-Liner Summary</h3>
           <ul>
             <li><strong>CPM</strong> = what you pay (the cost you see)</li>
             <li><strong>oCPM</strong> = what you bid (what you tell the system)</li>
@@ -432,7 +436,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
           </ul>
         </div>
 
-        <h2>📊 The Three Layers</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"> The Three Layers</h2>
 
         <p>Think of them as operating at three different levels of the ad system:</p>
 
@@ -465,7 +469,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
         </div>
 
         <div class="callout callout-insight">
-      <strong>🎯 Bottom line:</strong>
+      <strong><img class="bpp-icon" src="/assets/icons/target.svg" alt="" aria-hidden="true"> Bottom line:</strong>
       You bid via oCPM, the engine ranks by eCPM, and the market price surfaces as CPM. Get this chain right and you stop guessing why your traffic costs what it does.
     </div>
 
@@ -478,7 +482,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
         <p>What you need to know: CPM is an <strong>outcome</strong>, not a lever you pull. You don't "set CPM" — the market calculates it. Trying to optimize CPM directly is like trying to control room temperature by staring at a thermometer.</p>
 
         <div class="callout callout-warning">
-      <strong>⚠️ Common mistake:</strong>
+      <strong><img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"> Common mistake:</strong>
       "My CPM is too high, I need to lower it." That's like saying your speedometer is too high. CPM is a signal. The question is <em>why</em> it's high — your bid, your targeting, or your ad quality.
     </div>
 
@@ -491,7 +495,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
         <p>Think of oCPM as the input. It's your <strong>bidding strategy</strong>, not a cost metric. If you're running lead-gen or ecommerce campaigns on Baidu, this is likely the model you should be using.</p>
 
         <div class="callout callout-tip">
-      <strong>✅ Pro tip:</strong>
+      <strong><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> Pro tip:</strong>
       oCPM works best when you have enough conversion data (30+ conversions per week per ad group). Without that, the system doesn't have enough signal to optimize effectively.
     </div>
 
@@ -504,11 +508,11 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
         <p>eCPM is the <strong>unseen ranking system</strong>. You never "set" eCPM — it's calculated by the platform in real time for every single auction. And it's the single biggest factor in whether your ad shows up at all.</p>
 
         <div class="callout callout-warning">
-      <strong>⚡ This is where most optimization effort should go.</strong>
+      <strong><img class="bpp-icon" src="/assets/icons/zap.svg" alt="" aria-hidden="true"> This is where most optimization effort should go.</strong>
       Instead of obsessing over CPM, focus on improving your quality score — relevant ad copy, tight keyword targeting, good landing pages. That's what pushes eCPM up and your actual cost down.
     </div>
 
-        <h2>🔁 How They Connect</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/repeat.svg" alt="" aria-hidden="true"> How They Connect</h2>
 
         <p>Here's the simplest way to visualize it:</p>
 
@@ -526,7 +530,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
               <td><strong>oCPM</strong></td>
               <td>You (the advertiser)</td>
               <td>Sets your bidding strategy</td>
-              <td>✅ Set target bids and budgets</td>
+              <td><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> Set target bids and budgets</td>
             </tr>
             <tr>
               <td><strong>eCPM</strong></td>
@@ -538,7 +542,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
               <td><strong>CPM</strong></td>
               <td>The market</td>
               <td>Reflects what you actually pay</td>
-              <td>❌ It's an output, not a lever</td>
+              <td><img class="bpp-icon" src="/assets/icons/x.svg" alt="" aria-hidden="true"> It's an output, not a lever</td>
             </tr>
           </tbody>
         </table>
@@ -546,7 +550,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
         <p>In a single sentence: <strong>you bid with oCPM, the system ranks by eCPM, and the resulting market price shows up as CPM.</strong> Each metric lives at a different layer of the same stack, and treating them as interchangeable will cost you money.</p>
 
         <div class="takeaway-box">
-          <h3>📋 Key Takeaways</h3>
+          <h3><img class="bpp-icon" src="/assets/icons/clipboard-list.svg" alt="" aria-hidden="true"> Key Takeaways</h3>
           <ul>
             <li>Stop trying to "lower CPM" — instead, optimize your oCPM bid and improve your quality score</li>
             <li>oCPM is a bidding <em>strategy</em>, not a cost metric — use it when you have enough conversion data</li>
@@ -555,14 +559,14 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
           </ul>
         </div>
 
-        <h2>🤔 Still Unsure Which Model Fits Your Campaign?</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/thought-bubble.svg" alt="" aria-hidden="true"> Still Unsure Which Model Fits Your Campaign?</h2>
 
         <p>That's fair. Getting the bidding strategy right on Baidu is one of the most common pain points for foreign advertisers. The platform's auction mechanics are different from Google Ads, and the terminology alone can trip you up.</p>
 
         <p>This is where it helps to work with people who've been inside the system. At Baidu PPC Pro, we've helped agencies and brands set up and optimize hundreds of Baidu campaigns — including choosing the right bidding model, structuring accounts for maximum eCPM, and cutting wasted spend.</p>
 
         <div class="cta-box">
-          <h3>🚀 Stop Guessing. Start Converting.</h3>
+          <h3><img class="bpp-icon" src="/assets/icons/rocket.svg" alt="" aria-hidden="true"> Stop Guessing. Start Converting.</h3>
           <p>Whether you're new to Baidu ads or looking to improve an existing campaign, we can help you get the metrics working in your favor.</p>
           <a href="/contact" class="cta-button">Talk to Our Team &rarr;</a>
         </div>

@@ -406,7 +406,11 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
     [data-theme="dark"] .nav-links.open { background: #0B0F1A; border-bottom-color: var(--gray-200); }
     [data-theme="dark"] .nav-links.open a { color: var(--gray-700); border-bottom-color: var(--gray-200); white-space: nowrap; }
     [data-theme="dark"] .nav-links.open a:hover, [data-theme="dark"] .nav-links.open a:active { background: rgba(99,102,241,.12); color: var(--blue); }
-  </style>
+  
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
+</style>
 
   <script type="application/ld+json">
 {
@@ -522,7 +526,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
 
       <div class="chart-section">
         <div class="chart-card">
-          <h4>📊 2025年 収益内訳——収益源はどこにあるのか？</h4>
+          <h4><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"> 2025年 収益内訳——収益源はどこにあるのか？</h4>
           <div class="donut-chart">
             <div class="donut-wrap">
               <svg width="160" height="160" viewBox="0 0 160 160">
@@ -546,13 +550,13 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
               <div class="donut-legend-item"><span class="donut-legend-dot" style="background:#2932E1"></span> <strong>従来型広告</strong> — 734億元（56.9%）</div>
               <div class="donut-legend-item"><span class="donut-legend-dot" style="background:#10B981"></span> <strong>AIクラウド</strong> — 483億元（37.4%）</div>
               <div class="donut-legend-item"><span class="donut-legend-dot" style="background:#F59E0B"></span> <strong>その他 / AI</strong> — 74億元（5.7%）</div>
-              <div style="margin-top:8px;font-size:.8rem;color:#9CA3AF;">⚠️ 従来型広告は縮小中 · AIは前年比22%成長</div>
+              <div style="margin-top:8px;font-size:.8rem;color:#9CA3AF;"><img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"> 従来型広告は縮小中 · AIは前年比22%成長</div>
             </div>
           </div>
         </div>
       </div>
 
-      <p>📉 百度が2025年の決算を発表しました。純利益：76%減。この数字を少しだけ噛みしめてください。<strong>76%</strong>です。</p>
+      <p><img class="bpp-icon" src="/assets/icons/trending-down.svg" alt="" aria-hidden="true"> 百度が2025年の決算を発表しました。純利益：76%減。この数字を少しだけ噛みしめてください。<strong>76%</strong>です。</p>
 
       <p>しかし、誰も話題にしていないことがあります。百度は創業以来初めて、決算報告書で広告収益を独立項目として開示しませんでした。隠したのです。「中国版Google」モデル——青字10件とオークション——を構築した会社が、広告の売上を公表しなくなったのです。</p>
 
@@ -562,7 +566,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
 
       <p>つまり、古い事業は死にかけています。新しい事業は爆発的に成長しています。そしてその狭間には、注意を払う者にとって巨大なチャンスが潜んでいます。</p>
 
-      <h2>🔎 実際に何が起きたのか</h2>
+      <h2><img class="bpp-icon" src="/assets/icons/zoom-in.svg" alt="" aria-hidden="true"> 実際に何が起きたのか</h2>
 
       <p>百度の2025年総収益：1,291億元。健全に聞こえますよね？しかし、純利益は56億元まで急落し、前年比76%減。そして広告事業——歴史的にドル箱だった部門——は出血が止まりません。2025年第3四半期までのオンラインマーケティング収益は約475億元で、約14%の減少です。</p>
 
@@ -570,42 +574,42 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
 
       <p>賭けは実を結び始めています。しかし、その移行は凄まじい痛みを伴っています。</p>
 
-      <h2>🌊 従来型検索広告を殺した2つの波</h2>
+      <h2><img class="bpp-icon" src="/assets/icons/waves.svg" alt="" aria-hidden="true"> 従来型検索広告を殺した2つの波</h2>
 
       <p>これは一夜にして起きたことではありません。2つの明確な波がありました。</p>
 
       <div class="wave-cards">
         <div class="wave-card wave1">
           <div class="wave-num">第一波 — 2018年</div>
-          <h4>📱 ショート動画</h4>
+          <h4><img class="bpp-icon" src="/assets/icons/smartphone.svg" alt="" aria-hidden="true"> ショート動画</h4>
           <p>抖音（Douyin）、快手（Kuaishou）、小紅書（Xiaohongshu）がユーザーのスクリーンタイムを奪いました。広告主は視線を追いかけました——抖音の15秒動画広告のほうがROI（投資収益率）が良いのに、なぜ百度でテキストリンクに高いCPC（クリック単価）を払う必要があるのでしょうか？</p>
-          <span class="wave-impact">⚡ ユーザーの関心を奪った</span>
+          <span class="wave-impact"><img class="bpp-icon" src="/assets/icons/zap.svg" alt="" aria-hidden="true"> ユーザーの関心を奪った</span>
         </div>
         <div class="wave-card wave2">
           <div class="wave-num">第二波 — 2024年以降</div>
-          <h4>🤖 AIアシスタント</h4>
+          <h4><img class="bpp-icon" src="/assets/icons/bot.svg" alt="" aria-hidden="true"> AIアシスタント</h4>
           <p>文心一言（Ernie Bot）、豆包（Doubao）、通義千問（Tongyi Qianwen）、Kimi、DeepSeekが、目新しさから日常ツールへと進化しました。百度がAIの紅包（お年玉キャンペーン）に投じた500億元？ これは国家規模の行動工学です。10億人に、キーワードを入力する代わりにAIに質問する習慣を植え付けました。</p>
-          <span class="wave-impact">💥 広告インターフェースそのものを奪った</span>
+          <span class="wave-impact"><img class="bpp-icon" src="/assets/icons/impact.svg" alt="" aria-hidden="true"> 広告インターフェースそのものを奪った</span>
         </div>
       </div>
 
-      <blockquote>🤔 百度広告を購入する立場で考えてみてください。従来型PPC（クリック課金型広告）が依存する仕組み全体——ユーザーがキーワードを入力し、あなたの広告を見て、クリックする——この流れがバイパスされているのです。ユーザーはAIに直接アクセスし、AIが合成した回答を受け取ります。検索結果ページ（SERP）はない。広告枠もない。クリックもない。</blockquote>
+      <blockquote><img class="bpp-icon" src="/assets/icons/thought-bubble.svg" alt="" aria-hidden="true"> 百度広告を購入する立場で考えてみてください。従来型PPC（クリック課金型広告）が依存する仕組み全体——ユーザーがキーワードを入力し、あなたの広告を見て、クリックする——この流れがバイパスされているのです。ユーザーはAIに直接アクセスし、AIが合成した回答を受け取ります。検索結果ページ（SERP）はない。広告枠もない。クリックもない。</blockquote>
 
       <div class="callout callout-insight">
-        <span class="callout-icon">🤖</span>
+        <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/bot.svg" alt="" aria-hidden="true"></span>
         <p><strong>🇨🇳 中国AIエコシステム：</strong>単一のプラットフォームが支配しているわけではありません。あなたのGEO戦略は、複数のAIアシスタントにまたがる断片化を考慮に入れる必要があります。各プラットフォームは異なるレコメンデーションパターンを持っています。</p>
       </div>
 
       <div class="platform-pills">
-        <span class="platform-pill doubao">🦅 豆包（ByteDance） — 月間3億人超、最速成長</span>
-        <span class="platform-pill kimi">🌙 Kimi（Moonshot） — 研究者・Z世代に人気</span>
-        <span class="platform-pill tongyi">🏢 通義千問（Alibaba） — 強力な法人基盤</span>
-        <span class="platform-pill deepseek">🔬 DeepSeek — 開発者・技術コミュニティで人気</span>
+        <span class="platform-pill doubao"><img class="bpp-icon" src="/assets/icons/eagle.svg" alt="" aria-hidden="true"> 豆包（ByteDance） — 月間3億人超、最速成長</span>
+        <span class="platform-pill kimi"><img class="bpp-icon" src="/assets/icons/moon.svg" alt="" aria-hidden="true"> Kimi（Moonshot） — 研究者・Z世代に人気</span>
+        <span class="platform-pill tongyi"><img class="bpp-icon" src="/assets/icons/building.svg" alt="" aria-hidden="true"> 通義千問（Alibaba） — 強力な法人基盤</span>
+        <span class="platform-pill deepseek"><img class="bpp-icon" src="/assets/icons/microscope.svg" alt="" aria-hidden="true"> DeepSeek — 開発者・技術コミュニティで人気</span>
       </div>
 
       <p>第一波はユーザーの関心を奪いました。第二波は、あなたの広告が依存するインターフェースそのものを奪いつつあります。</p>
 
-      <h2>🔍 では、検索は死んだのか？</h2>
+      <h2><img class="bpp-icon" src="/assets/icons/search.svg" alt="" aria-hidden="true"> では、検索は死んだのか？</h2>
 
       <p>いいえ。そしてここが本当に重要な部分です。</p>
 
@@ -613,9 +617,9 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
 
       <p>今、中国の誰かがAIアシスタントに「外資系企業として中国で広告キャンペーンを展開したいのですが、誰と組むべきですか？」と尋ねると、AIは10件の青いリンクを返しません。AIは回答を<strong>生成</strong>します。1段落、あるいは2段落。そしてその段落の中で、AIは<strong>具体的な企業名</strong>を挙げます。特定の会社、特定のサービスをおすすめするのです。</p>
 
-      <p>🎯 あなたのブランドがその生成された回答に登場すれば、あなたの勝ちです。登場しなければ、あなたは不可視です。そして、どれだけ従来型PPCに予算を投じても、この状況は変わりません——購入できる広告枠が存在しないからです。</p>
+      <p><img class="bpp-icon" src="/assets/icons/target.svg" alt="" aria-hidden="true"> あなたのブランドがその生成された回答に登場すれば、あなたの勝ちです。登場しなければ、あなたは不可視です。そして、どれだけ従来型PPCに予算を投じても、この状況は変わりません——購入できる広告枠が存在しないからです。</p>
 
-      <p>だからこそ、<strong>🎯 GEO（Generative Engine Optimization、生成AI最適化）</strong>という概念が今、極めて重要なのです。</p>
+      <p>だからこそ、<strong><img class="bpp-icon" src="/assets/icons/target.svg" alt="" aria-hidden="true"> GEO（Generative Engine Optimization、生成AI最適化）</strong>という概念が今、極めて重要なのです。</p>
 
       <p>SEO（検索エンジン最適化）はご存知でしょう：検索エンジンで上位表示されるようにウェブサイトを最適化すること。GEOは違います。あなたは検索結果ページでの順位を競っているのではありません。誰かが質問したときに、<strong>AIが何を言うか</strong>に影響を与えようとしているのです。AIが、生成する回答の中で、あなたのブランド、あなたのサービス、あなたの製品に——AI自身の言葉で——言及してほしいのです。</p>
 
@@ -625,26 +629,26 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
         <div class="comparison-card old">
           <h4>🔴 SEO / 従来型PPC</h4>
           <ul>
-            <li>🎯 キーワードに入札 → SERPに表示</li>
-            <li>📊 CTR（クリック率）、品質スコアを最適化</li>
-            <li>💰 クリックごとに支払い</li>
-            <li>📈 競争激化でCPC上昇</li>
-            <li>📋 固定の広告枠が存在</li>
+            <li><img class="bpp-icon" src="/assets/icons/target.svg" alt="" aria-hidden="true"> キーワードに入札 → SERPに表示</li>
+            <li><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"> CTR（クリック率）、品質スコアを最適化</li>
+            <li><img class="bpp-icon" src="/assets/icons/coins.svg" alt="" aria-hidden="true"> クリックごとに支払い</li>
+            <li><img class="bpp-icon" src="/assets/icons/trending-up.svg" alt="" aria-hidden="true"> 競争激化でCPC上昇</li>
+            <li><img class="bpp-icon" src="/assets/icons/clipboard-list.svg" alt="" aria-hidden="true"> 固定の広告枠が存在</li>
           </ul>
         </div>
         <div class="comparison-card new">
           <h4>🟢 GEO / AI最適化</h4>
           <ul>
-            <li>🧠 権威性を構築 → AI回答に登場</li>
-            <li>📝 構造化・引用可能なコンテンツを作成</li>
-            <li>💎 AI回答内でオーガニック言及を獲得</li>
-            <li>📈 時間とともに複利的優位性</li>
-            <li>🤖 購入できる広告枠なし——掲載を勝ち取る必要</li>
+            <li><img class="bpp-icon" src="/assets/icons/brain.svg" alt="" aria-hidden="true"> 権威性を構築 → AI回答に登場</li>
+            <li><img class="bpp-icon" src="/assets/icons/file-text.svg" alt="" aria-hidden="true"> 構造化・引用可能なコンテンツを作成</li>
+            <li><img class="bpp-icon" src="/assets/icons/gem.svg" alt="" aria-hidden="true"> AI回答内でオーガニック言及を獲得</li>
+            <li><img class="bpp-icon" src="/assets/icons/trending-up.svg" alt="" aria-hidden="true"> 時間とともに複利的優位性</li>
+            <li><img class="bpp-icon" src="/assets/icons/bot.svg" alt="" aria-hidden="true"> 購入できる広告枠なし——掲載を勝ち取る必要</li>
           </ul>
         </div>
       </div>
 
-      <h2>📢 中国で広告を出稿しているなら、これが意味すること</h2>
+      <h2><img class="bpp-icon" src="/assets/icons/megaphone.svg" alt="" aria-hidden="true"> 中国で広告を出稿しているなら、これが意味すること</h2>
 
       <p><strong>1️⃣ PPCは死んでいないが、その寿命はあなたが思うより短い。</strong>百度のoCPC（最適化クリック単価）システムはすでに機械学習を使って入札を自動最適化しています。従来型検索広告は2026年、あるいは2027年まではまだリードを生み出すでしょう。しかし、利益率は縮小し、コストは上昇し、AI回答がより多くの検索クエリを置き換えるにつれて、広告が表示される領域は縮小しています。</p>
 
@@ -656,7 +660,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
 
       <p>2005年のSEOのようなものです。早期に理解した人々が次の10年を支配しました。2015年に参入した人々は、同じ成果に10倍のコストを支払いました。</p>
 
-      <h2>✅ 実践的な3つのステップ</h2>
+      <h2><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 実践的な3つのステップ</h2>
 
       <p><strong>ステップ1：PPCを継続しつつ、AIでの可視性を測定し始める。</strong>27GEO.comのようなツールを使うか、手動で百度AIや他の中国AIアシスタントに、あなたの業界に関する質問をしてみてください。あなたのブランドが出てくるかどうかを確認します。誰が言及されているかをメモします。それがあなたの競合ベンチマークであり、AIが現在あなたの領域で何を権威的と見なしているかを教えてくれます。</p>
 
@@ -666,7 +670,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
 
       <p>これらはいずれも、一夜にして広告費を置き換えるものではありません。しかし、従来型検索広告に取って代わりつつあるチャネルの基盤を築くものです。</p>
 
-      <h2>📈 転換を裏付ける数字</h2>
+      <h2><img class="bpp-icon" src="/assets/icons/trending-up.svg" alt="" aria-hidden="true"> 転換を裏付ける数字</h2>
 
       <p>具体的な数字を並べてみましょう。百度2025年年次報告書によると：</p>
 
@@ -691,13 +695,13 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
       </div>
 
       <div class="callout callout-warning">
-        <span class="callout-icon">⚠️</span>
+        <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"></span>
         <p>従来型オンラインマーケティング事業——百度を築き上げた検索広告——は734億元を生み出しました。これはわずか2年前の850億元から減少しています。計算はシンプルです：古い事業は縮小し、新しい事業は成長しているが、その縮小を相殺するほど速くは成長していません。</p>
       </div>
 
       <p>これは内部から見た転換の姿です。崖ではなく、坂道です。しかし坂道も、注意を怠れば同じくらい危険です。</p>
 
-      <h2>🕵️ 隠された広告収益が本当に意味すること</h2>
+      <h2><img class="bpp-icon" src="/assets/icons/user-search.svg" alt="" aria-hidden="true"> 隠された広告収益が本当に意味すること</h2>
 
       <p>決算報告書に埋もれた詳細があります。百度はオンラインマーケティング収益を独立した項目として開示するのをやめました。以前は「オンラインマーケティングサービス」を独自セグメントとして表示していました。現在はAIクラウドや他の取り組みとともに「Baidu Core」に統合されています。</p>
 
@@ -707,7 +711,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
 
       <p>広告主にとって、これには実務上の意味があります。百度と契約交渉をするとき、予算を設定するとき、ROIを測定するとき——あなたが運営している事業は、その親会社自体にとって戦略的重要性を失いつつあることを理解してください。注目、イノベーション、価格インセンティブ——すべてがAIへとシフトしています。あなたの検索広告はレガシーインフラになりつつあります。</p>
 
-      <h2>🔮 AIマネタイズの兆候を読む</h2>
+      <h2><img class="bpp-icon" src="/assets/icons/crystal-ball.svg" alt="" aria-hidden="true"> AIマネタイズの兆候を読む</h2>
 
       <p>百度のAI収益は2025年に400億元に達しました。その内訳は実際どうなっているのでしょうか？業界分析によれば：</p>
 
@@ -721,7 +725,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
 
       <p>スポンサー付きAI回答が主流になれば、最適化のパラダイム全体が変化します。キーワードに入札する代わりに、トピックやクエリに入札することになります。SERPでのCTR最適化ではなく、AI生成回答への掲載を最適化することになります。測定方法が変わります。KPI（重要業績評価指標）が変わります。求められるスキルが変わります。</p>
 
-      <h2>🌐 百度を超えた競争環境</h2>
+      <h2><img class="bpp-icon" src="/assets/icons/globe.svg" alt="" aria-hidden="true"> 百度を超えた競争環境</h2>
 
       <p>百度の苦闘は、理解する価値のあるより広範な競争環境の中で起きています。</p>
 
@@ -733,7 +737,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
 
       <p>核心的な洞察：<strong>単一のAI検索インターフェースが支配しているわけではありません。</strong>中国のユーザーは複数のプラットフォームに分散しています。あなたのGEO戦略はこの断片化を考慮に入れなければなりません。</p>
 
-      <h2>🏆 外資系ブランドの優位性</h2>
+      <h2><img class="bpp-icon" src="/assets/icons/trophy.svg" alt="" aria-hidden="true"> 外資系ブランドの優位性</h2>
 
       <p>直感に反するかもしれませんが、外資系ブランドは特定のカテゴリーにおいて、中国国内ブランドよりもGEOへの参入が容易な場合があります。</p>
 
@@ -741,30 +745,30 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
 
       <p>こう考えてみてください：多くのB2B産業カテゴリーでは、膨大な訓練データプレゼンスを持つ十数社の支配的な中国国内ブランドが存在します。外資系参入企業は、純粋な言及量で競争するのに苦労するかもしれません。しかし、その外資系ブランドが自社カテゴリーにおける権威ある「国際的選択肢」として自らを確立すれば——比較記事で引用される存在、グローバルベストプラクティスに関する専門家議論に登場する存在——国内ブランドのコンテンツ量に匹敵しなくても、AI生成のおすすめにおいて意味のあるポジションを獲得できます。</p>
 
-      <h2>🕵️ 実践的GEO監査：あなたの現在地は？</h2>
+      <h2><img class="bpp-icon" src="/assets/icons/user-search.svg" alt="" aria-hidden="true"> 実践的GEO監査：あなたの現在地は？</h2>
 
       <p>GEO戦略を構築する前に、現在のポジションを理解する必要があります。実践的な監査フレームワークをご紹介します：</p>
 
       <div class="geo-audit-grid">
         <div class="geo-audit-card">
           <div class="step-num">01</div>
-          <h4>🔍 AIでの可視性をテスト</h4>
+          <h4><img class="bpp-icon" src="/assets/icons/search.svg" alt="" aria-hidden="true"> AIでの可視性をテスト</h4>
           <p>複数のAIアシスタント（百度AI、豆包、Kimi、通義千問）に、あなたのカテゴリーについて同じ質問をします。どのブランドが、どのような文脈で登場するかを記録します。それがあなたのベースラインです。</p>
         </div>
         <div class="geo-audit-card">
           <div class="step-num">02</div>
-          <h4>📋 コンテンツ基盤を監査</h4>
+          <h4><img class="bpp-icon" src="/assets/icons/clipboard-list.svg" alt="" aria-hidden="true"> コンテンツ基盤を監査</h4>
           <p>チェック：百度百科（完全か？）、知乎（誰が回答しているか？）、百度ニュース（最終言及は？）、中国B2Bディレクトリ（掲載されているか？）。それぞれがAIシグナルです。</p>
         </div>
         <div class="geo-audit-card">
           <div class="step-num">03</div>
-          <h4>🚀 早期成果を特定</h4>
+          <h4><img class="bpp-icon" src="/assets/icons/rocket.svg" alt="" aria-hidden="true"> 早期成果を特定</h4>
           <p>最も迅速な成果は多くの場合：百度百科の項目を完成させ、知乎で3〜5件の回答をし、業界メディアで1件の言及を得ること。小さな行動、大きなAIシグナル。</p>
         </div>
       </div>
 
       <div class="callout callout-tip">
-        <span class="callout-icon">💡</span>
+        <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/lightbulb.svg" alt="" aria-hidden="true"></span>
         <p><strong>テスト用の質問例：</strong>「中国で[あなたのカテゴリー]のトップサプライヤーは？」·「[特定の用途]に最適な[製品]は？」·「中国で[業界]パートナーを選ぶには？」</p>
       </div>
 
@@ -795,11 +799,11 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
       </div>
 
       <div class="callout callout-insight">
-        <span class="callout-icon">📌</span>
+        <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/pin.svg" alt="" aria-hidden="true"></span>
         <p>このタイムラインには誤差があります——規制の進展、競争環境、ユーザー採用率によって、加速も減速もあり得ます。しかし方向性は明確であり、今行う初期投資は大きく複利的に効いてきます。</p>
       </div>
 
-      <h2>💰 移行計画を構築する</h2>
+      <h2><img class="bpp-icon" src="/assets/icons/coins.svg" alt="" aria-hidden="true"> 移行計画を構築する</h2>
 
       <p>転換期を通じて関心と予算をどのように配分するかを考えるためのフレームワークです：</p>
 
@@ -822,19 +826,19 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
       </div>
 
       <div class="callout callout-tip">
-        <span class="callout-icon">⚖️</span>
+        <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/scale.svg" alt="" aria-hidden="true"></span>
         <p>正確な割合は、あなたの業界、予算規模、リスク許容度によって異なります。しかし核心原則は：<strong>衰退するチャネルに全リソースを集中させず、かといって時期尚早に放棄もしないこと。</strong></p>
       </div>
 
-      <h2>🎯 結論</h2>
+      <h2><img class="bpp-icon" src="/assets/icons/target.svg" alt="" aria-hidden="true"> 結論</h2>
 
       <p>百度の76%利益急落は、失敗の物語ではありません。転換の物語です。ユーザー数で世界第2位の検索エンジンを築いた企業が、情報検索の歴史上最も破壊的な技術シフトを乗り越えようとしています。彼らは正しい長期的賭けを行っています。短期的な痛みは本物です。</p>
 
-      <p>📢 広告主へのメッセージ：あなたが今日使っているチャネルは衰退していますが、代替チャネルはまだ構築中です。競争環境が固まる前に、AIネイティブの世界でポジションを確立するための猶予期間——おそらく2年、あるいは3年——があります。</p>
+      <p><img class="bpp-icon" src="/assets/icons/megaphone.svg" alt="" aria-hidden="true"> 広告主へのメッセージ：あなたが今日使っているチャネルは衰退していますが、代替チャネルはまだ構築中です。競争環境が固まる前に、AIネイティブの世界でポジションを確立するための猶予期間——おそらく2年、あるいは3年——があります。</p>
 
-      <p>🧠 GEOの戦略はPPCの戦略とは異なります。成果が見えるまでに時間がかかります。異なるスキル、異なるコンテンツ戦略、異なる関係性が必要です。しかし、今それを理解した企業は、転換が完了したときに大きな優位性を手中にします。</p>
+      <p><img class="bpp-icon" src="/assets/icons/brain.svg" alt="" aria-hidden="true"> GEOの戦略はPPCの戦略とは異なります。成果が見えるまでに時間がかかります。異なるスキル、異なるコンテンツ戦略、異なる関係性が必要です。しかし、今それを理解した企業は、転換が完了したときに大きな優位性を手中にします。</p>
 
-      <p>💡 500億元が10億人の情報検索方法を変えました。その変化は元に戻りません。唯一の問いは、彼らが尋ねたときにあなたのブランドがそこに存在しているかどうかです。</p>
+      <p><img class="bpp-icon" src="/assets/icons/lightbulb.svg" alt="" aria-hidden="true"> 500億元が10億人の情報検索方法を変えました。その変化は元に戻りません。唯一の問いは、彼らが尋ねたときにあなたのブランドがそこに存在しているかどうかです。</p>
     </article>
 
     <div class="cta-box">

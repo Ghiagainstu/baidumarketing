@@ -246,7 +246,11 @@
     [data-theme="dark"] .nav-links.open a { color: var(--gray-700); border-bottom-color: var(--gray-200); white-space: nowrap; }
     [data-theme="dark"] .nav-links.open a:hover, [data-theme="dark"] .nav-links.open a:active { background: rgba(99,102,241,.12); color: var(--blue); }
     .nav-mobile-panel { display: none; }
-  </style>
+  
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
+</style>
 
   <script type="application/ld+json">
 {
@@ -350,12 +354,12 @@
 
     <div class="stats-grid">
       <div class="stat-card">
-        <div class="stat-icon">🔄</div>
+        <div class="stat-icon"><img class="bpp-icon" src="/assets/icons/refresh-cw.svg" alt="" aria-hidden="true"></div>
         <div class="stat-number">CRM引き継ぎ</div>
         <div class="stat-label">サードパーティCRMへのリアルタイム会話同期</div>
       </div>
       <div class="stat-card">
-        <div class="stat-icon">📞</div>
+        <div class="stat-icon"><img class="bpp-icon" src="/assets/icons/phone.svg" alt="" aria-hidden="true"></div>
         <div class="stat-number">電話番号共有</div>
         <div class="stat-label">担当者電話番号をリードに自動送信</div>
       </div>
@@ -390,7 +394,7 @@
     <p>愛番番の場合は、担当者が登録したセキュリティ電話番号を自動取得します。他のCRMの場合は、担当者プロフィールに設定された電話番号を使用します。</p>
 
     <div class="callout tip">
-  <span class="callout-icon">💡</span>
+  <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/lightbulb.svg" alt="" aria-hidden="true"></span>
   <p><strong>重要な洞察：</strong>これは大きな変化です。リードがコールバックを待つ代わりに、関心を持っている最中に直接担当者と繋がれるようになります。</p>
 </div>
 
@@ -411,7 +415,7 @@
     <p>このアップデートにより、引き継ぎが即座かつ可視化されます。CRMに接続されたチームはどこにいても会話をリアルタイムで確認し、介入できます。電話番号の共有により、リードはフォーム送信ではなく直接的な接続を得られます。</p>
 
     <div class="callout warning">
-      <span class="callout-icon">⚠️</span>
+      <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"></span>
       <p><strong>海外企業の課題：</strong> この機能を利用するには、百度の巧舱プラットフォームと統合できるCRMと、カスタマーサービス担当者用の中国電話番号が必要です。どちらもお持ちでない場合、この機能は存在しますが、まだ利用できません。</p>
     </div>
 
@@ -446,7 +450,7 @@
     <p>BPPチームが、業界、予算、目標に合わせた現実的な選択肢をご案内します。圧的ではなく、実直に。</p>
 
     <p>→ <a href="https://www.baidumarketing.com/ja/contact">BPPチームに問い合わせる</a></p>      <div data-bpp-sources="1">
-        <p><strong>📚 出典</strong></p>
+        <p><strong><img class="bpp-icon" src="/assets/icons/books.svg" alt="" aria-hidden="true"> 出典</strong></p>
         <ul><li>出典: <a href="https://yingxiao.baidu.com/product/active/detail?detailId=2721&amp;from=oneweb" target="_blank" rel="noopener nofollow">百度营销学堂</a></li></ul>
       </div>
 </article>

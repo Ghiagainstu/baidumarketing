@@ -375,6 +375,10 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
     .svg-chart { display: flex; justify-content: center; margin: 32px 0; padding: 24px; background: var(--gray-50); border-radius: var(--radius-lg); border: 1px solid var(--gray-200); overflow-x: auto; }
     .svg-chart svg { max-width: 100%; height: auto; }
     [data-theme="dark"] .svg-chart { background: var(--gray-100); border-color: var(--gray-200); }
+
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
 </style>
 
 
@@ -497,18 +501,18 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
           </div>
         </div>
 
-        <h2>🔍 What Are Baidu URL Wildcards?</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/search.svg" alt="" aria-hidden="true"> What Are Baidu URL Wildcards?</h2>
 
         <p>URL wildcards are placeholder parameters that Baidu automatically replaces with live values when an ad is clicked. Think of them as dynamic variables — you insert the placeholder into your landing page URL, and Baidu fills in the actual value at the moment of the click.</p>
 
         <p>The basic concept is similar to Google Ads ValueTrack parameters, though the specific parameters and their behavior differ significantly. Baidu wildcards support tracking at every level of the account hierarchy — from the account ID down to the specific keyword variant.</p>
 
         <div class="callout callout-insight">
-          <div class="callout-title">💡 Key Insight</div>
+          <div class="callout-title"><img class="bpp-icon" src="/assets/icons/lightbulb.svg" alt="" aria-hidden="true"> Key Insight</div>
           <p>URL wildcards work in keyword landing page URLs, creative (ad) landing page URLs, mobile URLs, and path sub-chains in additional creatives. They do <strong>not</strong> work in display URLs.</p>
         </div>
 
-        <h2>📋 Complete Wildcard Reference</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/clipboard-list.svg" alt="" aria-hidden="true"> Complete Wildcard Reference</h2>
 
         <p>Here is every active wildcard parameter supported by Baidu search marketing, with its replacement value and typical use case.</p>
 
@@ -604,11 +608,11 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
         </div>
 
         <div class="callout callout-warning">
-          <div class="callout-title">⚠️ Important Note on Encoding</div>
+          <div class="callout-title"><img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"> Important Note on Encoding</div>
           <p>Baidu's default Chinese character encoding is GBK, not UTF-8. If your landing page uses UTF-8 (as most modern websites do), use <code>{kw_enc_utf8}</code> instead of <code>{kw_enc}</code>. Using the wrong encoding will produce garbled characters that break your analytics data.</p>
         </div>
 
-        <h2>⚙️ How URL Wildcards Work: A Practical Example</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/settings.svg" alt="" aria-hidden="true"> How URL Wildcards Work: A Practical Example</h2>
 
         <p>Let's walk through a real scenario. Your original keyword landing page URL is:</p>
 
@@ -671,7 +675,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
           </svg>
         </div>
 
-        <h2>🔗 Combining Baidu Wildcards with Google UTM Parameters</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/link.svg" alt="" aria-hidden="true"> Combining Baidu Wildcards with Google UTM Parameters</h2>
 
         <p>If you use Google Analytics or another UTM-based analytics platform, the Baidu URL wildcard system works seamlessly alongside standard UTM parameters. You can mix them in the same URL:</p>
 
@@ -680,11 +684,11 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
         <p>This approach gives you the best of both worlds — standardized UTM reporting in your analytics dashboard, combined with Baidu-specific tracking parameters that can be processed by your own server-side logic or a third-party attribution tool.</p>
 
         <div class="callout callout-tip">
-          <div class="callout-title">✅ Pro Tip</div>
+          <div class="callout-title"><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> Pro Tip</div>
           <p>Always include <code>{keywordid}</code> and <code>{planid}</code> as a minimum baseline. These two parameters alone let you attribute conversions to the keyword and campaign level, which covers 90% of use cases.</p>
         </div>
 
-        <h2>🚫 Deprecated Wildcards (No Longer Supported)</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/ban.svg" alt="" aria-hidden="true"> Deprecated Wildcards (No Longer Supported)</h2>
 
         <p>Baidu has retired several wildcards as the platform evolved. If you see these in older account configurations, remove them — they no longer pass any value:</p>
 
@@ -699,11 +703,11 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
         </div>
 
         <div class="callout callout-warning">
-          <div class="callout-title">⚠️ Warning</div>
+          <div class="callout-title"><img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"> Warning</div>
           <p>Using deprecated wildcards will not cause errors, but they will not populate any values either. This creates a false sense of tracking coverage — your analytics reports will show clicks with missing campaign data, which is worse than having no tracking at all.</p>
         </div>
 
-        <h2>📏 7 Rules for Using URL Wildcards Correctly</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/measure.svg" alt="" aria-hidden="true"> 7 Rules for Using URL Wildcards Correctly</h2>
 
         <ol class="rules-list">
           <li><strong>Wildcards are case-sensitive.</strong> <code>{Creative}</code> does not work — use <code>{creative}</code> (all lowercase). Baidu performs no case normalization on parameter names.</li>
@@ -715,7 +719,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
           <li><strong>Use query parameter prefixes.</strong> Instead of bare IDs (<code>?123</code>), use named parameters (<code>?kw_id=123</code>). This prevents conflicts with other URL parameters.</li>
         </ol>
 
-        <h2>🌏 Encoding Considerations for Chinese Keywords</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/earth.svg" alt="" aria-hidden="true"> Encoding Considerations for Chinese Keywords</h2>
 
         <p>One of the most common mistakes we see is choosing the wrong encoding parameter for Chinese keywords. The default Baidu encoding is GBK, but most modern landing pages use UTF-8. Using <code>{kw_enc}</code> on a UTF-8 landing page produces garbled, double-encoded characters that are useless for analytics.</p>
 
@@ -733,7 +737,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
           <cite>— Baidu PPC Pro Team</cite>
         </div>
 
-        <h2>🎯 Audience and Traffic Expansion Tracking</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/target.svg" alt="" aria-hidden="true"> Audience and Traffic Expansion Tracking</h2>
 
         <p>Two advanced parameters deserve special attention because they unlock insights that most advertisers miss:</p>
 
@@ -745,7 +749,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
 
         <!-- TAKEAWAY -->
         <div class="takeaway-box">
-          <h3>📋 Key Takeaways</h3>
+          <h3><img class="bpp-icon" src="/assets/icons/clipboard-list.svg" alt="" aria-hidden="true"> Key Takeaways</h3>
           <ul>
             <li>Baidu supports 9 active URL wildcard parameters across the full account hierarchy</li>
             <li>Minimum recommended setup: <code>{keywordid}</code> for keyword attribution + <code>{planid}</code> for campaign attribution</li>

@@ -383,6 +383,10 @@
 [data-theme="dark"] .callout-warning { background: linear-gradient(180deg, rgba(245,158,11,.15) 0%, rgba(17,24,39,1) 100%); }
 [data-theme="dark"] .callout-tip { background: linear-gradient(180deg, rgba(41,50,225,.12) 0%, rgba(17,24,39,1) 100%); }
 [data-theme="dark"] .callout-insight { background: linear-gradient(180deg, rgba(41,50,225,.12) 0%, rgba(17,24,39,1) 100%); }
+
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
 </style>
 
   <script type="application/ld+json">
@@ -496,7 +500,7 @@
 
         <p>本稿では各モデルをやさしく整理します。辞書のようではなく、意思決定のフレームワークとして説明します。</p>
 
-        <h2>🎯 まず把握すべき：広告タイプの違い</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/target.svg" alt="" aria-hidden="true"> まず把握すべき：広告タイプの違い</h2>
 
         <p>課金モデルを選ぶ前に、自社がどの種のキャンペーンを展開したいかを明確にする必要があります。百度のフィード広告は大きく2つのカテゴリーに分かれます：</p>
 
@@ -533,11 +537,11 @@
         </table>
 
         <div class="callout callout-insight">
-      <strong>💡 ブランド訴求型＝認知への課金。</strong>
+      <strong><img class="bpp-icon" src="/assets/icons/lightbulb.svg" alt="" aria-hidden="true"> ブランド訴求型＝認知への課金。</strong>
       成果重視型＝<strong>成果への課金。</strong>これら2つは異なる課金モデルを必要とします。誤った課金モデルを使用することは、百度で予算を無駄にする最も早い方法の1つです。
     </div>
 
-        <h2>📋 各モデルを詳しく解説</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/clipboard-list.svg" alt="" aria-hidden="true"> 各モデルを詳しく解説</h2>
 
         <h3>CPM（Cost Per Mille／Cost Per Mille：Millie＝千表示）</h3>
         <p>広告が1,000回表示されるたびに費用が発生するモデルです。シンプル明快。主としてブランド認知目的のキャンペーンに使用され、最大限の露出を予測可能なコストで得ることを重視します。百度では、Brand Zone（百度ブランドゾーン）への掲載や、固定配信のディスプレイキャンペーンでCPMが一般的です。価格は固定（ブランド契約）またはオークション式（フィードCPM）のいずれかになります。</p>
@@ -548,7 +552,7 @@
         <p><strong>向いている用途：</strong>検索意図を捉えたリード獲得、クリックから成果への導線が明確なキャンペーン。</p>
 
         <div class="callout callout-warning">
-      <strong>⚠️ 注意：</strong>
+      <strong><img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"> 注意：</strong>
       低品質なクリックはクリック単価（ CPC）を上昇させます。ターゲティングの範囲が広がりすぎたり、クリエイティブが誤解を招く内容だったりすると、コンバージョンにつながらないクリックにも費用を支払うことになります。CPCキャンペーンには必ず否認キーワードリストとオーディエンス除外を組み合わせてください。
     </div>
 
@@ -560,7 +564,7 @@
         <p>oCPMと類似していますが、クリックレベルでの最適化に重点を置いています。システムは各クリックのコンバージョン確率を推定し、それに応じて入札額を調整します。高意図的なクリックを獲得するために積極的に入札し、それ以外のクリックでは控える判断をします。ほとんどすべてのリード獲得・ECキャンペーンで、マニュアルCPC（手動入札）に比べてCPA（顧客獲得単価）を引き下げる成果上がります。</p>
         <p><strong>向いている用途：</strong>リード獲得、EC、アプリインストール——コンバージョンイベントがトラッキング可能で発生件数が多いすべてのキャンペーン。</p>
 
-        <h2>🧠 選び方のポイント</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/brain.svg" alt="" aria-hidden="true"> 選び方のポイント</h2>
 
         <p>選択は2つの変数で決まります：<strong>最適化したい目標</strong>と<strong>利用可能なデータ量</strong>です。</p>
 
@@ -608,20 +612,20 @@
         </table>
 
         <div class="callout callout-tip">
-      <strong>✅ 経験則：</strong>
+      <strong><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 経験則：</strong>
       コンバージョンを正確にトラッキングできない場合は、手動CPCを続けてください。トラッキング可能でデータ量も十分な場合は、oCPMまたはoCPCに移行しましょう。imp数だけがKPIの場合は、成果重視型キャンペーンをCPMで実施しないでください。
     </div>
 
-        <h2>🔄 ブランド訴求とパフォーマンスを組み合わせる落とし穴</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/refresh-cw.svg" alt="" aria-hidden="true"> ブランド訴求とパフォーマンスを組み合わせる落とし穴</h2>
 
         <p>業界では「ブランドパフォーマンス」やブランドとパフォーマンスを1つのキャンペーンで組み合わせるというコンセプトが話題になっています。理論的には効率的に聞こえます。しかし実際には、1つの課金モデルで2つの目的を達成しようとするとアルゴリズムレベルで目標が衝突し、多くの場合失敗します。</p>
 
-        <blockquote>💡 ブランドとパフォーマンスを単一キャンペーンに統合しようとする「ブランドパフォーマンス」は、CPMが最適化するもの（imp、リーチ、頻度）とoCPM/oCPCが最適化するもの（コンバージョン数、CPA、ROAS）が根本的に異なるため、両方を同時に達成することは困難です。キャンペーンを目的別に分ける方が常に優れた結果につながります。</blockquote>
+        <blockquote><img class="bpp-icon" src="/assets/icons/lightbulb.svg" alt="" aria-hidden="true"> ブランドとパフォーマンスを単一キャンペーンに統合しようとする「ブランドパフォーマンス」は、CPMが最適化するもの（imp、リーチ、頻度）とoCPM/oCPCが最適化するもの（コンバージョン数、CPA、ROAS）が根本的に異なるため、両方を同時に達成することは困難です。キャンペーンを目的別に分ける方が常に優れた結果につながります。</blockquote>
 
         <p>ブランド訴求にはリーチ（到達数）と表示頻度が重要です。パフォーマンスにはコンバージョン最適化が重要です。これらの目標はアルゴリズムレベルで相反します。より良い方法は：キャンペーンを分け、CPMはブランドプッシュ用、oCPMはコンバージョン用として、それぞれ独自のKPIで測定することです。</p>
 
         <div class="takeaway-box">
-          <h3>📋 まとめ</h3>
+          <h3><img class="bpp-icon" src="/assets/icons/clipboard-list.svg" alt="" aria-hidden="true"> まとめ</h3>
           <ul>
             <li>課金モデルは入札戦略です。どのモデルを選ぶかは、百度に「何を最適化すべきか」を伝えていることです</li>
             <li>CPM＝リーチ（ブランド向け）。CPC＝クリック（検索向け）。oCPM/oCPC＝コンバージョン（フィード向け）</li>
@@ -631,14 +635,14 @@
           </ul>
         </div>
 
-        <h2>🤔 まだどのモデルが自社に合うか分からない場合</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/thought-bubble.svg" alt="" aria-hidden="true"> まだどのモデルが自社に合うか分からない場合</h2>
 
         <p>同じ悩みを抱える方は少なくありません。百度で適切な課金モデルを選ぶことは、海外広告主が最もよく直面する課題の一つです。百度の仕組みはGoogleやMetaとは異なります。誤った選択は、気づかないうちに数週間にわたって予算を消耗させ続けます。</p>
 
         <p>Baidu PPC Proでは、モデル選定からアカウント構造、コンバージョントラッキングまで含めてキャンペーンをゼロから構築し、初日から最適化を進めます。手探りで予算を浪費することはありません。</p>
 
         <div class="cta-section">
-          <h3>🚀 キャンペーン構造を正確に構築しましょう</h3>
+          <h3><img class="bpp-icon" src="/assets/icons/rocket.svg" alt="" aria-hidden="true"> キャンペーン構造を正確に構築しましょう</h3>
           <p>目標と予算をお伝えいただければ、適切な課金モデルをご提案し、最初のキャンペーンを設定します。</p>
           <a href="/ja/contact" class="cta-button">今すぐ無料相談 →</a>
         </div>

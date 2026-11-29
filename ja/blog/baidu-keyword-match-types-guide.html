@@ -486,7 +486,11 @@
     [data-theme="dark"] .nav-links.open { background: #0B0F1A; border-bottom-color: var(--gray-200); }
     [data-theme="dark"] .nav-links.open a { color: var(--gray-700); border-bottom-color: var(--gray-200); white-space: nowrap; }
     [data-theme="dark"] .nav-links.open a:hover, [data-theme="dark"] .nav-links.open a:active { background: rgba(99,102,241,.12); color: var(--blue); }
-  </style>
+  
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
+</style>
 
   <script type="application/ld+json">
 {
@@ -599,8 +603,8 @@
 
         <div class="platform-pills">
           <span class="platform-pill baidu">🔵 Baidu PPC</span>
-          <span class="platform-pill search">🔍 キーワード戦略</span>
-          <span class="platform-pill strategy">🧠 マッチタイプ</span>
+          <span class="platform-pill search"><img class="bpp-icon" src="/assets/icons/search.svg" alt="" aria-hidden="true"> キーワード戦略</span>
+          <span class="platform-pill strategy"><img class="bpp-icon" src="/assets/icons/brain.svg" alt="" aria-hidden="true"> マッチタイプ</span>
         </div>
 
         <div class="stats-grid">
@@ -626,7 +630,7 @@
           </div>
         </div>
 
-        <h2>🔢 Baiduの5つのマッチタイプ</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/hash.svg" alt="" aria-hidden="true"> Baiduの5つのマッチタイプ</h2>
 
         <p>Baiduは、最も狭いものから最も広いものまで、5つのマッチタイプを提供しています：</p>
 
@@ -646,13 +650,13 @@
         <p>Baiduには5つのレベルがあり、Googleには3つ（BMMが4つ目として機能）あることに注意してください。追加のレイヤー — コアフレーズ — は、Baiduがフレーズと部分一致の間でBMMの完全な粒度なしで何かを提供しようとする試みです。しかし、それは代替ではありません。</p>
 
         <div class="callout callout-warning">
-          <span class="callout-icon">⚠️</span>
+          <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"></span>
           <div>
             <strong>重要：</strong>BaiduにはBroad Match Modifier（BMM）に相当するものがありません。Googleでは、BMMを使用して部分一致内で「必須語」を指定できます。Baiduでは、フレーズ一致より広いマッチタイプを使用すると、どの語が広告をトリガーするかを制御できなくなります。これは、Baiduでは完全一致とフレーズ一致キーワードがGoogleよりもはるかに重要になる重要な違いです。
           </div>
         </div>
 
-        <h2>🔗 なぜマッチタイプが品質スコアに影響するのか</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/link.svg" alt="" aria-hidden="true"> なぜマッチタイプが品質スコアに影響するのか</h2>
 
         <p>核心的な洞察はこれです：<strong>マッチタイプが広いほど、期待されるCTRは低くなります。</strong>部分一致キーワードを使用すると、緩やに関連する検索に対して広告が表示される可能性があります。それを見るユーザーは、あなたが提供するものを正確に探していない可能性があるため、クリック頻度が低くなります。</p>
 
@@ -660,7 +664,7 @@
 
         <div class="match-visual">
           <div class="match-bar">
-            <span class="label">🎯 完全一致</span>
+            <span class="label"><img class="bpp-icon" src="/assets/icons/target.svg" alt="" aria-hidden="true"> 完全一致</span>
             <div class="bar" style="width:100%;background:linear-gradient(90deg,#34D399,#10B981);"></div>
             <span class="pct">高CTR</span>
           </div>
@@ -689,13 +693,13 @@
         <p>このフィードバックループのため、特に小さな予算では、部分一致に頼ることはBaiduでは勝利戦略になることはほとんどありません。低CTRはQSを下げ、CPCを上げ、予算が購入するクリック数を減らし、最適化に利用できるデータを減らします。</p>
 
         <div class="callout callout-insight">
-          <span class="callout-icon">💡</span>
+          <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/lightbulb.svg" alt="" aria-hidden="true"></span>
           <div>
             <strong>QSへの影響：</strong>低CTR → 低品質スコア → 高CPC。式は部分一致に不利に働きます：実質CPC = （次位CPC × 次位QS） ÷ 自社QS + 0.01。部分一致による低QSは、クリック単価を直接引き上げます。
           </div>
         </div>
 
-        <h2>📋 なぜこれほど多くの類似キーワードが必要なのか？</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/clipboard-list.svg" alt="" aria-hidden="true"> なぜこれほど多くの類似キーワードが必要なのか？</h2>
 
         <p>この記事の核心にある質問が1つあります：「フレーズ一致ですでにキーワードのバリエーションをカバーしているなら、なぜリストに50個の類似キーワードが必要なのか？」</p>
 
@@ -718,7 +722,7 @@
           Baiduキーワード調査の究極の目標は、事前に完璧なキーワードを推測することではありません。広い網を投げ、何が機能するかを分析し、実証済みの高パフォーマンスキーワードの増え続けるリストに向けて徐々に洗練させることです。長いリストは出発点であり、最終目的地ではありません。
         </blockquote>
 
-        <h2>🚀 短尾とロングテール戦略</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/rocket.svg" alt="" aria-hidden="true"> 短尾とロングテール戦略</h2>
 
         <p>2つのキーワードタイプが実践でどのように連携するかは以下の通りです：</p>
 
@@ -737,13 +741,13 @@
         </table>
 
         <div class="callout callout-tip">
-          <span class="callout-icon">✅</span>
+          <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"></span>
           <div>
             <strong>推奨：</strong>長いキーワードリストを恐れないでください。それは計画不足の兆候ではなく、適切に構造化されたBaidu PPCアカウントの基盤です。各キーワードはデータポイントを提供します。時間とともに、ターゲットオーディエンスが使用する新しい検索語を発見するにつれて、リストは成長します。
           </div>
         </div>
 
-        <h2>🧠 Baidu品質スコアに影響する主な要因</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/brain.svg" alt="" aria-hidden="true"> Baidu品質スコアに影響する主な要因</h2>
 
         <p>QSを動かす要因を理解することで、なぜマッチタイプ戦略が重要かがわかります：</p>
 
@@ -756,7 +760,7 @@
         </ul>
 
         <div class="takeaway-box">
-          <h3>✅ 重要ポイント</h3>
+          <h3><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 重要ポイント</h3>
           <ul>
             <li>Baiduには5つのマッチタイプがある：完全一致、完全フレーズ、フレーズ一致、コアフレーズ、部分一致。</li>
             <li>BaiduにはBroad Match Modifier（BMM）がない — Googleとの重要な違い。</li>

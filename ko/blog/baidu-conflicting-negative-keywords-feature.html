@@ -250,7 +250,11 @@
     [data-theme="dark"] .nav-links.open { background: #0B0F1A; border-bottom-color: var(--gray-200); }
     [data-theme="dark"] .nav-links.open a { color: var(--gray-700); border-bottom-color: var(--gray-200); white-space: nowrap; }
     [data-theme="dark"] .nav-links.open a:hover, [data-theme="dark"] .nav-links.open a:active { background: rgba(99,102,241,.12); color: var(--blue); }
-  </style>
+  
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
+</style>
 
   <script type="application/ld+json">
 {
@@ -358,7 +362,7 @@
         <p>바이두의 AI 기반 광고 플랫폼 칭거(Qingge)는 수동 키워드 목록이 아닌 자연어 프롬프트를 사용해 타겟 오디언스를 찾습니다. 이 방식은 강력하지만 새로운 문제를 만듭니다. 바이두가 원하는 것과 부정 키워드가 충돌하면 어떻게 될까요?</p>
         <p>바이두가 이 질문에 답하는 도구를 방금 출시했습니다.</p>
 
-        <h2>📋 기본: 마케팅 포인트 vs 부정 키워드</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/clipboard-list.svg" alt="" aria-hidden="true"> 기본: 마케팅 포인트 vs 부정 키워드</h2>
         <table class="comparison-table">
           <thead><tr><th>개념</th><th>의미</th><th>우선순위</th></tr></thead>
           <tbody>
@@ -368,11 +372,11 @@
         </table>
 
         <div class="callout callout-warning">
-          <span class="callout-icon">⚠️</span>
+          <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"></span>
           <div><strong>중요 규칙:</strong> 사용자의 검색어가 마케팅 포인트와 일치하면, 검색어에 부정 키워드가 포함되어 있어도 광고가 차단되지 않습니다. 마케팅 포인트가 항상 우선합니다.</div>
         </div>
 
-        <h2>🔍 "충돌하는 부정 키워드"란?</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/search.svg" alt="" aria-hidden="true"> "충돌하는 부정 키워드"란?</h2>
         <p>충돌하는 부정 키워드는 캠페인의 마케팅 포인트와 겹치는 부정 키워드입니다. 예를 들어:</p>
         <ul>
           <li>캠페인 마케팅 포인트: <strong>"영어 회화 교육"</strong></li>
@@ -395,20 +399,20 @@
           </li>
         </ol>
 
-        <h2>📈 성과에 미치는 영향</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/trending-up.svg" alt="" aria-hidden="true"> 성과에 미치는 영향</h2>
         <div class="stats-grid">
           <div class="stat-card">
-            <div class="stat-icon">🎯</div>
+            <div class="stat-icon"><img class="bpp-icon" src="/assets/icons/target.svg" alt="" aria-hidden="true"></div>
             <div class="stat-number">우선순위</div>
             <div class="stat-label">마케팅 포인트 &gt; 부정 키워드</div>
           </div>
           <div class="stat-card">
-            <div class="stat-icon">⚠️</div>
+            <div class="stat-icon"><img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"></div>
             <div class="stat-number">충돌</div>
             <div class="stat-label">계정 내 사장된 항목</div>
           </div>
           <div class="stat-card">
-            <div class="stat-icon">📊</div>
+            <div class="stat-icon"><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"></div>
             <div class="stat-number">한도</div>
             <div class="stat-label">부정 키워드 제한 적용</div>
           </div>
@@ -420,24 +424,24 @@
           <li><strong>잘못된 확신을 줍니다.</strong> "영어"가 차단된 줄 알지만 실제로는 그렇지 않습니다 — AI가 마케팅 포인트를 우선하기 때문입니다. 이로 인해 검색어 보고서에서 예상치 못한 결과가 발생할 수 있습니다.</li>
         </ol>
 
-        <h2>💡 BPP 추천</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/lightbulb.svg" alt="" aria-hidden="true"> BPP 추천</h2>
         <div class="takeaway-box">
-          <h3>🎯 최적화 체크리스트</h3>
+          <h3><img class="bpp-icon" src="/assets/icons/target.svg" alt="" aria-hidden="true"> 최적화 체크리스트</h3>
           <ul>
-            <li>✅ 충돌하는 키워드 검사를 매월 실행</li>
-            <li>✅ 충돌하는 부정 키워드 모두 제거 — 사장된 항목</li>
-            <li>✅ 부정 키워드를 작동시키기 위해 마케팅 포인트를 삭제하지 마세요</li>
-            <li>✅ 부정 키워드 목록은 간결하게 유지. 과도한 차단은 AI 도달 범위를 제한</li>
-            <li>✅ 플랫폼의 AI 타겟팅을 신뢰 — 데이터가 쌓일수록 좋아짐</li>
+            <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 충돌하는 키워드 검사를 매월 실행</li>
+            <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 충돌하는 부정 키워드 모두 제거 — 사장된 항목</li>
+            <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 부정 키워드를 작동시키기 위해 마케팅 포인트를 삭제하지 마세요</li>
+            <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 부정 키워드 목록은 간결하게 유지. 과도한 차단은 AI 도달 범위를 제한</li>
+            <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 플랫폼의 AI 타겟팅을 신뢰 — 데이터가 쌓일수록 좋아짐</li>
           </ul>
         </div>
 
-        <h2>🌐 큰 그림</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/globe.svg" alt="" aria-hidden="true"> 큰 그림</h2>
         <p>이 기능은 바이두 광고가 나아가는 방향을 보여줍니다: <strong>AI 우선, 자연어 캠페인 관리.</strong></p>
         <p>수동으로 키워드 목록을 만들고 정확 매칭 규칙을 설정하던 기존 모델은, 무엇을 파는지·누구에게 파는지를 설명하는 캠페인 프롬프트로 대체되고 있습니다. 매칭은 AI가 합니다.</p>
         <p>이 방식은 효율적이지만 투명성이 떨어집니다. "충돌하는 부정 키워드 보기" 같은 기능은 가시성을 회복시켜 — AI의 도달 범위 이점을 유지하면서 통제권 일부를 돌려줍니다.</p>
 
-        <h2>🌏 해외 광고주가 알아야 할 점</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/earth.svg" alt="" aria-hidden="true"> 해외 광고주가 알아야 할 점</h2>
         <p>중국 외부에서 바이두 PPC를 운영 중이라면:</p>
         <ol>
           <li><strong>중국어 플랫폼 공지를 읽는 담당자가 필요합니다.</strong> 이런 기능은 중국어로 발표됩니다 — 놓치면 성과 향상을 놓칩니다.</li>
@@ -445,7 +449,7 @@
           <li><strong>플랫폼의 뉘앙스가 중요합니다.</strong> 마케팅 포인트 vs 부정 키워드는 구글 PPC가 준비시켜주지 않는 개념입니다.</li>
         </ol>
 
-        <h2>🤝 BPP의 대응</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/handshake.svg" alt="" aria-hidden="true"> BPP의 대응</h2>
         <p>BPP가 관리하는 계정은 AI 기반 캠페인 구조를 기본으로 사용합니다. 오늘의 플랫폼에 맞춰 최적화합니다 — 3년 전 방식이 아닙니다.</p>
         <p>직접 바이두 캠페인을 운영 중이라면, 부정 키워드 목록의 충돌 여부를 감사할 것을 권장합니다. 사장된 부정 키워드는 보호 기능 없이 도달 범위만 잠식하고 있습니다.</p>
 

@@ -475,7 +475,11 @@
     [data-theme="dark"] .nav-links.open { background: #0B0F1A; border-bottom-color: var(--gray-200); }
     [data-theme="dark"] .nav-links.open a { color: var(--gray-700); border-bottom-color: var(--gray-200); white-space: nowrap; }
     [data-theme="dark"] .nav-links.open a:hover, [data-theme="dark"] .nav-links.open a:active { background: rgba(99,102,241,.12); color: var(--blue); }
-  </style>
+  
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
+</style>
 
   <script type="application/ld+json">
 {
@@ -643,7 +647,7 @@
         </div>
 
         <div class="callout callout-tip">
-          <span class="callout-icon">💡</span>
+          <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/lightbulb.svg" alt="" aria-hidden="true"></span>
           <div>
             <strong>ヒント：</strong>銀行振込の備考欄に、BaiduアカウントIDまたはアカウントマネージャーから提供された参照番号を必ず含めてください。これにより支払い照合がスピードアップし、アカウントが「資金未到着」ステータスで余分に留まるリスクを減らせます。
           </div>
@@ -675,7 +679,7 @@
         </div>
 
         <div class="callout callout-warning">
-          <span class="callout-icon">⚠️</span>
+          <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"></span>
           <div>
             <strong>警告：</strong>アカウントが残高ゼロになると、広告の配信は直ちに停止します。猶予期間はありません。期間限定のプロモーションを実施している場合は、最低残高アラートを設定するか、Baiduの自動チャージ機能（一部のアカウントタイプで利用可能）を使用してください。
           </div>
@@ -706,7 +710,7 @@
         <p>重複した審査リクエストを提出しないでください。これは実際にはプロセスを遅らせる可能性があります。1回の提出で十分です。5営業日を過ぎても回答がない場合は、Baiduサポートまたはアカウントマネージャーに連絡してください。</p>
 
         <div class="callout callout-insight">
-          <span class="callout-icon">🔬</span>
+          <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/microscope.svg" alt="" aria-hidden="true"></span>
           <div>
             <strong>インサイト：</strong>Baiduの審査プロセスには2つのレイヤーがあります。自動システムスキャン（数時間）と、境界線のケースの手動審査（2-5営業日かかる場合がある）。規制業界（医療、金融、教育）のアカウントは、追加の手動審査が必要なため通常より時間がかかります。
           </div>
@@ -777,33 +781,33 @@
         <p>問題を修正した後、アカウント情報を再提出してください。Baiduはアカウントを再認証します。2回目の審査に合格すると、アカウントステータスは「有効」に変わります。</p>
 
         <div class="callout callout-warning">
-          <span class="callout-icon">⚠️</span>
+          <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"></span>
           <div>
             <strong>警告：</strong>アカウントが却下された場合、根本的な問題を修正せずに同じ情報を提出し続けないでください。同じコンプライアンス問題での繰り返し提出は、審査の遅延が長くなる、または深刻なケースでは永久却下につながる可能性があります。
           </div>
         </div>
 
 
-        <h2>📊 ステータスフロー：アカウントが状態間を移動する仕組み</h2>
+        <h2><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"> ステータスフロー：アカウントが状態間を移動する仕組み</h2>
 
         <div style="display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin:24px 0;">
           <!-- Step 1 -->
           <div style="background:linear-gradient(135deg,#F59E0B,#D97706);color:#fff;padding:20px 24px;border-radius:12px;text-align:center;min-width:140px;flex:1;max-width:180px;">
-            <div style="font-size:2rem;margin-bottom:8px;">💰</div>
+            <div style="font-size:2rem;margin-bottom:8px;"><img class="bpp-icon" src="/assets/icons/coins.svg" alt="" aria-hidden="true"></div>
             <div style="font-size:1rem;font-weight:700;">1. 資金未到着</div>
             <div style="font-size:.8rem;opacity:.8;margin-top:4px;">支払い待ち</div>
           </div>
           <div style="display:flex;align-items:center;font-size:1.5rem;color:#6B7280;">→</div>
           <!-- Step 2 -->
           <div style="background:linear-gradient(135deg,#2932E1,#4F46E5);color:#fff;padding:20px 24px;border-radius:12px;text-align:center;min-width:140px;flex:1;max-width:180px;">
-            <div style="font-size:2rem;margin-bottom:8px;">🔍</div>
+            <div style="font-size:2rem;margin-bottom:8px;"><img class="bpp-icon" src="/assets/icons/search.svg" alt="" aria-hidden="true"></div>
             <div style="font-size:1rem;font-weight:700;">2. 審査中</div>
             <div style="font-size:.8rem;opacity:.8;margin-top:4px;">本人確認・審査</div>
           </div>
           <div style="display:flex;align-items:center;font-size:1.5rem;color:#6B7280;">→</div>
           <!-- Step 3 -->
           <div style="background:linear-gradient(135deg,#10B981,#059669);color:#fff;padding:20px 24px;border-radius:12px;text-align:center;min-width:140px;flex:1;max-width:180px;">
-            <div style="font-size:2rem;margin-bottom:8px;">✅</div>
+            <div style="font-size:2rem;margin-bottom:8px;"><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"></div>
             <div style="font-size:1rem;font-weight:700;">3. 有効</div>
             <div style="font-size:.8rem;opacity:.8;margin-top:4px;">広告配信可能</div>
           </div>
@@ -812,13 +816,13 @@
         <div style="display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin:16px 0 32px;">
           <!-- Branch: 残高ゼロ -->
           <div style="background:linear-gradient(135deg,#F59E0B,#D97706);color:#fff;padding:16px 20px;border-radius:10px;text-align:center;min-width:160px;flex:1;max-width:200px;border:2px dashed rgba(255,255,255,.4);">
-            <div style="font-size:1.2rem;margin-bottom:4px;">⚠️</div>
+            <div style="font-size:1.2rem;margin-bottom:4px;"><img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"></div>
             <div style="font-size:.95rem;font-weight:700;">残高ゼロ</div>
             <div style="font-size:.75rem;opacity:.8;margin-top:4px;">チャージで有効に復帰 →</div>
           </div>
           <!-- Branch: 却下 -->
           <div style="background:linear-gradient(135deg,#EF4444,#DC2626);color:#fff;padding:16px 20px;border-radius:10px;text-align:center;min-width:160px;flex:1;max-width:200px;border:2px dashed rgba(255,255,255,.4);">
-            <div style="font-size:1.2rem;margin-bottom:4px;">❌</div>
+            <div style="font-size:1.2rem;margin-bottom:4px;"><img class="bpp-icon" src="/assets/icons/x.svg" alt="" aria-hidden="true"></div>
             <div style="font-size:.95rem;font-weight:700;">却下</div>
             <div style="font-size:.75rem;opacity:.8;margin-top:4px;">修正して審査中へ ↩</div>
           </div>
@@ -841,7 +845,7 @@
         <p>いいえ。審査が完了し、アカウントステータスが「有効」に変わるまで、広告は配信されません。そのため、固定の開始日がある場合は、早期に申請プロセスを開始することが重要です。</p>
 
         <div class="takeaway-box">
-          <h3>✅ 重要ポイント</h3>
+          <h3><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 重要ポイント</h3>
           <ul>
             <li>5つのステータスが存在：資金未到着、残高ゼロ、審査中、有効、却下。</li>
             <li>アカウントレベルでの「有効」は広告が配信されていることを保証しない — キャンペーン、広告グループ、キーワード、クリエイティブレベルを確認すること。</li>

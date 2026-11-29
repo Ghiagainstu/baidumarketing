@@ -290,7 +290,11 @@
     [data-theme="dark"] .stat-card { background: var(--gray-100); border-color: var(--gray-200); }
     @media (max-width: 640px) { .stats-grid { grid-template-columns: repeat(2, 1fr); } }
 
-  </style>
+  
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
+</style>
 
   <script type="application/ld+json">
 {
@@ -388,13 +392,13 @@
 
 <p>You cannot improve what you cannot measure. Most international advertisers have no idea whether Chinese AI models know their brand exists &mdash; let alone whether they recommend it.</p>
     <p>This 15-question audit will give you a clear picture of where you stand. Answer each question honestly, score your results, and you will know exactly where the gaps are.</p>    <div class="stats-grid">
-      <div class="stat-card"><div class="stat-number">15</div><div class="stat-label">📝 Audit Questions</div></div>
-      <div class="stat-card"><div class="stat-number">5</div><div class="stat-label">🏷 Audit Categories</div></div>
-      <div class="stat-card"><div class="stat-number">30</div><div class="stat-label">🎯 Maximum Score</div></div>
-      <div class="stat-card"><div class="stat-number">15</div><div class="stat-label">🤖 AI Models Tested</div></div>
+      <div class="stat-card"><div class="stat-number">15</div><div class="stat-label"><img class="bpp-icon" src="/assets/icons/file-text.svg" alt="" aria-hidden="true"> Audit Questions</div></div>
+      <div class="stat-card"><div class="stat-number">5</div><div class="stat-label"><img class="bpp-icon" src="/assets/icons/tag.svg" alt="" aria-hidden="true"> Audit Categories</div></div>
+      <div class="stat-card"><div class="stat-number">30</div><div class="stat-label"><img class="bpp-icon" src="/assets/icons/target.svg" alt="" aria-hidden="true"> Maximum Score</div></div>
+      <div class="stat-card"><div class="stat-number">15</div><div class="stat-label"><img class="bpp-icon" src="/assets/icons/bot.svg" alt="" aria-hidden="true"> AI Models Tested</div></div>
     </div>
     
-    <h2>📋 How to Use This Checklist</h2>
+    <h2><img class="bpp-icon" src="/assets/icons/clipboard-list.svg" alt="" aria-hidden="true"> How to Use This Checklist</h2>
     <p>For each question, score yourself:</p>
     <ul>
       <li><strong>2 points:</strong> Fully done and actively maintained</li>
@@ -402,13 +406,13 @@
       <li><strong>0 points:</strong> Not done at all</li>
     </ul>
         <div class="score-card">
-      <h3>🎯 Score Guide</h3>
+      <h3><img class="bpp-icon" src="/assets/icons/target.svg" alt="" aria-hidden="true"> Score Guide</h3>
       <div class="score-item"><span class="score-range">25–30</span><span class="score-desc">Strong GEO foundation — you are ahead of most competitors</span></div>
       <div class="score-item"><span class="score-range">15–24</span><span class="score-desc">Moderate — some foundations in place, significant gaps remain</span></div>
       <div class="score-item"><span class="score-range">0–14</span><span class="score-desc">Weak — Chinese AI models likely cannot find or recommend your brand</span></div>
     </div>
     <p>---</p>
-    <h2>🏷 Platform Presence (Questions 1–5)</h2>
+    <h2><img class="bpp-icon" src="/assets/icons/tag.svg" alt="" aria-hidden="true"> Platform Presence (Questions 1–5)</h2>
     <p><strong>Q1. Do you have a Baidu Baike (百度百科) entry for your brand?</strong></p>
     <p>The single most important entity signal for Baidu's AI.</p>
     <ul>
@@ -445,7 +449,7 @@
       <li>0: Not listed anywhere</li>
     </ul>
     <p>---</p>
-    <h2>📖 Content Quality (Questions 6–10)</h2>
+    <h2><img class="bpp-icon" src="/assets/icons/book-open.svg" alt="" aria-hidden="true"> Content Quality (Questions 6–10)</h2>
     <p><strong>Q6. Do you have Chinese-language content that answers buyer questions?</strong></p>
     <p>Content that AI models can quote directly.</p>
     <ul>
@@ -482,7 +486,7 @@
       <li>0: No case studies</li>
     </ul>
     <p>---</p>
-    <h2>🤖 AI Citation (Questions 11–15)</h2>
+    <h2><img class="bpp-icon" src="/assets/icons/bot.svg" alt="" aria-hidden="true"> AI Citation (Questions 11–15)</h2>
     <p><strong>Q11. When you ask ERNIE about your industry, does it mention your brand?</strong></p>
     <p>Direct test of ERNIE visibility.</p>
     <ul>
@@ -512,7 +516,7 @@
       <li>0: Neither</li>
     </ul>
     <p><strong>Q15. Are your competitors being cited by Chinese AI models?</strong></p>
-    <p>Understanding the competitive landscape in AI search.</p>
+    <p>Understanding the competitive market in AI search.</p>
     <ul>
       <li>2: You are cited more than competitors</li>
       <li>1: Competitors are cited, you are not</li>
@@ -520,9 +524,9 @@
     </ul>
     <p>---</p>
         <div class="callout callout-tip">
-      <strong>✅ Pro Tip:</strong> Start with the questions where you scored 0 — these are your highest-impact improvements. A single Baidu Baike entry can boost your score by 4–6 points.
+      <strong><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> Pro Tip:</strong> Start with the questions where you scored 0 — these are your highest-impact improvements. A single Baidu Baike entry can boost your score by 4–6 points.
     </div>
-    <h2>🎯 Your Score and Next Steps</h2>
+    <h2><img class="bpp-icon" src="/assets/icons/target.svg" alt="" aria-hidden="true"> Your Score and Next Steps</h2>
     <h3>25–30: Strong Foundation</h3>
     <p>Your GEO is in good shape. Focus on deepening content, expanding to new AI platforms, and monitoring competitive shifts.</p>
     <h3>15–24: Moderate &mdash; Action Needed</h3>
@@ -542,7 +546,7 @@
       <li>Establish a Zhihu presence with 10 expert answers</li>
       <li>Get at least one Chinese media placement</li>
     </ol>
-    <h2>🤝 How BPP Can Help</h2>
+    <h2><img class="bpp-icon" src="/assets/icons/handshake.svg" alt="" aria-hidden="true"> How BPP Can Help</h2>
     <p>If your score is below 25, BPP can help you close the gaps. Our GEO services cover every item on this checklist &mdash; from Baike creation to AI visibility auditing.</p>
     <p><strong>Want a professional GEO audit with detailed recommendations?</strong></p>
     <p>Talk to the BPP team. We will run this audit for your brand, provide specific improvement recommendations, and create a prioritized action plan &mdash; no pressure, no fluff.</p>

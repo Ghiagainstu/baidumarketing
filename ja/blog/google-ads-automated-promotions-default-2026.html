@@ -258,7 +258,11 @@
     [data-theme="dark"] .nav-links.open a { color: var(--gray-700); border-bottom-color: var(--gray-200); white-space: nowrap; }
     [data-theme="dark"] .nav-links.open a:hover, [data-theme="dark"] .nav-links.open a:active { background: rgba(99,102,241,.12); color: var(--blue); }
     .nav-mobile-panel { display: none; }
-  </style>
+  
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
+</style>
 
   <script type="application/ld+json">
 {
@@ -353,7 +357,7 @@
   <section class="article-section">
     <div class="container">
       <article class="article-content">
-    <h2 data-bpp-enh="1">⚙️ 誰も触らなくてよい設定</h2>
+    <h2 data-bpp-enh="1"><img class="bpp-icon" src="/assets/icons/settings.svg" alt="" aria-hidden="true"> 誰も触らなくてよい設定</h2>
 
     <p>2026年10月12日、Google Ads は広告主のウェブサイトからプロモーションのオファーを抽出し、対象となるキャンペーンにプロモーションアセットとして自動で付与し始めます。この設定はアカウント単位でデフォルトでオンになり、Google はアカウントを自動的に登録します。停止したい広告主は、自分でそのスイッチを探しに行かなければなりません。</p>
 
@@ -365,12 +369,12 @@
 
     
     <div class="stats-grid">
-      <div class="stat-card"><div class="stat-number">10月12日</div><div class="stat-label">📅 適用開始</div></div>
+      <div class="stat-card"><div class="stat-number">10月12日</div><div class="stat-label"><img class="bpp-icon" src="/assets/icons/calendar.svg" alt="" aria-hidden="true"> 適用開始</div></div>
       <div class="stat-card"><div class="stat-number">24時間</div><div class="stat-label">⏳ 配信期間</div></div>
-      <div class="stat-card"><div class="stat-number">3つ</div><div class="stat-label">✅ 対象条件</div></div>
-      <div class="stat-card"><div class="stat-number">10%</div><div class="stat-label">⚖️ 英国の上限</div></div>
+      <div class="stat-card"><div class="stat-number">3つ</div><div class="stat-label"><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 対象条件</div></div>
+      <div class="stat-card"><div class="stat-number">10%</div><div class="stat-label"><img class="bpp-icon" src="/assets/icons/scale.svg" alt="" aria-hidden="true"> 英国の上限</div></div>
     </div>
-<h2 data-bpp-enh="1">📄 Google が9月に文書化したこと、10月のメールが加えたこと</h2>
+<h2 data-bpp-enh="1"><img class="bpp-icon" src="/assets/icons/file.svg" alt="" aria-hidden="true"> Google が9月に文書化したこと、10月のメールが加えたこと</h2>
 
     <p>この機能自体は新しいものではありません。Google は2026年9月7日に自動プロモーションのヘルプ文書を公開しています。そのヘルプ記事には今も設定をオンにする手順が残っており、最後の選択肢は「オン（推奨）」と表示されています。少なくとも一部のアカウントでは、これまで能動的に選ばないとオンにならなかったことを示唆します。10月のメールが変えたのは、デフォルトと日付です。</p>
 
@@ -398,7 +402,7 @@
 
     <p>Google は、すでに設定をオンにしていたアカウントがどれだけあるのか、また以前にオフを選んだアカウントが10月12日以降もその選択を保持するのかについても、何も述べていません。確実にする方法は、当日以降に自分のアカウントで設定を確認することだけです。</p>
 
-    <h2 data-bpp-enh="1">🔍 露出を決める4つの細部</h2>
+    <h2 data-bpp-enh="1"><img class="bpp-icon" src="/assets/icons/search.svg" alt="" aria-hidden="true"> 露出を決める4つの細部</h2>
 
     <p><strong>対象範囲は見出しから想像するより狭い。</strong> 3つの条件がそろう必要があります。有効な検索キャンペーンまたは PMax であること、ロケーションアセットが連携されていること、そのキャンペーンで手動プロモーションが現在動いていないことです。Google のヘルプ記事はローカル広告キャンペーンも含まれるとしています。すでに手動プロモーションを動かしているキャンペーンは対象外になります。アカウント内にロケーションアセットを連携したキャンペーンが1つもなければ、この機能は適用されません。</p>
 
@@ -409,8 +413,8 @@
     <p><strong>表示回数ゼロのアセットはレポートに出ません。</strong> プロモーションアセットは配信が始まって初めてアセット画面に現れます。Google が付与したものの一度も表示されなかったオファーは、記録を残しません。監査できるのは配信された分だけで、生成された分ではありません。</p>
 
     
-    <div class="callout callout-warning"><strong>💡 最も安価な制御点は自分のページにある</strong><p>Google はまだページからプロモーションの開始日と終了日を読み取れません。したがって、オファーが有効かどうかの判定基準は「オファーがまだ見えるかどうか」です。セール終了後も残ったバナーは、機械にとっては有効なオファーとして読まれます。10月12日より前に、自社サイトをパーセント記号、「オフ」「セール」「無料」「割引」といった語で検索し、当てはまらないものを取り下げるか明確に終了させてください。</p></div>
-<h2 data-bpp-enh="1">⚖️ その表示を負うのは誰か</h2>
+    <div class="callout callout-warning"><strong><img class="bpp-icon" src="/assets/icons/lightbulb.svg" alt="" aria-hidden="true"> 最も安価な制御点は自分のページにある</strong><p>Google はまだページからプロモーションの開始日と終了日を読み取れません。したがって、オファーが有効かどうかの判定基準は「オファーがまだ見えるかどうか」です。セール終了後も残ったバナーは、機械にとっては有効なオファーとして読まれます。10月12日より前に、自社サイトをパーセント記号、「オフ」「セール」「無料」「割引」といった語で検索し、当てはまらないものを取り下げるか明確に終了させてください。</p></div>
+<h2 data-bpp-enh="1"><img class="bpp-icon" src="/assets/icons/scale.svg" alt="" aria-hidden="true"> その表示を負うのは誰か</h2>
 
     <p>ここから先は、効率化の話ではなくなります。</p>
 
@@ -420,7 +424,7 @@
 
     <p>Google はまた、プロモーションのクリックが低く見えてもキャンペーン全体の成果は「大きく改善することが多い」としています。ヘルプページにその根拠となる数値はありません。第三者によるクリック率への影響の推計は、公表元によっておよそ10%から20%まで幅があります。これだけ幅のある数字が一次情報なしに流通するとき、信頼すべきは自分のアカウントの実数です。</p>
 
-    <h2 data-bpp-enh="1">✅ 3つの対応と、1つの監査</h2>
+    <h2 data-bpp-enh="1"><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 3つの対応と、1つの監査</h2>
 
     <p><strong>オンにしたままにして、ウェブサイトを整える。</strong> 実務上の制御点はページそのものです。見えている期限切れオファーはすべて有効な入力になります。自社サイトを「オフ」「セール」「無料」「特典」「割引」といった語とパーセント記号で検索し、当てはまらないものを取り下げるか明確に終了させてください。オファーの条件は小さな字ではなく、見出しの割引と同じ文の中に置いてください。抽出は目立つ部分を読むからです。</p>
 
@@ -430,7 +434,7 @@
 
     <p><strong>そして監査する。</strong> アセット画面でアセットタイプをプロモーションに絞り込みます。Google が追加したアセットには「追加元」列に「Google AI」と表示され、カーソルを合わせると出所の詳細が見えます。確認は1回ではなく、変更の1週間後にも行ってください。ただし上述の限界を忘れないでください。一度も配信されなかったものは一覧に出ません。</p>
 
-    <h2 data-bpp-enh="1">🌏 同じ判断が、中国では逆に下されている</h2>
+    <h2 data-bpp-enh="1"><img class="bpp-icon" src="/assets/icons/earth.svg" alt="" aria-hidden="true"> 同じ判断が、中国では逆に下されている</h2>
 
     <p>ここからが、中国をロードマップに置いている場合に関係する部分です。</p>
 
@@ -460,7 +464,7 @@
 
     <p>どちらの姿勢も持ち運びできません。それがこの件の結論です。</p>
 
-    <h2 data-bpp-enh="1">🏢 Baidu PPC Pro の役割</h2>
+    <h2 data-bpp-enh="1"><img class="bpp-icon" src="/assets/icons/building.svg" alt="" aria-hidden="true"> Baidu PPC Pro の役割</h2>
 
     <p>この分岐の中国側には4つの前提があり、Google がデフォルトを変えてもそのどれも変わりません。</p>
 
@@ -472,7 +476,7 @@
 
     <p><strong>検索に答えるランディングページ。</strong> 利用者が直前に打ち込んだ比較を解消する中国語ページです。翻訳と分かるページへの流入は、すでに支払い済みで失われた流入です。</p>
 
-    <h2 data-bpp-enh="1">📅 10月12日以降に追うべきこと、出典について</h2>
+    <h2 data-bpp-enh="1"><img class="bpp-icon" src="/assets/icons/calendar.svg" alt="" aria-hidden="true"> 10月12日以降に追うべきこと、出典について</h2>
 
     <p>デフォルトが効き始めた後に追う価値があるのは3点です。</p>
 
