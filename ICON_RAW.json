@@ -1,0 +1,4963 @@
+[
+ {
+  "emoji": "📊",
+  "count": 696,
+  "files": 357,
+  "top_ctx": [
+   "MorefromtheBlogMarketInsightsHowtoUseBai",
+   "関連記事百度2026年Q1決算：AI収益が検索広告を初めて上回る百度のQ1決算で",
+   "RelatedArticlesMarketInsightsChina&#x27;",
+   "海外ブランドにとっての壁"
+  ],
+  "samples": [
+   {
+    "file": "about.html",
+    "cls": "container",
+    "txt": "📊 By the Numbers"
+   },
+   {
+    "file": "blog.html",
+    "cls": "container",
+    "txt": "🌐 All\n      📊 Market Insights\n      📰 Feed Ads\n      🔍 Search Ads\n    "
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "📊 AI Apps Hit 546M Users in China as Ad Spend Grew 3.1%\n            Qu"
+   }
+  ]
+ },
+ {
+  "emoji": "✅",
+  "count": 489,
+  "files": 276,
+  "top_ctx": [
+   "핵심요약로컬비즈니스:바이두스토어멤버십이중소기업에프리미엄스토어가시성과직접전",
+   "WhatBPPDoesAboutIt",
+   "KeyTakeawaysB2BsearchdemandonBaidurecove",
+   "重要ポイントB2B検索需要は2020年に急回復し、2019年の水準を上回った10"
+  ],
+  "samples": [
+   {
+    "file": "about.html",
+    "cls": "takeaway-box",
+    "txt": "✅ Why Companies Choose Us\n      \n        Direct Baidu ecosystem access"
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "✅ The GEO Audit Checklist: 15 Questions to Test Your Brand's AI Visibi"
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "✅ Baidu Landing Page Audit: Now Showing Exactly Why Your Page Was Reje"
+   }
+  ]
+ },
+ {
+  "emoji": "💡",
+  "count": 408,
+  "files": 359,
+  "top_ctx": [
+   "WhyThisMatters",
+   "KeyInsight",
+   "重要な洞察",
+   "OurEdge:DirectBaiduecosystemaccess+AI-po"
+  ],
+  "samples": [
+   {
+    "file": "about.html",
+    "cls": "callout callout-insight",
+    "txt": "💡\n        Our Edge: Direct Baidu ecosystem access + AI-powered optimiz"
+   },
+   {
+    "file": "china-geo.html",
+    "cls": "callout insight",
+    "txt": "💡 Key Insight"
+   },
+   {
+    "file": "faq.html",
+    "cls": "faq-item",
+    "txt": "💡 What is shared budget and when should I use it?\n          +\n        "
+   }
+  ]
+ },
+ {
+  "emoji": "🎯",
+  "count": 376,
+  "files": 273,
+  "top_ctx": [
+   "Whatthischangesforanoverseasbrand'sChina",
+   "海外ブランドの中国計画で何が変わるか",
+   "해외브랜드의중국계획에서무엇이바뀌는가",
+   "WhatDrivesUs"
+  ],
+  "samples": [
+   {
+    "file": "about.html",
+    "cls": "section-title",
+    "txt": "🎯 What Drives Us"
+   },
+   {
+    "file": "about.html",
+    "cls": "h2",
+    "txt": "🎯 What Drives Us"
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🎯 The Untapped Power of Geo-Targeting in Baidu Advertising: 2026 Indus"
+   }
+  ]
+ },
+ {
+  "emoji": "⚠",
+  "count": 363,
+  "files": 301,
+  "top_ctx": [
+   "CommonMistakestoAvoid",
+   "KeyPointsCatchesexaggeratedclaimsbeforef",
+   "地域精度50%未満の広告主",
+   "IfyouhavebeenrunningBaidusearchadsforany"
+  ],
+  "samples": [
+   {
+    "file": "faq.html",
+    "cls": "faq-item",
+    "txt": "⚠️ My ad spend is overshooting the oCPC target. What should I check?\n "
+   },
+   {
+    "file": "blog/2020-baidu-b2b-industry-insights.html",
+    "cls": "callout callout-warning",
+    "txt": "⚠️ Important: AiCaiGou's top 10 industry categories mirror the overall"
+   },
+   {
+    "file": "blog/8-ways-lower-baidu-cpc.html",
+    "cls": "callout callout-warning",
+    "txt": "⚠️\n          Watch the volume. Lowering bids can reduce impressions. M"
+   }
+  ]
+ },
+ {
+  "emoji": "📋",
+  "count": 315,
+  "files": 259,
+  "top_ctx": [
+   "YouhaveinvestedinGEO.YouhavebuiltyourBai",
+   "GEOに投資しました。Baidu百科のエントリーを作成し、知乎（Zhihu）での",
+   "GEO에투자했습니다.바이두백과(BaiduBaike)항목을구축하고,즈후(Z",
+   "KeyTakeawaysChina'sleadingAIplatformseac"
+  ],
+  "samples": [
+   {
+    "file": "china-geo.html",
+    "cls": "container",
+    "txt": "📋 Key Takeaways\n          \n            China's leading AI platforms ea"
+   },
+   {
+    "file": "faq.html",
+    "cls": "faq-item",
+    "txt": "📋 What documents do I need to open a Baidu account?\n          +\n      "
+   },
+   {
+    "file": "faq.html",
+    "cls": "faq-item",
+    "txt": "📋 What is the Baidu 5-step B2B marketing method?\n          +\n        \n"
+   }
+  ]
+ },
+ {
+  "emoji": "🔍",
+  "count": 300,
+  "files": 220,
+  "top_ctx": [
+   "Thetwonumbersthatgetquoted,andtheonethat",
+   "MorefromtheBlogPlatformBaiduSearchDe-Pri",
+   "7月7日、上海市政府は2026年世界人工知能会議（WAIC）が7月17日から上海",
+   "7월7일,상하이정부는2026년세계인공지능회의(WAIC)가7월17일부터상하"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "container",
+    "txt": "🌐 All\n      📊 Market Insights\n      📰 Feed Ads\n      🔍 Search Ads\n    "
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🔍 Baidu World 2026: Search Moves From Links to Answers\n            A s"
+   },
+   {
+    "file": "faq.html",
+    "cls": "faq-list",
+    "txt": "🔍 My ads are showing but nobody is converting. What should I check fir"
+   }
+  ]
+ },
+ {
+  "emoji": "🤖",
+  "count": 259,
+  "files": 161,
+  "top_ctx": [
+   "AssistantsYouMustCover",
+   "MorefromtheBlogPlatformBaidu'sMerchantAg",
+   "AISearchEngine(Baidu)",
+   "5+"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🤖 Fewer Sources, Deeper Content: China's New GEO Rule\n            Ques"
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🤖 WAIC 2026: What Baidu's Agent Showcase Means for Advertisers\n       "
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🤖 Baidu EEAT 6.0 and the New GEO Reality — What Every Brand Must Know\n"
+   }
+  ]
+ },
+ {
+  "emoji": "📈",
+  "count": 238,
+  "files": 168,
+  "top_ctx": [
+   "MorefromtheBlogMarketInsightsHowtoUseBai",
+   "관련기사시장인사이트바이두의새로운업종인사이트도구사용법실제업종데이터로PPC성",
+   "RelatedArticlesMarketInsightsChina&#x27;",
+   "TrackRecord"
+  ],
+  "samples": [
+   {
+    "file": "about.html",
+    "cls": "section-title",
+    "txt": "📈 Track Record"
+   },
+   {
+    "file": "about.html",
+    "cls": "h2",
+    "txt": "📈 Track Record"
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "📈 Baidu's H1 2026: AI Marketing Revenue Grew 15%\n            Baidu's i"
+   }
+  ]
+ },
+ {
+  "emoji": "🚀",
+  "count": 202,
+  "files": 132,
+  "top_ctx": [
+   "ActiveCampaignsBrandKeywordsSearchAds1,2",
+   "WhyBaiduPPCPro",
+   "アクティブキャンペーンブランドキーワード検索広告1,247クリック数¥0.32C",
+   "BaiduPPCProを選ぶ理由"
+  ],
+  "samples": [
+   {
+    "file": "about.html",
+    "cls": "container",
+    "txt": "🚀 Ready to Enter the China Market?\n    Get a free consultation with ou"
+   },
+   {
+    "file": "about.html",
+    "cls": "h2",
+    "txt": "🚀 Ready to Enter the China Market?"
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🚀 China's Ad Market Breaks ¥2 Trillion — What the New 22-Point Policy "
+   }
+  ]
+ },
+ {
+  "emoji": "💰",
+  "count": 201,
+  "files": 124,
+  "top_ctx": [
+   "0+",
+   "RelatedArticlesMoreinsightsonBaiduadvert",
+   "Aretherefeesbesidestheadvertisingbudget?",
+   "ActiveCampaignsBrandKeywordsSearchAds1,2"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "container",
+    "txt": "🌐 All\n      📊 Market Insights\n      📰 Feed Ads\n      🔍 Search Ads\n    "
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "💰 GEO Finally Has ROI — Doubao Is Now a Douyin Order Channel\n         "
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "💰 Baidu's Pay-Per-Lead Ads Just Went Live — No Creatives, No CPC Risk\n"
+   }
+  ]
+ },
+ {
+  "emoji": "📱",
+  "count": 187,
+  "files": 119,
+  "top_ctx": [
+   "関連記事百度2026年Q1決算：AI収益が検索広告を初めて上回る百度のQ1決算で",
+   "ActiveiPhonesinChina",
+   "MorefromtheBlogPlatformBaidu'sQ12026:AIR",
+   "Afreeshort-dramaapp,launchedinsideWeChat"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "container",
+    "txt": "🌐 All\n      📊 Market Insights\n      📰 Feed Ads\n      🔍 Search Ads\n    "
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "📱 Baidu Just Entered Short Drama. The Interesting Part Is Where It Put"
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "📱 The Doubao AI Phone Arrives in September\n            The world's fir"
+   }
+  ]
+ },
+ {
+  "emoji": "⚖",
+  "count": 159,
+  "files": 96,
+  "top_ctx": [
+   "RelatedArticlesMarketInsightsChina&#x27;",
+   "RelatedArticlesMarketInsightsBaidu&#x27;",
+   "TherulethatchangedwhatChinesee-commercer",
+   "TencentAds+19%,BaiduAds−22%Tencentgrew19"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "⚖️ Tencent Ads +19%, Baidu Ads −22%\n            Tencent grew 19%, Baid"
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "⚖️ China's New E-Commerce Rules Reward What a Brand Can Prove\n        "
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "⚖️ China's GEO Compliance Reckoning: The Brands That Lost Citations\n  "
+   }
+  ]
+ },
+ {
+  "emoji": "🏢",
+  "count": 152,
+  "files": 137,
+  "top_ctx": [
+   "TheBPPPerspective",
+   "BPPの視点",
+   "WhereBaiduPPCProcomesin",
+   "BaiduPPCProの役割"
+  ],
+  "samples": [
+   {
+    "file": "about.html",
+    "cls": "stat-item",
+    "txt": "🏢 200+"
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🏢 GEO Goes Corporate: China's Tech Giants Move In\n            Tencent,"
+   },
+   {
+    "file": "china-geo.html",
+    "cls": "trend-item",
+    "txt": "🏢"
+   }
+  ]
+ },
+ {
+  "emoji": "📅",
+  "count": 140,
+  "files": 111,
+  "top_ctx": [
+   "MorefromtheBlogMarketInsightsHowtoUseBai",
+   "Whattowatch,andnotesonthesource",
+   "追うべきこと、出典について",
+   "지켜볼것과출처에관하여"
+  ],
+  "samples": [
+   {
+    "file": "about.html",
+    "cls": "stats-grid",
+    "txt": "📅 7+"
+   },
+   {
+    "file": "blog/ai-anthropomorphism-regulation-2026.html",
+    "cls": "stat-label",
+    "txt": "📅 Shutdown Date + Reg. Takes Effect"
+   },
+   {
+    "file": "blog/ai-marketing-whitepapers-2026-baidu-insights.html",
+    "cls": "container",
+    "txt": "More from the Blog\n      \n        \n          Market Insights\n         "
+   }
+  ]
+ },
+ {
+  "emoji": "📉",
+  "count": 137,
+  "files": 94,
+  "top_ctx": [
+   "관련기사검색광고바이두광고과금모델완벽정리:CPM,CPC,oCPM의차이와선택",
+   "BlueLinkCTR(3Years)",
+   "RelatedArticlesMarketInsightsBaidu&#x27;",
+   "青リンクCTR（3年間）"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "📉 Baidu Q3: Ad Decline Becomes an Official Choice\n            Baidu ma"
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "📉 Baidu's Ad Revenue Fell 19% While Its Audience Held at 644 Million\n "
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "📉 Baidu's Hong Kong Listing & 9 Quarters of Ad Decline\n            Bai"
+   }
+  ]
+ },
+ {
+  "emoji": "🧠",
+  "count": 114,
+  "files": 88,
+  "top_ctx": [
+   "関連記事百度2026年Q1決算：AI収益が検索広告を初めて上回る百度のQ1決算で",
+   "MorefromtheBlogPlatformBaidu'sQ12026:AIR",
+   "AllMarketInsightsFeedAdsSearchAdsStrateg",
+   "DeepSeek-V4-ProJustWentOfficial—China'sA"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "container",
+    "txt": "🌐 All\n      📊 Market Insights\n      📰 Feed Ads\n      🔍 Search Ads\n    "
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🧠 DeepSeek-V4-Pro Just Went Official — China's AI Search Engine Just G"
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🧠 428.5 Billion Reasons Why GEO Is No Longer Optional — Cognitive Asse"
+   }
+  ]
+ },
+ {
+  "emoji": "📚",
+  "count": 106,
+  "files": 75,
+  "top_ctx": [
+   "YouMayAlsoLike",
+   "関連記事",
+   "YouMayAlsoLikeSearchAdsBaiduAdBillingMod",
+   "관련기사"
+  ],
+  "samples": [
+   {
+    "file": "blog/8-ways-lower-baidu-cpc.html",
+    "cls": "container",
+    "txt": "📚 You May Also Like\n    \n      \n        Search Ads\n        Baidu Ad Bi"
+   },
+   {
+    "file": "blog/8-ways-lower-baidu-cpc.html",
+    "cls": "h2",
+    "txt": "📚 You May Also Like"
+   },
+   {
+    "file": "blog/aeo-vs-seo-vs-geo-china.html",
+    "cls": "container",
+    "txt": "If you're running ads on Baidu, you've probably noticed something: the"
+   }
+  ]
+ },
+ {
+  "emoji": "🚫",
+  "count": 99,
+  "files": 64,
+  "top_ctx": [
+   "AdSlotsinDeviceAISearch",
+   "デバイスAI検索の広告枠",
+   "AIAvatarsAreNotAdEndorsersinChinaChinano",
+   "ChinaJustPurged25,000GEOAccounts—andExpo"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🚫 AI Avatars Are Not Ad Endorsers in China\n            China now treat"
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🚫 China Just Purged 25,000 GEO Accounts — and Exposed the 'Matryoshka'"
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🚫 Baidu Click Fraud Protection Adds IPv4 Blocking: How to Stop Malicio"
+   }
+  ]
+ },
+ {
+  "emoji": "🌐",
+  "count": 97,
+  "files": 90,
+  "top_ctx": [
+   "BaiduBaikeBaijiahaoChineseNewsICP-FiledS",
+   "百度百科百家号中国ニュースICP届出サイト相互検証",
+   "바이두백과바이자하오중국뉴스ICP신고사이트교차검증",
+   "TheBiggerPicture"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "container",
+    "txt": "🌐 All\n      📊 Market Insights\n      📰 Feed Ads\n      🔍 Search Ads\n    "
+   },
+   {
+    "file": "faq.html",
+    "cls": "faq-item",
+    "txt": "🌐 How is Baidu SEM different from Google Ads? Can I just reuse my Goog"
+   },
+   {
+    "file": "blog/aeo-vs-seo-vs-geo-china.html",
+    "cls": "h2",
+    "txt": "🌐 What This Means for Overseas Advertisers"
+   }
+  ]
+ },
+ {
+  "emoji": "🤝",
+  "count": 88,
+  "files": 79,
+  "top_ctx": [
+   "HowBPPHandlesThis",
+   "BuilttoBridgetheGap",
+   "ギャップを埋めるために",
+   "BPPのサポート"
+  ],
+  "samples": [
+   {
+    "file": "about.html",
+    "cls": "section-title",
+    "txt": "🤝 Built to Bridge the Gap"
+   },
+   {
+    "file": "about.html",
+    "cls": "h2",
+    "txt": "🤝 Built to Bridge the Gap"
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🤝 How to Choose a Baidu PPC Agency: 10 Questions Every Advertiser Shou"
+   }
+  ]
+ },
+ {
+  "emoji": "🧭",
+  "count": 82,
+  "files": 64,
+  "top_ctx": [
+   "Whattodo,andwhereBPPfits",
+   "何をすべきか、そしてBPPの位置",
+   "무엇을해야하는가,그리고BPP의위치",
+   "BPP의위치"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🧭 Baidu Now Detects Low-Quality Ad Copy with AI — How to Make Sure You"
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🧭 Baidu Merchant Agent: How to Set Up Human Handoff and Never Lose a L"
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🧭 Digital Marketing in China\n            Why online beats traditional "
+   }
+  ]
+ },
+ {
+  "emoji": "🔗",
+  "count": 80,
+  "files": 56,
+  "top_ctx": [
+   "BaiduBaikeBaijiahaoChineseNewsICP-FiledS",
+   "Doubao→DouyinTongyi→TaobaoYuanbao→JD⏳Wen",
+   "百度百科百家号中国ニュースICP届出サイト相互検証",
+   "豆包→抖音千問→淘宝元宝→京東⏳文心→近日ROIを追跡"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🔗 How Baidu SEO and PPC Work Together: Why You Need Both\n            H"
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🔗 Baidu Stopped Showing Domain Names in Ads: What This Means for Forei"
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🔗 Baidu Is Retiring Creative-Level URLs: Migration Guide for Advertise"
+   }
+  ]
+ },
+ {
+  "emoji": "⚙",
+  "count": 78,
+  "files": 54,
+  "top_ctx": [
+   "HowItWorks",
+   "WhatActuallyChanged",
+   "実際に何が変わったのか",
+   "작동방식"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "⚙️ Google Ads Switches Promotions On by Default on 12 October. You Are"
+   },
+   {
+    "file": "features.html",
+    "cls": "container",
+    "txt": "⚙️ How It Works"
+   },
+   {
+    "file": "blog/baidu-aimax-one-click-volume-2026.html",
+    "cls": "stat-label",
+    "txt": "⚙️ Upgrades in the notice"
+   }
+  ]
+ },
+ {
+  "emoji": "📰",
+  "count": 77,
+  "files": 70,
+  "top_ctx": [
+   "BaiduBaikeBaijiahaoChineseNewsICP-FiledS",
+   "BaikeEntryICP-RegisteredSiteActiveBaijia",
+   "百度百科百家号中国ニュースICP届出サイト相互検証",
+   "百科エントリICP登録サイト稼働中の百家号ニュース引用クロス検証"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "container",
+    "txt": "🌐 All\n      📊 Market Insights\n      📰 Feed Ads\n      🔍 Search Ads\n    "
+   },
+   {
+    "file": "blog/ai-search-3-geo-systematization-2026.html",
+    "cls": "platform-pills",
+    "txt": "📖 Baidu Baike (Entity)\n      ✍️ Baijiahao (Publish)\n      🌐 ICP Websit"
+   },
+   {
+    "file": "blog/ai-search-war-china-2026.html",
+    "cls": "platform-pills",
+    "txt": "💻 Paid Search\n      🤖 AI Answer\n      🔤 Baike\n      ✍️ Baijiahao\n     "
+   }
+  ]
+ },
+ {
+  "emoji": "🔄",
+  "count": 75,
+  "files": 67,
+  "top_ctx": [
+   "DomainChange",
+   "AISearch3.0HasArrived—62%ofOldSEOContent",
+   "IsthereadifferencebetweenforeignandChine",
+   "WhyismyaccountstuckinoCPCstageone?+Theus"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🔄 AI Search 3.0 Has Arrived — 62% of Old SEO Content Now Fails\n       "
+   },
+   {
+    "file": "faq.html",
+    "cls": "faq-item",
+    "txt": "🔄 Is there a difference between foreign and Chinese domestic Baidu acc"
+   },
+   {
+    "file": "faq.html",
+    "cls": "faq-item",
+    "txt": "🔄 Why is my account stuck in oCPC stage one?\n          +\n        \n    "
+   }
+  ]
+ },
+ {
+  "emoji": "🛡",
+  "count": 72,
+  "files": 54,
+  "top_ctx": [
+   "RelatedArticlesMoreinsightsonBaiduadvert",
+   "RelatedArticlesSearchAdsBaidu&#x27;sBran",
+   "관련기사바이두광고및계정관리에대한더많은인사이트검색광고바이두PPC에서브랜드를",
+   "관련기사검색광고바이두브랜드바이칸—AI네이티브브랜드광고해설브랜드바이칸은바이"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🛡️ Baidu's Brand Baikan — AI-Native Brand Advertising Explained\n      "
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🛡️ What Is the Baidu V Sign and Why Your Account Needs It\n            "
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🛡️ Baidu Brand Zone Adds Material Pre-Review: Catch Compliance Issues "
+   }
+  ]
+ },
+ {
+  "emoji": "📜",
+  "count": 69,
+  "files": 51,
+  "top_ctx": [
+   "Afive-yearadvertisingplan,issuedinSeptem",
+   "RelatedArticlesMarketInsightsChina&#x27;",
+   "China'sFive-YearAdvertisingPlanIsAboutGr",
+   "China'sGEORulebookTripledinaWeekThreeGEO"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "📜 China's Five-Year Advertising Plan Is About Growth. Read the Governa"
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "📜 China's GEO Rulebook Tripled in a Week\n            Three GEO standar"
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "📜 China Is Standardizing GEO — Three Standards in Three Months, and It"
+   }
+  ]
+ },
+ {
+  "emoji": "📝",
+  "count": 68,
+  "files": 56,
+  "top_ctx": [
+   "KeyTakeawaysBaiducontinuestoevolveitsadv",
+   "重要ポイントバイデュ広告プラットフォームは新機能とともに進化し続けている適切なパ",
+   "ReadytoStartAdvertisingonBaidu?",
+   "NeedaCustomQuote?Enterprisebudgetsover$5"
+  ],
+  "samples": [
+   {
+    "file": "index.html",
+    "cls": "h2",
+    "txt": "📝 Ready to Start Advertisingon Baidu?"
+   },
+   {
+    "file": "pricing.html",
+    "cls": "container",
+    "txt": "📝 Need a Custom Quote?\n    Enterprise budgets over $50,000/month get c"
+   },
+   {
+    "file": "pricing.html",
+    "cls": "h2",
+    "txt": "📝 Need a Custom Quote?"
+   }
+  ]
+ },
+ {
+  "emoji": "⚡",
+  "count": 64,
+  "files": 56,
+  "top_ctx": [
+   "AllMarketInsightsFeedAdsSearchAdsStrateg",
+   "ResponseTime",
+   "Confidential—YourinfoisneversharedReplyw",
+   "InJuly2026,thethreemajorAIsearchplatform"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "container",
+    "txt": "🌐 All\n      📊 Market Insights\n      📰 Feed Ads\n      🔍 Search Ads\n    "
+   },
+   {
+    "file": "contact.html",
+    "cls": "ch-label",
+    "txt": "⚡ Response Time"
+   },
+   {
+    "file": "contact.html",
+    "cls": "container",
+    "txt": "🔒 Confidential — Your info is never shared\n    ⚡ Reply within 1 busine"
+   }
+  ]
+ },
+ {
+  "emoji": "🏛",
+  "count": 64,
+  "files": 58,
+  "top_ctx": [
+   "BaikeEntryICP-RegisteredSiteActiveBaijia",
+   "百科エントリICP登録サイト稼働中の百家号ニュース引用クロス検証",
+   "백과엔트리ICP등록사이트운영중인바이자하오뉴스인용교차검증",
+   "발표부처수"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🏛️ China's 6 Agencies Just Opened the Door to International Advertisin"
+   },
+   {
+    "file": "blog/ai-anthropomorphism-regulation-2026.html",
+    "cls": "stat-label",
+    "txt": "🏛️ Government Departments"
+   },
+   {
+    "file": "blog/ai-assistants-vs-baidu.html",
+    "cls": "needle-cards",
+    "txt": "🏛️"
+   }
+  ]
+ },
+ {
+  "emoji": "👥",
+  "count": 54,
+  "files": 45,
+  "top_ctx": [
+   "OurTeam",
+   "ThePeopleBehindYourChinaCampaigns",
+   "チーム",
+   "あなたの中国向けキャンペーンを支えるチーム"
+  ],
+  "samples": [
+   {
+    "file": "about.html",
+    "cls": "container",
+    "txt": "👥 Our Team"
+   },
+   {
+    "file": "faq.html",
+    "cls": "faq-item",
+    "txt": "👥 We don't have anyone on the team who knows creative or campaign mana"
+   },
+   {
+    "file": "index.html",
+    "cls": "container",
+    "txt": "👥 Our Team"
+   }
+  ]
+ },
+ {
+  "emoji": "💬",
+  "count": 54,
+  "files": 51,
+  "top_ctx": [
+   "WeChatPayAlipay",
+   "ChatGPTAdsPassed$1B—ButNotinChinaChatGPT",
+   "Let'sTalk",
+   "ClientStories"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "💬 ChatGPT Ads Passed $1B — But Not in China\n            ChatGPT Ads pa"
+   },
+   {
+    "file": "contact.html",
+    "cls": "hero-badge",
+    "txt": "💬 Let's Talk"
+   },
+   {
+    "file": "index.html",
+    "cls": "container",
+    "txt": "💬 Client Stories"
+   }
+  ]
+ },
+ {
+  "emoji": "🖥",
+  "count": 54,
+  "files": 41,
+  "top_ctx": [
+   "Desktoponly",
+   "PCのみ",
+   "Baidu'sSearchResultsAreBecomingInteracti",
+   "TraditionalSearch(Baidu)Interruptswithba"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🖥️ Baidu's Search Results Are Becoming Interactive Apps — Task Engine "
+   },
+   {
+    "file": "blog/ai-assistants-vs-baidu.html",
+    "cls": "vs-compare",
+    "txt": "🖥️ Traditional Search (Baidu)\n          \n            Interrupts with b"
+   },
+   {
+    "file": "blog/baidu-ads-b2b-manufacturers.html",
+    "cls": "h2",
+    "txt": "🖥️ Landing Pages That Convert Chinese Buyers"
+   }
+  ]
+ },
+ {
+  "emoji": "📖",
+  "count": 53,
+  "files": 48,
+  "top_ctx": [
+   "BaikeEntryICP-RegisteredSiteActiveBaijia",
+   "百科エントリICP登録サイト稼働中の百家号ニュース引用クロス検証",
+   "백과엔트리ICP등록사이트운영중인바이자하오뉴스인용교차검증",
+   "OurStory"
+  ],
+  "samples": [
+   {
+    "file": "about.html",
+    "cls": "container",
+    "txt": "📖 Our Story"
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "📖 Baidu PPC Terms Explained: Quality Score, Ranking, Bidding, and CPC\n"
+   },
+   {
+    "file": "blog/aeo-vs-seo-vs-geo-china.html",
+    "cls": "container",
+    "txt": "If you're running ads on Baidu, you've probably noticed something: the"
+   }
+  ]
+ },
+ {
+  "emoji": "🔑",
+  "count": 53,
+  "files": 41,
+  "top_ctx": [
+   "RelatedArticlesMoreinsightsonBaiduadvert",
+   "관련기사바이두광고및계정관리에대한더많은인사이트검색광고바이두PPC에서브랜드를",
+   "BaiduIsCleaningUpInactiveKeywords:WhatAc",
+   "KeywordResearchforBaiduDirecttranslation"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🔑 Baidu Is Cleaning Up Inactive Keywords: What Active Advertisers Shou"
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🔑 Keyword Research for Baidu\n            Direct translations miss the "
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🔑 Baidu's New 'Conflicting Negative Keywords' Feature: A Practical Gui"
+   }
+  ]
+ },
+ {
+  "emoji": "🌏",
+  "count": 53,
+  "files": 53,
+  "top_ctx": [
+   "WhatThisMeansforOverseasBrands",
+   "해외브랜드에게의미하는것",
+   "海外ブランドにとっての意味",
+   "海外ブランドへの意味"
+  ],
+  "samples": [
+   {
+    "file": "index.html",
+    "cls": "hero-sub",
+    "txt": "🌏 The Chinese digital ad market is $100B+ and growing. We help agencie"
+   },
+   {
+    "file": "blog/ai-search-3-geo-systematization-2026.html",
+    "cls": "h2",
+    "txt": "🌏 What This Means for Overseas Brands"
+   },
+   {
+    "file": "blog/baidu-ads-campaign-upgrade-2025.html",
+    "cls": "h2",
+    "txt": "🌏 What This Means for International Advertisers"
+   }
+  ]
+ },
+ {
+  "emoji": "📌",
+  "count": 46,
+  "files": 30,
+  "top_ctx": [
+   "관련기사검색광고바이두광고과금모델완벽정리:CPM,CPC,oCPM의차이와선택",
+   "관련기사플랫폼바이두MCC계정:여러PPC계정한곳에서관리하나의대시보드로최대5",
+   "블로그다른글검색광고바이두오디언스타겟팅완벽가이드:광고주를위한실전설명서바이두",
+   "블로그다른글시장인사이트바이두BrandZone,일반키워드까지확장구글에는없는"
+  ],
+  "samples": [
+   {
+    "file": "blog/baidu-2025-earnings-geo.html",
+    "cls": "callout callout-insight",
+    "txt": "📌\n        This timeline has error bars — it could move faster or slowe"
+   },
+   {
+    "file": "blog/baidu-brand-info-account-level.html",
+    "cls": "container",
+    "txt": "📊 What Changed\n\n  \n    📌"
+   },
+   {
+    "file": "blog/china-ad-claim-compliance-2026.html",
+    "cls": "takeaway-box",
+    "txt": "📌 Key Takeaways\n      \n        Audit every superlative — remove or rew"
+   }
+  ]
+ },
+ {
+  "emoji": "🚧",
+  "count": 40,
+  "files": 40,
+  "top_ctx": [
+   "TheBarrierforOverseasCompanies",
+   "海外企業にとっての障壁",
+   "해외기업에게놓인장벽",
+   "Whatitdoesnotsolve"
+  ],
+  "samples": [
+   {
+    "file": "blog/baidu-ai-traffic-analytics-2026.html",
+    "cls": "h2",
+    "txt": "🚧 What it does not solve"
+   },
+   {
+    "file": "blog/baidu-create-2026-agent-era.html",
+    "cls": "h2",
+    "txt": "🚧 The Barrier for Overseas Companies"
+   },
+   {
+    "file": "blog/baidu-ernie-5-1-release.html",
+    "cls": "h2",
+    "txt": "🚧 What This Does Not Change"
+   }
+  ]
+ },
+ {
+  "emoji": "🔧",
+  "count": 39,
+  "files": 31,
+  "top_ctx": [
+   "HowBPPBridgestheGap",
+   "BaiduSearchAdsDropsDeviceBidCoefficients",
+   "WhatshouldIdoifmyadfailsreview?+Followth",
+   "3.B2BBusiness:From\"WaitingforInquiries\"t"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🔧 Baidu Search Ads Drops Device Bid Coefficients: What It Means for Ov"
+   },
+   {
+    "file": "faq.html",
+    "cls": "faq-item",
+    "txt": "🔧 What should I do if my ad fails review?\n          +\n        \n       "
+   },
+   {
+    "file": "blog/baidu-2026-international-brands.html",
+    "cls": "h2",
+    "txt": "🔧 How BPP Bridges the Gap"
+   }
+  ]
+ },
+ {
+  "emoji": "✍",
+  "count": 39,
+  "files": 39,
+  "top_ctx": [
+   "BaiduBaikeBaijiahaoChineseNewsICP-FiledS",
+   "BaikeEntryICP-RegisteredSiteActiveBaijia",
+   "百度百科百家号中国ニュースICP届出サイト相互検証",
+   "百科エントリICP登録サイト稼働中の百家号ニュース引用クロス検証"
+  ],
+  "samples": [
+   {
+    "file": "blog/ai-search-3-geo-systematization-2026.html",
+    "cls": "platform-pills",
+    "txt": "📖 Baidu Baike (Entity)\n      ✍️ Baijiahao (Publish)\n      🌐 ICP Websit"
+   },
+   {
+    "file": "blog/ai-search-war-china-2026.html",
+    "cls": "platform-pills",
+    "txt": "💻 Paid Search\n      🤖 AI Answer\n      🔤 Baike\n      ✍️ Baijiahao\n     "
+   },
+   {
+    "file": "blog/ai-visibility-gap-2026.html",
+    "cls": "platform-pills",
+    "txt": "🔤 Baidu Baike\n      ✍️ Baijiahao\n      📰 Chinese News\n      🌐 ICP-File"
+   }
+  ]
+ },
+ {
+  "emoji": "🌍",
+  "count": 36,
+  "files": 24,
+  "top_ctx": [
+   "10+",
+   "TrustedbyAgenciesAroundtheWorld",
+   "世界中の代理店から信頼されています",
+   "에이전시가신뢰전세계"
+  ],
+  "samples": [
+   {
+    "file": "about.html",
+    "cls": "stat-item",
+    "txt": "🌍 10+"
+   },
+   {
+    "file": "contact.html",
+    "cls": "ch-label",
+    "txt": "🌍 We Support"
+   },
+   {
+    "file": "contact.html",
+    "cls": "container",
+    "txt": "🔒 Confidential — Your info is never shared\n    ⚡ Reply within 1 busine"
+   }
+  ]
+ },
+ {
+  "emoji": "🔢",
+  "count": 35,
+  "files": 28,
+  "top_ctx": [
+   "SearchAdRevenueGrew107Percent.SearchEngi",
+   "Step1:BuildaClearCustomerProfile",
+   "Step2:CaptureActiveSearchIntent",
+   "Step3:CreateContentThatMovesDecisions"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🔢 Search Ad Revenue Grew 107 Percent. Search Engines Stood Still.\n    "
+   },
+   {
+    "file": "blog/b2b-lead-generation-framework.html",
+    "cls": "h2",
+    "txt": "🔢 Step 1: Build a Clear Customer Profile"
+   },
+   {
+    "file": "blog/b2b-lead-generation-framework.html",
+    "cls": "h2",
+    "txt": "🔢 Step 2: Capture Active Search Intent"
+   }
+  ]
+ },
+ {
+  "emoji": "🏷",
+  "count": 35,
+  "files": 29,
+  "top_ctx": [
+   "RelatedArticlesMarketInsightsChina&#x27;",
+   "China'sGEOStandardGradedEverySourceAtoD—",
+   "BaiduStoppedShowingDomainNamesinAds:What",
+   "RelatedArticlesMarketInsightsAIAvatarsAr"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🏷️ China's GEO Standard Graded Every Source A to D — Overseas Brands S"
+   },
+   {
+    "file": "blog/ai-virtual-human-ad-compliance-2026.html",
+    "cls": "container",
+    "txt": "Related Articles\n      Market Insights🏷️ China&#x27;s GEO Standard Gra"
+   },
+   {
+    "file": "blog/baidu-creative-url-retirement-migration.html",
+    "cls": "related-card",
+    "txt": "🏷️ Baidu Stopped Showing Domain Names in Ads: What This Means for Fore"
+   }
+  ]
+ },
+ {
+  "emoji": "🛒",
+  "count": 35,
+  "files": 29,
+  "top_ctx": [
+   "OverseasBrandsAreEnteringChina'E-Commerc",
+   "HowChineseConsumersResearchandDecide—and",
+   "WhatisAiCaiGouandshouldIlistmyindustrial",
+   "BaiduSearchBaiduFeedAiCaiGouB2BBaiduE-Co"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🛒 Overseas Brands Are Entering China 'E-Commerce First' — But Miss the"
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🛒 How Chinese Consumers Research and Decide — and What This Means for "
+   },
+   {
+    "file": "faq.html",
+    "cls": "faq-item",
+    "txt": "🛒 What is AiCaiGou and should I list my industrial products there?\n   "
+   }
+  ]
+ },
+ {
+  "emoji": "🗂",
+  "count": 35,
+  "files": 17,
+  "top_ctx": [
+   "BaiduMEGRestructuring:Business+E-Commerc",
+   "WhatBaidu'sMEGRestructuringMeansforAdver",
+   "BaiduMovesBrandInfotoAccountLevel:WhyItM",
+   "Baidu'sAppEcosystem:WhereYourAdsActually"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🗂️ Baidu MEG Restructuring: Business + E-Commerce Merge — What It Mean"
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🗂️ What Baidu's MEG Restructuring Means for Advertisers — Ads, E-comme"
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🗂️ Baidu Moves Brand Info to Account Level: Why It Matters for Ad Rele"
+   }
+  ]
+ },
+ {
+  "emoji": "🤔",
+  "count": 35,
+  "files": 33,
+  "top_ctx": [
+   "어떤모델이내캠페인에맞는지아직잘모르시나요?",
+   "NotSureWheretoStart?",
+   "Keyquestion:OnceChineseAIchatbotsstartru",
+   "GEOPlaybookTakeawaysPhase1(Now):Organico"
+  ],
+  "samples": [
+   {
+    "file": "blog/8-ways-lower-baidu-cpc.html",
+    "cls": "h2",
+    "txt": "🤔 Not Sure Where to Start?"
+   },
+   {
+    "file": "blog/ai-assistants-vs-baidu.html",
+    "cls": "callout callout-insight",
+    "txt": "🤔\n        Key question: Once Chinese AI chatbots start running ads, wi"
+   },
+   {
+    "file": "blog/ai-assistants-vs-baidu.html",
+    "cls": "takeaway-box",
+    "txt": "📋 GEO Playbook Takeaways\n        \n          🤔 Phase 1 (Now): Organic o"
+   }
+  ]
+ },
+ {
+  "emoji": "🔒",
+  "count": 34,
+  "files": 30,
+  "top_ctx": [
+   "Confidential—YourinfoisneversharedReplyw",
+   "CredentialRequirement:AiCaiGourequiresCh",
+   "WhatDoesNotChange",
+   "OfficialDataFromtheOtherFive"
+  ],
+  "samples": [
+   {
+    "file": "contact.html",
+    "cls": "container",
+    "txt": "🔒 Confidential — Your info is never shared\n    ⚡ Reply within 1 busine"
+   },
+   {
+    "file": "blog/baidu-2026-international-brands.html",
+    "cls": "callout callout-warning",
+    "txt": "🔒 Credential Requirement:\n      AiCaiGou requires Chinese business cre"
+   },
+   {
+    "file": "blog/baidu-ads-campaign-upgrade-2025.html",
+    "cls": "stats-grid",
+    "txt": "🔒"
+   }
+  ]
+ },
+ {
+  "emoji": "🏗",
+  "count": 34,
+  "files": 30,
+  "top_ctx": [
+   "MorefromtheBlogPlatformWhatBaidu'sMEGRes",
+   "TheHierarchy",
+   "TheBigPicture:Baidu's2026Transformation",
+   "MorefromtheBlogPlatformBaidu'sMerchantAg"
+  ],
+  "samples": [
+   {
+    "file": "blog/baidu-feed-account-structure.html",
+    "cls": "h2",
+    "txt": "🏗️ The Hierarchy"
+   },
+   {
+    "file": "blog/baidu-meg-restructuring-2026.html",
+    "cls": "h2",
+    "txt": "🏗️ The Big Picture: Baidu's 2026 Transformation"
+   },
+   {
+    "file": "blog/baidu-merchant-agent-full-chain-2026.html",
+    "cls": "container",
+    "txt": "More from the Blog\n    \n      Platform🏗️ What Baidu's MEG Restructurin"
+   }
+  ]
+ },
+ {
+  "emoji": "🗺",
+  "count": 33,
+  "files": 28,
+  "top_ctx": [
+   "GetStartedin4SimpleSteps",
+   "4つの簡単ステップで始めましょう",
+   "4단계로시작하기",
+   "ThePracticalPlaybook"
+  ],
+  "samples": [
+   {
+    "file": "features.html",
+    "cls": "section-title",
+    "txt": "🗺️ Get Started in 4 Simple Steps"
+   },
+   {
+    "file": "features.html",
+    "cls": "h2",
+    "txt": "🗺️ Get Started in 4 Simple Steps"
+   },
+   {
+    "file": "blog/aeo-vs-seo-vs-geo-china.html",
+    "cls": "h2",
+    "txt": "🗺️ The Practical Playbook"
+   }
+  ]
+ },
+ {
+  "emoji": "📦",
+  "count": 32,
+  "files": 26,
+  "top_ctx": [
+   "Fortwoyears,onequestionhadnoofficialansw",
+   "WhatBaidushipped",
+   "BaiduNetdisk1BRegisteredUsers,1hrAvg.Ses",
+   "MorefromtheBlogPlatformBaidu'sMerchantAg"
+  ],
+  "samples": [
+   {
+    "file": "blog/baidu-ai-traffic-analytics-2026.html",
+    "cls": "container",
+    "txt": "For two years, one question had no official answer: is Baidu's AI citi"
+   },
+   {
+    "file": "blog/baidu-ai-traffic-analytics-2026.html",
+    "cls": "h2",
+    "txt": "📦 What Baidu shipped"
+   },
+   {
+    "file": "blog/baidu-app-ecosystem.html",
+    "cls": "platform-card",
+    "txt": "📦 Baidu Netdisk\n            1B Registered Users, 1hr Avg. Session"
+   }
+  ]
+ },
+ {
+  "emoji": "🏭",
+  "count": 30,
+  "files": 16,
+  "top_ctx": [
+   "FromZeroto400LeadsPerMonth:HowaEuropeanM",
+   "BaiduvsDouyinAds:WhichWorksBetterforB2Bi",
+   "BaiduAdsforB2BManufacturers:ACompletePla",
+   "The5-StepB2BLeadGenerationFrameworkonBai"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🏭 From Zero to 400 Leads Per Month: How a European Manufacturer Cracke"
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🏭 Baidu vs Douyin Ads: Which Works Better for B2B in China?\n          "
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🏭 Baidu Ads for B2B Manufacturers: A Complete Playbook\n            A s"
+   }
+  ]
+ },
+ {
+  "emoji": "🎬",
+  "count": 28,
+  "files": 19,
+  "top_ctx": [
+   "BaiduPaidSearchVideoAds:Specs,Setup,andW",
+   "BaiduSearchAdVideoFormatGuide:Specs,Sett",
+   "HaokanVideo80minAverageSessionTime",
+   "ThreeMoreAgentProducts"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🎬 Baidu Paid Search Video Ads: Specs, Setup, and Why You Should Use Th"
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🎬 Baidu Search Ad Video Format Guide: Specs, Settings, and Best Practi"
+   },
+   {
+    "file": "blog/baidu-app-ecosystem.html",
+    "cls": "platform-card",
+    "txt": "🎬 Haokan Video\n            80 min Average Session Time"
+   }
+  ]
+ },
+ {
+  "emoji": "✓",
+  "count": 28,
+  "files": 7,
+  "top_ctx": [
+   "DigitalMarketingRuns24/7,nationwideReal-",
+   "Ahighbounceratemeansusersclickyouradandl",
+   "デジタルマーケティング24時間365日、全国対応リアルタイムのパフォーマンスデー",
+   "高い直帰率は、ユーザーが広告をクリックしても何もせずに離脱することを意味します。"
+  ],
+  "samples": [
+   {
+    "file": "blog/digital-marketing-china.html",
+    "cls": "comparison-grid",
+    "txt": "✓ Digital Marketing\n            \n              Runs 24/7, nationwide\n "
+   },
+   {
+    "file": "blog/landing-page-bounce-rate.html",
+    "cls": "container",
+    "txt": "A high bounce rate means users click your ad and leave without doing a"
+   },
+   {
+    "file": "blog/landing-page-bounce-rate.html",
+    "cls": "check-item",
+    "txt": "✓"
+   }
+  ]
+ },
+ {
+  "emoji": "👁",
+  "count": 27,
+  "files": 18,
+  "top_ctx": [
+   "ChineseSearchEnginesAreAddingaHide-AdsBu",
+   "TheAIVisibilityGap—57%ofAdvertisersAreIn",
+   "Hereisasituationmostmarketingteamshavene",
+   "TheGapNobodyPlannedFor"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "👁️ Chinese Search Engines Are Adding a Hide-Ads Button. What Survives "
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "👁️ The AI Visibility Gap — 57% of Advertisers Are Invisible in AI Answ"
+   },
+   {
+    "file": "blog/ai-visibility-gap-2026.html",
+    "cls": "container",
+    "txt": "Here is a situation most marketing teams have never planned for. Open "
+   }
+  ]
+ },
+ {
+  "emoji": "💳",
+  "count": 27,
+  "files": 15,
+  "top_ctx": [
+   "Whatistheminimumtop-upamount?+Baidu'soff",
+   "WhatisthedifferencebetweenCPM,CPC,andoCP",
+   "Top-UpFeefrom",
+   "ActiveCampaignsBrandKeywordsSearchAds1,2"
+  ],
+  "samples": [
+   {
+    "file": "faq.html",
+    "cls": "faq-item",
+    "txt": "💳 What is the minimum top-up amount?\n          +\n        \n        \n   "
+   },
+   {
+    "file": "faq.html",
+    "cls": "faq-item",
+    "txt": "💳 What is the difference between CPM, CPC, and oCPM on Baidu?\n        "
+   },
+   {
+    "file": "index.html",
+    "cls": "stat-label",
+    "txt": "💳 Top-Up Fee from"
+   }
+  ]
+ },
+ {
+  "emoji": "📐",
+  "count": 25,
+  "files": 16,
+  "top_ctx": [
+   "TheNewStructure",
+   "SupportedFormats",
+   "VideoSpecifications",
+   "InourSeptember11analysisofChina'sGEOcomp"
+  ],
+  "samples": [
+   {
+    "file": "blog/baidu-meg-restructuring-2026.html",
+    "cls": "h2",
+    "txt": "📐 The New Structure"
+   },
+   {
+    "file": "blog/baidu-search-ad-video-format-guide.html",
+    "cls": "spec-box",
+    "txt": "📐 Supported Formats\n          \n            \n              🎬"
+   },
+   {
+    "file": "blog/baidu-search-ad-video-format-guide.html",
+    "cls": "h2",
+    "txt": "📐 Video Specifications"
+   }
+  ]
+ },
+ {
+  "emoji": "💸",
+  "count": 24,
+  "files": 21,
+  "top_ctx": [
+   "DeepSeekJustRaisedAPIPrices350%—WhattheE",
+   "IsBrandZoneexpensive?Cansmallerbusinesse",
+   "YesterdayweexplainedwhyDeepSeek-V4-Proch",
+   "ThePriceStory—WhatChangesonAugust17"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "💸 DeepSeek Just Raised API Prices 350% — What the End of the Price War"
+   },
+   {
+    "file": "faq.html",
+    "cls": "faq-item",
+    "txt": "💸 Is Brand Zone expensive? Can smaller businesses afford it?\n         "
+   },
+   {
+    "file": "blog/deepseek-api-price-hike-2026.html",
+    "cls": "container",
+    "txt": "Yesterday we explained why DeepSeek-V4-Pro changed the standard for wh"
+   }
+  ]
+ },
+ {
+  "emoji": "❓",
+  "count": 24,
+  "files": 12,
+  "top_ctx": [
+   "FrequentlyAskedQuestions",
+   "BaiduSEMFAQ",
+   "よくある質問",
+   "百度SEMよくある質問"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "❓ Baidu Advertising for International Brands: Frequently Asked Questio"
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "❓ Can I Do Baidu PPC? 7 Questions New Advertisers Ask\n            Smal"
+   },
+   {
+    "file": "faq.html",
+    "cls": "section-title",
+    "txt": "Frequently Asked Questions ❓"
+   }
+  ]
+ },
+ {
+  "emoji": "🔵",
+  "count": 24,
+  "files": 24,
+  "top_ctx": [
+   "IfyouhaveseenaBaiduPPCkeywordlist,youmay",
+   "Mid",
+   "NewBaiduadvertisersoftenencountertermsth",
+   "VideoisnolongeranoptionalformatonBaiduse"
+  ],
+  "samples": [
+   {
+    "file": "blog/ai-assistants-vs-baidu.html",
+    "cls": "timeline",
+    "txt": "🔵"
+   },
+   {
+    "file": "blog/baidu-2025-earnings-geo.html",
+    "cls": "timeline-chart",
+    "txt": "🔵"
+   },
+   {
+    "file": "blog/baidu-keyword-match-types-guide.html",
+    "cls": "container",
+    "txt": "If you have seen a Baidu PPC keyword list, you may have wondered: \"If "
+   }
+  ]
+ },
+ {
+  "emoji": "🏆",
+  "count": 23,
+  "files": 23,
+  "top_ctx": [
+   "25+",
+   "12-MonthResultsSummary",
+   "TheForeignBrandAdvantage",
+   "AugSuperCLUE(No.1)"
+  ],
+  "samples": [
+   {
+    "file": "about.html",
+    "cls": "stat-item",
+    "txt": "🏆 25+"
+   },
+   {
+    "file": "blog/b2b-manufacturer-baidu-case-study.html",
+    "cls": "h2",
+    "txt": "🏆 12-Month Results Summary"
+   },
+   {
+    "file": "blog/baidu-2025-earnings-geo.html",
+    "cls": "h2",
+    "txt": "🏆 The Foreign Brand Advantage"
+   }
+  ]
+ },
+ {
+  "emoji": "📏",
+  "count": 23,
+  "files": 20,
+  "top_ctx": [
+   "GEOEntersItsMeasurableEra:China'sNewAI-V",
+   "HowmanyconversionsdoIneedbeforeoCPCworks",
+   "7RulesforUsingURLWildcardsCorrectly",
+   "TheShandongspecification:theoperationalo"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "blog-grid",
+    "txt": "📏 GEO Enters Its Measurable Era: China's New AI-Visibility Yardstick\n "
+   },
+   {
+    "file": "faq.html",
+    "cls": "faq-item",
+    "txt": "📏 How many conversions do I need before oCPC works properly?\n         "
+   },
+   {
+    "file": "blog/baidu-url-wildcard-guide.html",
+    "cls": "h2",
+    "txt": "📏 7 Rules for Using URL Wildcards Correctly"
+   }
+  ]
+ },
+ {
+  "emoji": "📄",
+  "count": 23,
+  "files": 17,
+  "top_ctx": [
+   "ReportPages",
+   "ReportStructureTemplate",
+   "Independentsource",
+   "Whatisreported,andbywhom"
+  ],
+  "samples": [
+   {
+    "file": "blog/baidu-brand-protection-guide.html",
+    "cls": "stat-card",
+    "txt": "📄"
+   },
+   {
+    "file": "blog/baidu-landing-page-audit-rejection-reasons.html",
+    "cls": "page-type-grid",
+    "txt": "📄"
+   },
+   {
+    "file": "blog/baidu-landing-page-report.html",
+    "cls": "container",
+    "txt": "📄"
+   }
+  ]
+ },
+ {
+  "emoji": "📢",
+  "count": 22,
+  "files": 17,
+  "top_ctx": [
+   "RelatedArticlesSearchAdsBaidu&#x27;sBran",
+   "関連記事検索広告百度「ブランド百看」—AIネイティブブランド広告の全貌ブランド百",
+   "関連記事戦略SaaS企業が百度PPCで中国市場に参入する方法SaaS企業が百度P",
+   "AIwillrunadseventually"
+  ],
+  "samples": [
+   {
+    "file": "blog/ai-assistants-vs-baidu.html",
+    "cls": "stat-label",
+    "txt": "📢 AI will run ads eventually"
+   },
+   {
+    "file": "blog/ai-assistants-vs-baidu.html",
+    "cls": "h2",
+    "txt": "📢 Ads Are Coming — That's Not the Debate"
+   },
+   {
+    "file": "blog/baidu-2025-earnings-geo.html",
+    "cls": "h2",
+    "txt": "📢 What This Means If You Advertise in China"
+   }
+  ]
+ },
+ {
+  "emoji": "🚗",
+  "count": 21,
+  "files": 15,
+  "top_ctx": [
+   "TeslaPutDoubaoinItsChinaCockpit—AIEntryP",
+   "RelatedArticlesMarketInsightsChina&#x27;",
+   "RelatedArticlesMarketInsightsOverseasBra",
+   "RelatedArticlesMarketInsightsTeslaPutDou"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🚗 Tesla Put Doubao in Its China Cockpit — AI Entry Points Are Going Ph"
+   },
+   {
+    "file": "blog/baidu-q2-2026-ai-pivot.html",
+    "cls": "container",
+    "txt": "Related Articles\n      Market Insights⚖️ China&#x27;s New AI Content L"
+   },
+   {
+    "file": "blog/china-ai-content-labeling-rules-2026.html",
+    "cls": "container",
+    "txt": "Related Articles\n      Market Insights🛒 Overseas Brands Are Entering C"
+   }
+  ]
+ },
+ {
+  "emoji": "🔀",
+  "count": 20,
+  "files": 17,
+  "top_ctx": [
+   "BaidumovedonemoremanualcontrolinsideAIMa",
+   "BaiduAbsorbedOne-ClickVolumeIntoAIMax.Re",
+   "Whatyouseeinresults",
+   "AI≠top-10overlap"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🔀 Baidu Absorbed One-Click Volume Into AIMax. Read the Defaults.\n     "
+   },
+   {
+    "file": "blog/baidu-aimax-one-click-volume-2026.html",
+    "cls": "container",
+    "txt": "🔀 Baidu moved one more manual control inside AIMax\n\n    Baidu has cons"
+   },
+   {
+    "file": "blog/baidu-aimax-one-click-volume-2026.html",
+    "cls": "h2",
+    "txt": "🔀 Baidu moved one more manual control inside AIMax"
+   }
+  ]
+ },
+ {
+  "emoji": "🔎",
+  "count": 20,
+  "files": 20,
+  "top_ctx": [
+   "SeededonDouyin,VerifiedonBaidu:MappingCh",
+   "GlobalZero-ClickRequests",
+   "WhatActuallyHappened",
+   "Whatthisreportmeasures,andwhatitdoesnot"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🔎 Seeded on Douyin, Verified on Baidu: Mapping China's 2026 Gen Z Spen"
+   },
+   {
+    "file": "blog/ai-search-war-china-2026.html",
+    "cls": "stat-label",
+    "txt": "🔎 Global Zero-Click Requests"
+   },
+   {
+    "file": "blog/baidu-2025-earnings-geo.html",
+    "cls": "h2",
+    "txt": "🔎 What Actually Happened"
+   }
+  ]
+ },
+ {
+  "emoji": "🧪",
+  "count": 20,
+  "files": 20,
+  "top_ctx": [
+   "TheGEOStressTest—WhoSurvivedDoubao'sAlgo",
+   "RelatedArticlesMarketInsightsGEOFinallyH",
+   "Askwhatyourformat'shideablestatusisForBi",
+   "TestingPriorities"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🧪 The GEO Stress Test — Who Survived Doubao's Algorithm Change\n       "
+   },
+   {
+    "file": "blog/ai-search-war-china-2026.html",
+    "cls": "container",
+    "txt": "Related Articles\n      Market Insights💰 GEO Finally Has ROI — Doubao I"
+   },
+   {
+    "file": "blog/china-search-ad-hiding-control-2026.html",
+    "cls": "callout callout-warning",
+    "txt": "🧪 Ask what your format's hideable status isFor Bing, the excluded form"
+   }
+  ]
+ },
+ {
+  "emoji": "🧩",
+  "count": 19,
+  "files": 13,
+  "top_ctx": [
+   "BaiduSearchDe-PrioritizedAIResults—WhatI",
+   "Baidu'sMerchantAgentNowSupportsHumanHand",
+   "WhyBaiduAdsDeliverResultsforForeignBusin",
+   "NewModulesShipped"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🧩 Baidu Search De-Prioritized AI Results — What It Means for Ads and S"
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🧩 Baidu's Merchant Agent Now Supports Human Handoff — What Internation"
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🧩 Why Baidu Ads Deliver Results for Foreign Businesses\n            6 b"
+   }
+  ]
+ },
+ {
+  "emoji": "⚔",
+  "count": 18,
+  "files": 15,
+  "top_ctx": [
+   "China'sAISearchWarHasStarted—800MUsers,3",
+   "TheAIsearchwarinChinaisnolongeraquestion",
+   "SixPlayers,SixStrategies",
+   "RelatedArticlesMarketInsightsChinaIsStan"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "⚔️ China's AI Search War Has Started — 800M Users, 38.7% Penetration, "
+   },
+   {
+    "file": "blog/ai-search-war-china-2026.html",
+    "cls": "container",
+    "txt": "The AI search war in China is no longer a question of whether. It is a"
+   },
+   {
+    "file": "blog/ai-search-war-china-2026.html",
+    "cls": "h2",
+    "txt": "⚔️ Six Players, Six Strategies"
+   }
+  ]
+ },
+ {
+  "emoji": "🎓",
+  "count": 18,
+  "files": 15,
+  "top_ctx": [
+   "RelatedArticlesStrategyTheUntappedPowero",
+   "関連記事戦略百度広告の地域ターゲティングが持つ未開拓の力：2026年業界データが",
+   "BaiduPPCforEducationandTrainingCompanies",
+   "WhenAIPicksYourCollege—HowBaidu,Alibaba,"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🎓 Baidu PPC for Education and Training Companies: A Complete Guide\n   "
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🎓 When AI Picks Your College — How Baidu, Alibaba, and Tencent Are Bat"
+   },
+   {
+    "file": "blog/baidu-geo-targeting-2026-white-paper.html",
+    "cls": "container",
+    "txt": "Related Articles\n      Market Insights🎓 When AI Picks Your College — B"
+   }
+  ]
+ },
+ {
+  "emoji": "🛠",
+  "count": 17,
+  "files": 17,
+  "top_ctx": [
+   "We'veneverrunBrandZonebefore.Doweneedtod",
+   "ActiveCampaignsBrandKeywordsSearchAds1,2",
+   "WhatFixingItActuallyTakes",
+   "CommonTroubleshootingScenarios"
+  ],
+  "samples": [
+   {
+    "file": "faq.html",
+    "cls": "faq-item",
+    "txt": "🛠️ We've never run Brand Zone before. Do we need to design and manage "
+   },
+   {
+    "file": "index.html",
+    "cls": "chart-grid-line",
+    "txt": "Active Campaigns\n            \n              \n                \n        "
+   },
+   {
+    "file": "blog/ai-visibility-gap-2026.html",
+    "cls": "h2",
+    "txt": "🛠️ What Fixing It Actually Takes"
+   }
+  ]
+ },
+ {
+  "emoji": "🟢",
+  "count": 17,
+  "files": 9,
+  "top_ctx": [
+   "Organicwindowisstillopen",
+   "GEO/AI-OptimizedBuildauthority→appearinA",
+   "Invest(GEO)10–20%",
+   "Bottom"
+  ],
+  "samples": [
+   {
+    "file": "blog/ai-assistants-vs-baidu.html",
+    "cls": "stat-label",
+    "txt": "🟢 Organic window is still open"
+   },
+   {
+    "file": "blog/ai-assistants-vs-baidu.html",
+    "cls": "timeline-item",
+    "txt": "🟢"
+   },
+   {
+    "file": "blog/baidu-2025-earnings-geo.html",
+    "cls": "comparison-card new",
+    "txt": "🟢 GEO / AI-Optimized\n          \n            🧠 Build authority → appear"
+   }
+  ]
+ },
+ {
+  "emoji": "🟡",
+  "count": 16,
+  "files": 13,
+  "top_ctx": [
+   "Experiment(AI-native)20–30%",
+   "Top",
+   "eCPM:TheEngineNobodySees",
+   "試行（AIネイティブ）20〜30%"
+  ],
+  "samples": [
+   {
+    "file": "blog/ai-assistants-vs-baidu.html",
+    "cls": "timeline-item",
+    "txt": "🟡"
+   },
+   {
+    "file": "blog/baidu-2025-earnings-geo.html",
+    "cls": "timeline-chart-item",
+    "txt": "🟡"
+   },
+   {
+    "file": "blog/baidu-2025-earnings-geo.html",
+    "cls": "budget-bar-item",
+    "txt": "🟡 Experiment (AI-native) 20–30%"
+   }
+  ]
+ },
+ {
+  "emoji": "❌",
+  "count": 16,
+  "files": 8,
+  "top_ctx": [
+   "No",
+   "아니오",
+   "Why62%ofTraditionalSEOContentFails",
+   "Before"
+  ],
+  "samples": [
+   {
+    "file": "blog/ai-search-3-geo-systematization-2026.html",
+    "cls": "h2",
+    "txt": "❌ Why 62% of Traditional SEO Content Fails"
+   },
+   {
+    "file": "blog/baidu-ad-creation-workflow-simplified-creative-upgrade.html",
+    "cls": "before-after-grid",
+    "txt": "❌ Before"
+   },
+   {
+    "file": "blog/baidu-ppc-account-status-guide.html",
+    "cls": "serve-no",
+    "txt": "❌ No"
+   }
+  ]
+ },
+ {
+  "emoji": "🧰",
+  "count": 16,
+  "files": 13,
+  "top_ctx": [
+   "SearchMini-Toolsisthemoreinterestinglaun",
+   "Fortwoyears,gettingabrandintoChineseAIan",
+   "Whatthetoolsdo—andwheretheystop",
+   "Beingmentionedisnotthesameasbeingright"
+  ],
+  "samples": [
+   {
+    "file": "blog/baidu-ai-traffic-analytics-2026.html",
+    "cls": "h2",
+    "txt": "🧰 Search Mini-Tools is the more interesting launch"
+   },
+   {
+    "file": "blog/china-geo-platforms-enter-2026.html",
+    "cls": "container",
+    "txt": "For two years, getting a brand into Chinese AI answers was a gray trad"
+   },
+   {
+    "file": "blog/china-geo-platforms-enter-2026.html",
+    "cls": "h2",
+    "txt": "🧰 What the tools do — and where they stop"
+   }
+  ]
+ },
+ {
+  "emoji": "🎫",
+  "count": 15,
+  "files": 12,
+  "top_ctx": [
+   "BaiduPutaFlightCardinItsSearchResults.Wh",
+   "RelatedArticlesPlatformBaiduJustEnteredS",
+   "AbookingflowthatstartsintheresultspageOn",
+   "Abookingflowthatstartsintheresultspage"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🎫 Baidu Put a Flight Card in Its Search Results. What the Click Is Sti"
+   },
+   {
+    "file": "blog/baidu-aimax-one-click-volume-2026.html",
+    "cls": "container",
+    "txt": "Related Articles\n      Platform📱 Baidu Just Entered Short Drama. The I"
+   },
+   {
+    "file": "blog/baidu-search-service-layer-booking-card-2026.html",
+    "cls": "container",
+    "txt": "🎫 A booking flow that starts in the results page\n\n    On 12 October, B"
+   }
+  ]
+ },
+ {
+  "emoji": "🍎",
+  "count": 15,
+  "files": 12,
+  "top_ctx": [
+   "BaiduBecomesAppleIntelligenceOfficialAIS",
+   "RelatedArticlesPlatformUnionPayChoosesBa",
+   "Apple+SamsungBaidu-powered",
+   "RelatedArticlesPlatformBaiduBecomesApple"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🍎 Baidu Becomes Apple Intelligence Official AI Search Partner — Advert"
+   },
+   {
+    "file": "blog/apple-baidu-iphone-ai-search-2026.html",
+    "cls": "container",
+    "txt": "Related Articles\n      Platform📊 UnionPay Chooses Baidu AI Search — Wh"
+   },
+   {
+    "file": "blog/apple-samsung-device-ai-cac-filing-2026.html",
+    "cls": "stat-label",
+    "txt": "🍎🤖 Apple + Samsung Baidu-powered"
+   }
+  ]
+ },
+ {
+  "emoji": "🔁",
+  "count": 15,
+  "files": 12,
+  "top_ctx": [
+   "BaikeEntryICP-RegisteredSiteActiveBaijia",
+   "百科エントリICP登録サイト稼働中の百家号ニュース引用クロス検証",
+   "백과엔트리ICP등록사이트운영중인바이자하오뉴스인용교차검증",
+   "HowTheyConnect"
+  ],
+  "samples": [
+   {
+    "file": "blog/cpm-ocpm-ecpm-explained.html",
+    "cls": "h2",
+    "txt": "🔁 How They Connect"
+   },
+   {
+    "file": "blog/deepseek-api-price-hike-2026.html",
+    "cls": "platform-pills",
+    "txt": "📖 Baike Entry\n      🏛️ ICP-Registered Site\n      ✍️ Active Baijiahao\n "
+   },
+   {
+    "file": "blog/doubao-decision-effectiveness-algo-2026.html",
+    "cls": "stat-label",
+    "txt": "🔁 Duplication Threshold"
+   }
+  ]
+ },
+ {
+  "emoji": "📍",
+  "count": 14,
+  "files": 14,
+  "top_ctx": [
+   "WhichregionsofChinashouldItargetforB2Bca",
+   "TheStartingPoint:WhatTheyHad(andDidn'tHa",
+   "Wheretofindit(3entrypoints)1",
+   "Trend5:LocalizedMarketingIsGettingMorePr"
+  ],
+  "samples": [
+   {
+    "file": "faq.html",
+    "cls": "faq-item",
+    "txt": "📍 Which regions of China should I target for B2B campaigns?\n          "
+   },
+   {
+    "file": "blog/b2b-manufacturer-baidu-case-study.html",
+    "cls": "h2",
+    "txt": "📍 The Starting Point: What They Had (and Didn't Have)"
+   },
+   {
+    "file": "blog/baidu-feed-ads-history-operation-records-upgrade.html",
+    "cls": "feature-card",
+    "txt": "📍 Where to find it (3 entry points)\n  \n    1"
+   }
+  ]
+ },
+ {
+  "emoji": "🔤",
+  "count": 14,
+  "files": 14,
+  "top_ctx": [
+   "BaiduBaikeBaijiahaoChineseNewsICP-FiledS",
+   "百度百科百家号中国ニュースICP届出サイト相互検証",
+   "바이두백과바이자하오중국뉴스ICP신고사이트교차검증",
+   "PaidSearchAIAnswerBaikeBaijiahaoNews"
+  ],
+  "samples": [
+   {
+    "file": "blog/ai-assistants-vs-baidu.html",
+    "cls": "mistake-card",
+    "txt": "🔤"
+   },
+   {
+    "file": "blog/ai-search-war-china-2026.html",
+    "cls": "platform-pills",
+    "txt": "💻 Paid Search\n      🤖 AI Answer\n      🔤 Baike\n      ✍️ Baijiahao\n     "
+   },
+   {
+    "file": "blog/ai-visibility-gap-2026.html",
+    "cls": "platform-pills",
+    "txt": "🔤 Baidu Baike\n      ✍️ Baijiahao\n      📰 Chinese News\n      🌐 ICP-File"
+   }
+  ]
+ },
+ {
+  "emoji": "🗓",
+  "count": 12,
+  "files": 9,
+  "top_ctx": [
+   "July15IsChina'sAISuperTuesday:DeepSeekV4",
+   "RelatedArticlesMarketInsightsBaiduAIClou",
+   "InourSeptember11analysisofChina'sGEOcomp",
+   "Aweekofstandard-setting"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🗓️ July 15 Is China's AI Super Tuesday: DeepSeek V4, AI Regulation, an"
+   },
+   {
+    "file": "blog/china-geo-market-boom-2026.html",
+    "cls": "container",
+    "txt": "Related Articles\n      Market Insights📊 Baidu AI Cloud Won ¥13.85B in "
+   },
+   {
+    "file": "blog/china-geo-standards-rollout-2026.html",
+    "cls": "container",
+    "txt": "In our September 11 analysis of China's GEO compliance reckoning, the "
+   }
+  ]
+ },
+ {
+  "emoji": "🔬",
+  "count": 12,
+  "files": 10,
+  "top_ctx": [
+   "Doubao(ByteDance)—300M+MAU,fastestgrowin",
+   "WhattheTestProved—andWhatItDidn't",
+   "豆包（ByteDance）—月間3億人超、最速成長Kimi（Moonshot）—",
+   "インサイト：Baiduの審査プロセスには2つのレイヤーがあります。自動システムス"
+  ],
+  "samples": [
+   {
+    "file": "blog/baidu-2025-earnings-geo.html",
+    "cls": "platform-pills",
+    "txt": "🦅 Doubao (ByteDance) — 300M+ MAU, fastest growing\n        🌙 Kimi (Moon"
+   },
+   {
+    "file": "blog/geo-stress-test-doubao-july-2026.html",
+    "cls": "h2",
+    "txt": "🔬 What the Test Proved — and What It Didn't"
+   },
+   {
+    "file": "ja/blog/baidu-2025-earnings-geo.html",
+    "cls": "platform-pills",
+    "txt": "🦅 豆包（ByteDance） — 月間3億人超、最速成長\n        🌙 Kimi（Moonshot） — 研究者・Z世代に人気\n  "
+   }
+  ]
+ },
+ {
+  "emoji": "🎵",
+  "count": 12,
+  "files": 12,
+  "top_ctx": [
+   "BaiduWenxinDeepSeekDouyinAITongyiQianwen",
+   "BaiduSearchBaiduFeedToutiaoTaobaoJDWeCha",
+   "BaiduSearch—high-intentcaptureDouyin—dis",
+   "BaiduDeepSeekDouyinTencent"
+  ],
+  "samples": [
+   {
+    "file": "blog/baidu-ai-revenue-crosses-50-2026.html",
+    "cls": "platform-pills",
+    "txt": "🔍 Baidu Wenxin\n      🧠 DeepSeek\n      🎵 Douyin AI\n      📚 Tongyi Qianw"
+   },
+   {
+    "file": "blog/china-ad-industry-2-trillion-policy-2026.html",
+    "cls": "platform-pills",
+    "txt": "🔍 Baidu Search\n      📱 Baidu Feed\n      📰 Toutiao\n      🛒 Taobao\n     "
+   },
+   {
+    "file": "blog/china-internet-numbers-2025.html",
+    "cls": "platform-pills",
+    "txt": "🔍 Baidu Search — high-intent capture\n        🎵 Douyin — discovery & aw"
+   }
+  ]
+ },
+ {
+  "emoji": "💻",
+  "count": 11,
+  "files": 11,
+  "top_ctx": [
+   "Baidu's$50BillionAIChipIPO:WhatKunlunxin",
+   "PaidSearchAIAnswerBaikeBaijiahaoNews",
+   "MerchantAgentBrandAgentDaziEnterpriseWen",
+   "百度の500億ドルAIチップIPO—キルンシンの上場が広告主に示すもの百度のAI"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "💻 Baidu's $50 Billion AI Chip IPO: What Kunlunxin's Listing Signals fo"
+   },
+   {
+    "file": "blog/2020-baidu-b2b-industry-insights.html",
+    "cls": "stat-card",
+    "txt": "💻"
+   },
+   {
+    "file": "blog/ai-search-war-china-2026.html",
+    "cls": "platform-pills",
+    "txt": "💻 Paid Search\n      🤖 AI Answer\n      🔤 Baike\n      ✍️ Baijiahao\n     "
+   }
+  ]
+ },
+ {
+  "emoji": "☁",
+  "count": 11,
+  "files": 11,
+  "top_ctx": [
+   "HowSaaSCompaniesUseBaiduPPCtoEnterChinaA",
+   "MerchantAgentBrandAgentDaziEnterpriseWen",
+   "SaaS企業が百度PPCで中国市場に参入する方法SaaS企業が百度PPCで中国市",
+   "商家智能体ブランドエージェント搭子企業版文心モデルAICloud昆侖チップ"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "☁️ How SaaS Companies Use Baidu PPC to Enter China\n            A pract"
+   },
+   {
+    "file": "blog/baidu-q3-2026-ad-priority-call.html",
+    "cls": "stat-card",
+    "txt": "☁️"
+   },
+   {
+    "file": "blog/baidu-user-data-targeting.html",
+    "cls": "data-source",
+    "txt": "☁️"
+   }
+  ]
+ },
+ {
+  "emoji": "🎨",
+  "count": 10,
+  "files": 8,
+  "top_ctx": [
+   "HowdoIoptimizefeedadcreatives?+Baiduprov",
+   "RelatedArticlesSearchAdsBaidu&#x27;sBran",
+   "MerchantAgentBrandAgentDaziEnterpriseWen",
+   "MorefromtheBlogPlatformBaidu'sMerchantAg"
+  ],
+  "samples": [
+   {
+    "file": "faq.html",
+    "cls": "faq-item",
+    "txt": "🎨 How do I optimize feed ad creatives?\n          +\n        \n        \n "
+   },
+   {
+    "file": "blog/baidu-low-quality-ad-copy-ai-detection-2026.html",
+    "cls": "container",
+    "txt": "Related Articles\n      Search Ads🎨 Baidu&#x27;s Brand Baikan — AI-Nati"
+   },
+   {
+    "file": "blog/waic-2026-baidu-agent-preview.html",
+    "cls": "platform-pills",
+    "txt": "🤖 Merchant Agent\n  🎨 Brand Agent\n  🛠️ Dazi Enterprise\n  🧠 Wenxin Model"
+   }
+  ]
+ },
+ {
+  "emoji": "📆",
+  "count": 10,
+  "files": 10,
+  "top_ctx": [
+   "Phase1:AccountSetupandMarketResearch(Wee",
+   "SettingUptheCombinedStrategy",
+   "DaysFromLaunchto$1B",
+   "OnboardingSteps"
+  ],
+  "samples": [
+   {
+    "file": "blog/b2b-manufacturer-baidu-case-study.html",
+    "cls": "h2",
+    "txt": "📆 Phase 1: Account Setup and Market Research (Weeks 1–3)"
+   },
+   {
+    "file": "blog/baidu-seo-ppc-synergy.html",
+    "cls": "h2",
+    "txt": "📆 Setting Up the Combined Strategy"
+   },
+   {
+    "file": "blog/chatgpt-ads-china-gap-2026.html",
+    "cls": "stat-label",
+    "txt": "📆 Days From Launch to $1B"
+   }
+  ]
+ },
+ {
+  "emoji": "🟠",
+  "count": 10,
+  "files": 7,
+  "top_ctx": [
+   "CorePhrase",
+   "Douyinmakessensewhen:Yousellvisuallyappe",
+   "Doubao(ByteDance)Drawsfromnewsandsocialc",
+   "コアフレーズ"
+  ],
+  "samples": [
+   {
+    "file": "blog/baidu-keyword-match-types-guide.html",
+    "cls": "match-bar",
+    "txt": "🟠 Core Phrase"
+   },
+   {
+    "file": "blog/baidu-vs-douyin-ads-china.html",
+    "cls": "side douyin",
+    "txt": "🟠"
+   },
+   {
+    "file": "blog/baidu-vs-douyin-ads-china.html",
+    "cls": "callout callout-warning",
+    "txt": "🟠 Douyin makes sense when: You sell visually appealing B2C products, b"
+   }
+  ]
+ },
+ {
+  "emoji": "🚨",
+  "count": 10,
+  "files": 6,
+  "top_ctx": [
+   "RedFlagstoWatch",
+   "注意すべき赤信号",
+   "RedFlagsinReports",
+   "RedFlagsSummary"
+  ],
+  "samples": [
+   {
+    "file": "blog/baidu-ppc-monthly-report-template.html",
+    "cls": "stat-label",
+    "txt": "🚨 Red Flags to Watch"
+   },
+   {
+    "file": "blog/baidu-ppc-monthly-report-template.html",
+    "cls": "h2",
+    "txt": "🚨 Red Flags in Reports"
+   },
+   {
+    "file": "blog/how-to-choose-baidu-ppc-agency.html",
+    "cls": "stat-label",
+    "txt": "🚨 Red Flags to Watch"
+   }
+  ]
+ },
+ {
+  "emoji": "🪞",
+  "count": 9,
+  "files": 6,
+  "top_ctx": [
+   "AStateMediaOutletJustEnteredOverseasGEO—",
+   "OnJuly27,GlobalTimes—oneofChina'smostpro",
+   "TheMirrorProblem",
+   "中国の国営メディアが海外GEOに参入——それは中国戦略を映す鏡です中国の国営メデ"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🪞 A State Media Outlet Just Entered Overseas GEO — It's a Mirror for Y"
+   },
+   {
+    "file": "blog/china-outbound-geo-ai-trust-2026.html",
+    "cls": "container",
+    "txt": "On July 27, Global Times — one of China's most prominent state media o"
+   },
+   {
+    "file": "blog/china-outbound-geo-ai-trust-2026.html",
+    "cls": "h2",
+    "txt": "🪞 The Mirror Problem"
+   }
+  ]
+ },
+ {
+  "emoji": "🔟",
+  "count": 9,
+  "files": 9,
+  "top_ctx": [
+   "WenxinYiyan's10-TierSourceAuthoritySyste",
+   "RelatedArticlesStrategyWenxinYiyan&#x27;",
+   "RelatedArticlesStrategyAISearch3.0HasArr",
+   "文心一言の10段階ソース権威体系——あなたのブランドはどの階層か？文心一言はソー"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🔟 Wenxin Yiyan's 10-Tier Source Authority System — Where Does Your Bra"
+   },
+   {
+    "file": "blog/ai-search-3-geo-systematization-2026.html",
+    "cls": "container",
+    "txt": "Related Articles\n      Strategy🔟 Wenxin Yiyan&#x27;s 10-Tier Source Au"
+   },
+   {
+    "file": "blog/china-outbound-geo-ai-trust-2026.html",
+    "cls": "container",
+    "txt": "Related Articles\n      Strategy🔄 AI Search 3.0 Has Arrived — 62% of Ol"
+   }
+  ]
+ },
+ {
+  "emoji": "🧮",
+  "count": 9,
+  "files": 9,
+  "top_ctx": [
+   "HowtoCalculateBaiduPPCROI:AFrameworkforI",
+   "HowdoesBaiduadvertisingcharge?+Cost-per-",
+   "EveryfewmonthsaChineseplatformeventprodu",
+   "百度PPCのROIを計算する方法：海外広告主向けフレームワーク百度PPC広告主向"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🧮 How to Calculate Baidu PPC ROI: A Framework for International Advert"
+   },
+   {
+    "file": "faq.html",
+    "cls": "faq-item",
+    "txt": "🧮 How does Baidu advertising charge?\n          +\n        \n        \n   "
+   },
+   {
+    "file": "blog/baidu-world-2026-search-answers-agents.html",
+    "cls": "container",
+    "txt": "Every few months a Chinese platform event produces a headline that rea"
+   }
+  ]
+ },
+ {
+  "emoji": "⛔",
+  "count": 9,
+  "files": 5,
+  "top_ctx": [
+   "Prohibited",
+   "금지",
+   "CanIrunadsifmyaccountshows\"FailedReview\"",
+   "Zerotolerance"
+  ],
+  "samples": [
+   {
+    "file": "faq.html",
+    "cls": "faq-list",
+    "txt": "⛔ Can I run ads if my account shows \"Failed Review\"?\n          +\n     "
+   },
+   {
+    "file": "blog/can-i-do-baidu-ppc.html",
+    "cls": "note-blocked",
+    "txt": "⛔ Prohibited"
+   },
+   {
+    "file": "blog/can-i-do-baidu-ppc.html",
+    "cls": "note-blocked",
+    "txt": "⛔ Prohibited"
+   }
+  ]
+ },
+ {
+  "emoji": "🔴",
+  "count": 9,
+  "files": 6,
+  "top_ctx": [
+   "Broad",
+   "SEO/TraditionalPPCBidonkeywords→rankonSE",
+   "Maintain(PPC)60–70%",
+   "SEO/従来型PPCキーワードに入札→SERPに表示CTR（クリック率）、品質ス"
+  ],
+  "samples": [
+   {
+    "file": "blog/baidu-2025-earnings-geo.html",
+    "cls": "comparison-grid",
+    "txt": "🔴 SEO / Traditional PPC\n          \n            🎯 Bid on keywords → ran"
+   },
+   {
+    "file": "blog/baidu-2025-earnings-geo.html",
+    "cls": "budget-bars",
+    "txt": "🔴 Maintain (PPC) 60–70%"
+   },
+   {
+    "file": "blog/baidu-keyword-match-types-guide.html",
+    "cls": "match-bar",
+    "txt": "🔴 Broad"
+   }
+  ]
+ },
+ {
+  "emoji": "🖼",
+  "count": 9,
+  "files": 9,
+  "top_ctx": [
+   "Creativederivationbecameaswitch,andturni",
+   "MorefromtheBlogBaiduSearchAdsNowSupport1",
+   "Displayshare",
+   "素材衍生はスイッチになった。切るのには代償がある"
+  ],
+  "samples": [
+   {
+    "file": "blog/baidu-aimax-one-click-volume-2026.html",
+    "cls": "h2",
+    "txt": "🖼️ Creative derivation became a switch, and turning it off has a cost"
+   },
+   {
+    "file": "blog/baidu-creative-url-retirement-migration.html",
+    "cls": "container",
+    "txt": "More from the Blog\n      \n        \n          🖼️ Baidu Search Ads Now S"
+   },
+   {
+    "file": "blog/china-search-ad-growth-split-2026.html",
+    "cls": "stat-label",
+    "txt": "🖼️ Display share"
+   }
+  ]
+ },
+ {
+  "emoji": "🧱",
+  "count": 9,
+  "files": 9,
+  "top_ctx": [
+   "Whythiswallishigherforoverseasbrands",
+   "Whereinternationalbrandshitthewall",
+   "Theformatsthatsurvivearetheonesthatdonot",
+   "なぜこの壁は海外ブランドにとって高いのか"
+  ],
+  "samples": [
+   {
+    "file": "blog/baidu-ernie-citation-rules-2026.html",
+    "cls": "h2",
+    "txt": "🧱 Why this wall is higher for overseas brands"
+   },
+   {
+    "file": "blog/china-ai-entry-ad-spend-gap-2026.html",
+    "cls": "h2",
+    "txt": "🧱 Where international brands hit the wall"
+   },
+   {
+    "file": "blog/china-search-ad-hiding-control-2026.html",
+    "cls": "h2",
+    "txt": "🧱 The formats that survive are the ones that do not look like ads"
+   }
+  ]
+ },
+ {
+  "emoji": "🎙",
+  "count": 9,
+  "files": 6,
+  "top_ctx": [
+   "DigitalHumanAnchors",
+   "OnAugust19,TeslabeganrollingoutDoubao,By",
+   "WhytheCockpitChangestheEntryPoint",
+   "デジタルヒューマン"
+  ],
+  "samples": [
+   {
+    "file": "blog/baidu-meg-restructuring-business-commerce-2026.html",
+    "cls": "stat-label",
+    "txt": "🎙️ Digital Human Anchors"
+   },
+   {
+    "file": "blog/tesla-doubao-in-car-ai-entry-2026.html",
+    "cls": "container",
+    "txt": "On August 19, Tesla began rolling out Doubao, ByteDance's large model,"
+   },
+   {
+    "file": "blog/tesla-doubao-in-car-ai-entry-2026.html",
+    "cls": "h2",
+    "txt": "🎙️ Why the Cockpit Changes the Entry Point"
+   }
+  ]
+ },
+ {
+  "emoji": "🧗",
+  "count": 9,
+  "files": 9,
+  "top_ctx": [
+   "障壁——そして誰がそれを越えられるか",
+   "장벽——그리고누가그것을넘을수있는가",
+   "Theobstacles—andwhymostoverseasbrandsnee",
+   "Theobstacles—andwhoclearsthem"
+  ],
+  "samples": [
+   {
+    "file": "blog/chatgpt-ads-china-gap-2026.html",
+    "cls": "h2",
+    "txt": "🧗 The obstacles — and why most overseas brands need help"
+   },
+   {
+    "file": "blog/china-ai-source-fewer-deeper-2026.html",
+    "cls": "h2",
+    "txt": "🧗 The obstacles — and who clears them"
+   },
+   {
+    "file": "blog/doubao-ai-phone-launch-2026.html",
+    "cls": "h2",
+    "txt": "🧗 The obstacles — and who can clear them"
+   }
+  ]
+ },
+ {
+  "emoji": "🏠",
+  "count": 9,
+  "files": 6,
+  "top_ctx": [
+   "Trend3:PrivateDomainTrafficIsBecomingCri",
+   "ThegapbetweenseeingandsearchingAnoversea",
+   "Thegapbetweenseeingandsearching",
+   "トレンド3：プライベートドメインの重要性が高まる"
+  ],
+  "samples": [
+   {
+    "file": "blog/china-digital-marketing-trends-2026.html",
+    "cls": "h2",
+    "txt": "🏠 Trend 3: Private Domain Traffic Is Becoming Critical"
+   },
+   {
+    "file": "blog/china-gen-z-experience-spending-baidu-search-map-2026.html",
+    "cls": "container",
+    "txt": "🏠 The gap between seeing and searching\n\n    An overseas brand runs a s"
+   },
+   {
+    "file": "blog/china-gen-z-experience-spending-baidu-search-map-2026.html",
+    "cls": "h2",
+    "txt": "🏠 The gap between seeing and searching"
+   }
+  ]
+ },
+ {
+  "emoji": "💵",
+  "count": 9,
+  "files": 6,
+  "top_ctx": [
+   "Formostof2026,theGEOindustryhasbeenopera",
+   "ThePivot—AISearchasaTransactionLayer",
+   "Chinavs$4-8USTokenPrice",
+   "2026年の大部分において、GEO業界は構造的盲点とともに運営されてきました。ブ"
+  ],
+  "samples": [
+   {
+    "file": "blog/geo-measurable-roi-doubao-ecommerce-2026.html",
+    "cls": "container",
+    "txt": "For most of 2026, the GEO industry has been operating with a structura"
+   },
+   {
+    "file": "blog/geo-measurable-roi-doubao-ecommerce-2026.html",
+    "cls": "h2",
+    "txt": "💵 The Pivot — AI Search as a Transaction Layer"
+   },
+   {
+    "file": "blog/goldman-sachs-long-china-ai-2026.html",
+    "cls": "stat-label",
+    "txt": "💵 China vs $4-8 US Token Price"
+   }
+  ]
+ },
+ {
+  "emoji": "🖱",
+  "count": 8,
+  "files": 8,
+  "top_ctx": [
+   "NewBaiduadvertisersoftenencountertermsth",
+   "Whentheresultsareacompletesthetask,thecl",
+   "ほとんどのキャンペーンにある盲点Baiduキャンペーンがどれだけのクリックを獲得",
+   "百度広告を始めたばかりの広告主は、Google広告と似ているようで実際には異なる"
+  ],
+  "samples": [
+   {
+    "file": "blog/baidu-ppc-terms-explained.html",
+    "cls": "container",
+    "txt": "New Baidu advertisers often encounter terms that sound familiar from G"
+   },
+   {
+    "file": "blog/baidu-search-service-layer-booking-card-2026.html",
+    "cls": "h2",
+    "txt": "🖱️ When the results area completes the task, the click loses its monop"
+   },
+   {
+    "file": "ja/blog/baidu-landing-page-report.html",
+    "cls": "container",
+    "txt": "📊 ほとんどのキャンペーンにある盲点\nBaiduキャンペーンがどれだけのクリックを獲得しているかは分かります。どれだけのコンバージョンが発生"
+   }
+  ]
+ },
+ {
+  "emoji": "🔓",
+  "count": 7,
+  "files": 7,
+  "top_ctx": [
+   "ActiveCampaignsBrandKeywordsSearchAds1,2",
+   "HowmuchdoesitcosttoopenaBaiduaccount?+Pr",
+   "アクティブキャンペーンブランドキーワード検索広告1,247クリック数¥0.32C",
+   "百度アカウントの開設費用はいくらですか？+前払い広告費:最低CNY2,400サー"
+  ],
+  "samples": [
+   {
+    "file": "index.html",
+    "cls": "chart-grid-line",
+    "txt": "Active Campaigns\n            \n              \n                \n        "
+   },
+   {
+    "file": "pricing.html",
+    "cls": "faq-item",
+    "txt": "🔓 How much does it cost to open a Baidu account?\n          +\n        \n"
+   },
+   {
+    "file": "ja/index.html",
+    "cls": "chart-grid-line",
+    "txt": "アクティブキャンペーン\n            \n              \n                \n             "
+   }
+  ]
+ },
+ {
+  "emoji": "💪",
+  "count": 7,
+  "files": 4,
+  "top_ctx": [
+   "MonthsforSEOBaseline",
+   "TheSynergyEffect:1+1=3",
+   "MonthstoFirstCitations",
+   "SEOベースライン"
+  ],
+  "samples": [
+   {
+    "file": "blog/baidu-seo-ppc-synergy.html",
+    "cls": "stat-label",
+    "txt": "💪 Months for SEO Baseline"
+   },
+   {
+    "file": "blog/baidu-seo-ppc-synergy.html",
+    "cls": "h2",
+    "txt": "💪 The Synergy Effect: 1 + 1 = 3"
+   },
+   {
+    "file": "blog/geo-get-brand-cited-by-chinese-ai.html",
+    "cls": "stat-label",
+    "txt": "💪 Months to First Citations"
+   }
+  ]
+ },
+ {
+  "emoji": "🎤",
+  "count": 6,
+  "files": 3,
+  "top_ctx": [
+   "WAIC2026:WhatChina'sLargestAIEventTellsU",
+   "BaiduCreate2026:TheAgentEraHasArrived—Wh",
+   "WAIC2026：中国最大のAIイベントが広告の未来について教えてくれることWA",
+   "百度Create2026：智能体時代の幕開け——海外広告主が知るべきこと百度Cr"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🎤 WAIC 2026: What China's Largest AI Event Tells Us About the Future o"
+   },
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🎤 Baidu Create 2026: The Agent Era Has Arrived — What International Ad"
+   },
+   {
+    "file": "ja/blog.html",
+    "cls": "blog-card-content",
+    "txt": "🎤 WAIC 2026：中国最大のAIイベントが広告の未来について教えてくれること\n            WAIC 2026が7月17日か"
+   }
+  ]
+ },
+ {
+  "emoji": "🗑",
+  "count": 6,
+  "files": 6,
+  "top_ctx": [
+   "BaiduRetiresCustomFormCreativeComponentB",
+   "Baidu、カスタムフォームクリエイティブコンポーネントを廃止——広告主が知るべ",
+   "바이두커스텀폼광고소재구성요소종료:광고주가알아야할사항바이두가커스텀폼광고소재"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🗑️ Baidu Retires Custom Form Creative Component\n            Baidu reti"
+   },
+   {
+    "file": "blog/baidu-creative-url-retirement-migration.html",
+    "cls": "stat-card",
+    "txt": "🗑️"
+   },
+   {
+    "file": "ja/blog.html",
+    "cls": "blog-card-content",
+    "txt": "🗑️ Baidu、カスタムフォームクリエイティブコンポーネントを廃止——広告主が知るべきこと\n            Baiduは2024年"
+   }
+  ]
+ },
+ {
+  "emoji": "🥇",
+  "count": 6,
+  "files": 6,
+  "top_ctx": [
+   "ERNIEBot(yiyan.baidu.com)DeepSeek(chat.d",
+   "3x",
+   "3期連続"
+  ],
+  "samples": [
+   {
+    "file": "china-geo.html",
+    "cls": "platform-grid",
+    "txt": "🥇"
+   },
+   {
+    "file": "blog/baidu-ai-cloud-h1-2026-14b-bids.html",
+    "cls": "stat-card",
+    "txt": "🥇 3x"
+   },
+   {
+    "file": "blog/geo-monitoring-brand-ai-search.html",
+    "cls": "platform-pills",
+    "txt": "🥇 ERNIE Bot (yiyan.baidu.com)\n      🥈 DeepSeek (chat.deepseek.com)\n   "
+   }
+  ]
+ },
+ {
+  "emoji": "📧",
+  "count": 6,
+  "files": 6,
+  "top_ctx": [
+   "EmailUs",
+   "メール",
+   "이메일보내기"
+  ],
+  "samples": [
+   {
+    "file": "contact.html",
+    "cls": "ch-label",
+    "txt": "📧 Email Us"
+   },
+   {
+    "file": "blog/baidu-ocpc-skip-data-accumulation.html",
+    "cls": "stat-card",
+    "txt": "📧"
+   },
+   {
+    "file": "ja/contact.html",
+    "cls": "ch-label",
+    "txt": "📧 メール"
+   }
+  ]
+ },
+ {
+  "emoji": "🚩",
+  "count": 6,
+  "files": 6,
+  "top_ctx": [
+   "Whatarethecommonreasonsforadrejection?+C",
+   "ThefourwarningsignsinaGEOcontract",
+   "広告が却下される主な理由は何ですか？+よくある却下理由：•資格・ライセンスの期限",
+   "GEO契約における四つの警告サイン"
+  ],
+  "samples": [
+   {
+    "file": "faq.html",
+    "cls": "faq-item",
+    "txt": "🚩 What are the common reasons for ad rejection?\n          +\n        \n "
+   },
+   {
+    "file": "blog/geo-compliance-crackdown-2026.html",
+    "cls": "h2",
+    "txt": "🚩 The four warning signs in a GEO contract"
+   },
+   {
+    "file": "ja/faq.html",
+    "cls": "faq-item",
+    "txt": "🚩 広告が却下される主な理由は何ですか？\n          +\n        \n        \n          よくある却下理由："
+   }
+  ]
+ },
+ {
+  "emoji": "📡",
+  "count": 6,
+  "files": 6,
+  "top_ctx": [
+   "StillonTraditionalSearch",
+   "Surfacessharingcitations",
+   "いまだ従来検索のユーザー",
+   "引用を共有する3媒体"
+  ],
+  "samples": [
+   {
+    "file": "blog/ai-search-war-china-2026.html",
+    "cls": "stat-label",
+    "txt": "📡 Still on Traditional Search"
+   },
+   {
+    "file": "blog/baidu-interactive-search-visibility-metrics-2026.html",
+    "cls": "stat-label",
+    "txt": "📡 Surfaces sharing citations"
+   },
+   {
+    "file": "ja/blog/ai-search-war-china-2026.html",
+    "cls": "stat-label",
+    "txt": "📡 いまだ従来検索のユーザー"
+   }
+  ]
+ },
+ {
+  "emoji": "🕵",
+  "count": 6,
+  "files": 3,
+  "top_ctx": [
+   "WhattheHiddenAdRevenueActuallyMeans",
+   "PracticalGEOAudit:WhereDoYouStand?",
+   "隠された広告収益が本当に意味すること",
+   "実践的GEO監査：あなたの現在地は？"
+  ],
+  "samples": [
+   {
+    "file": "blog/baidu-2025-earnings-geo.html",
+    "cls": "h2",
+    "txt": "🕵️ What the Hidden Ad Revenue Actually Means"
+   },
+   {
+    "file": "blog/baidu-2025-earnings-geo.html",
+    "cls": "h2",
+    "txt": "🕵️ Practical GEO Audit: Where Do You Stand?"
+   },
+   {
+    "file": "ja/blog/baidu-2025-earnings-geo.html",
+    "cls": "h2",
+    "txt": "🕵️ 隠された広告収益が本当に意味すること"
+   }
+  ]
+ },
+ {
+  "emoji": "🛑",
+  "count": 6,
+  "files": 6,
+  "top_ctx": [
+   "AI-nativeMarketing,YoY",
+   "Searchengines,flat",
+   "AIネイティブ広告前年比",
+   "検索エンジン、横ばい"
+  ],
+  "samples": [
+   {
+    "file": "blog/baidu-ad-revenue-decline-ai-crossover-2026.html",
+    "cls": "stat-label",
+    "txt": "🛑 AI-native Marketing, YoY"
+   },
+   {
+    "file": "blog/china-search-ad-growth-split-2026.html",
+    "cls": "stat-label",
+    "txt": "🛑 Search engines, flat"
+   },
+   {
+    "file": "ja/blog/baidu-ad-revenue-decline-ai-crossover-2026.html",
+    "cls": "stat-label",
+    "txt": "🛑 AIネイティブ広告前年比"
+   }
+  ]
+ },
+ {
+  "emoji": "🎮",
+  "count": 6,
+  "files": 6,
+  "top_ctx": [
+   "GameCategoriesCasualpuzzleSportscompetit",
+   "TheThreePlayers",
+   "ゲームカテゴリ",
+   "3社の戦略"
+  ],
+  "samples": [
+   {
+    "file": "blog/baidu-audience-targeting-guide.html",
+    "cls": "app-target-col",
+    "txt": "🎮 Game Categories\n            \n              Casual puzzle\n           "
+   },
+   {
+    "file": "blog/tech-giants-ai-college-advisory-2026.html",
+    "cls": "h2",
+    "txt": "🎮 The Three Players"
+   },
+   {
+    "file": "ja/blog/baidu-audience-targeting-guide.html",
+    "cls": "stat-card",
+    "txt": "🎮 ゲームカテゴリ"
+   }
+  ]
+ },
+ {
+  "emoji": "🏎",
+  "count": 6,
+  "files": 3,
+  "top_ctx": [
+   "MostinternationaladvertisersonBaidufocus",
+   "FirstCase:DongfengHonda",
+   "多くの海外広告主は百度で検索広告に集中しています。しかし百度は別のものを静かに構",
+   "初の事例：東風本田"
+  ],
+  "samples": [
+   {
+    "file": "blog/baidu-brand-baikan-ai-brand-ads.html",
+    "cls": "container",
+    "txt": "Most international advertisers on Baidu focus on search ads — bidding "
+   },
+   {
+    "file": "blog/baidu-brand-baikan-ai-brand-ads.html",
+    "cls": "h2",
+    "txt": "🏎️ First Case: Dongfeng Honda"
+   },
+   {
+    "file": "ja/blog/baidu-brand-baikan-ai-brand-ads.html",
+    "cls": "container",
+    "txt": "多くの海外広告主は百度で検索広告に集中しています。しかし百度は別のものを静かに構築していました：ブランド百看（品牌百看）というAIネイティブ"
+   }
+  ]
+ },
+ {
+  "emoji": "🎥",
+  "count": 6,
+  "files": 3,
+  "top_ctx": [
+   "RelatedArticlesPlatformBaiduPaidSearchVi",
+   "WhatIfYouDoNotHaveVideoAssets?",
+   "関連記事検索広告百度リスティング動画広告：完全概要百度検索動画広告の仕組み、メリ",
+   "動画素材がない場合は？"
+  ],
+  "samples": [
+   {
+    "file": "blog/baidu-search-ad-video-format-guide.html",
+    "cls": "container",
+    "txt": "Related Articles\n      \n        \n          Platform\n          🎥 Baidu "
+   },
+   {
+    "file": "blog/baidu-search-ad-video-format-guide.html",
+    "cls": "h2",
+    "txt": "🎥 What If You Do Not Have Video Assets?"
+   },
+   {
+    "file": "ja/blog/baidu-search-ad-video-format-guide.html",
+    "cls": "container",
+    "txt": "関連記事\n      \n        \n          検索広告\n          🎥 百度リスティング動画広告：完全概要\n    "
+   }
+  ]
+ },
+ {
+  "emoji": "🥕",
+  "count": 6,
+  "files": 3,
+  "top_ctx": [
+   "Ifyourbrandleansonphraseslike\"No.1,\"\"bes",
+   "\"Carrot-HoleCitations\":TheFake\"No.1\"Tact",
+   "広告コピーで「No.1」「業界最高クラス」「臨床試験で実証」といった表現に頼って",
+   "「ニンジンの穴式引用」：偽りの「No.1」手法"
+  ],
+  "samples": [
+   {
+    "file": "blog/china-ad-claim-compliance-2026.html",
+    "cls": "container",
+    "txt": "If your brand leans on phrases like \"No.1,\" \"best-in-class,\" or \"clini"
+   },
+   {
+    "file": "blog/china-ad-claim-compliance-2026.html",
+    "cls": "h2",
+    "txt": "🥕 \"Carrot-Hole Citations\": The Fake \"No.1\" Tactic"
+   },
+   {
+    "file": "ja/blog/china-ad-claim-compliance-2026.html",
+    "cls": "container",
+    "txt": "広告コピーで「No.1」「業界最高クラス」「臨床試験で実証」といった表現に頼っているブランドには、中国の2026年規制サイクルからの明確なメ"
+   }
+  ]
+ },
+ {
+  "emoji": "🗞",
+  "count": 6,
+  "files": 3,
+  "top_ctx": [
+   "Fortwoyears,gettingabrandintoChineseAIan",
+   "Whathappenedthisweek",
+   "二年間、中国のAIの回答にブランドを登場させることは灰色の商売でした。小規模な代",
+   "今週何が起きたか"
+  ],
+  "samples": [
+   {
+    "file": "blog/china-geo-platforms-enter-2026.html",
+    "cls": "container",
+    "txt": "For two years, getting a brand into Chinese AI answers was a gray trad"
+   },
+   {
+    "file": "blog/china-geo-platforms-enter-2026.html",
+    "cls": "h2",
+    "txt": "🗞 What happened this week"
+   },
+   {
+    "file": "ja/blog/china-geo-platforms-enter-2026.html",
+    "cls": "container",
+    "txt": "二年間、中国のAIの回答にブランドを登場させることは灰色の商売でした。小規模な代理店が5万元以上の「信源配置」パッケージを売り、AI回答内で"
+   }
+  ]
+ },
+ {
+  "emoji": "🔘",
+  "count": 6,
+  "files": 3,
+  "top_ctx": [
+   "Aone-clickopt-outfromtheadblockChinesese",
+   "Aone-clickopt-outfromtheadblock",
+   "ワンクリックで広告ブロックを畳める中国の検索エンジンは、結果ページ上部の広告ブロ",
+   "ワンクリックで広告ブロックを畳める"
+  ],
+  "samples": [
+   {
+    "file": "blog/china-search-ad-hiding-control-2026.html",
+    "cls": "container",
+    "txt": "🔘 A one-click opt-out from the ad block\n\n    Chinese search engines ar"
+   },
+   {
+    "file": "blog/china-search-ad-hiding-control-2026.html",
+    "cls": "h2",
+    "txt": "🔘 A one-click opt-out from the ad block"
+   },
+   {
+    "file": "ja/blog/china-search-ad-hiding-control-2026.html",
+    "cls": "container",
+    "txt": "🔘 ワンクリックで広告ブロックを畳める\n\n    中国の検索エンジンは、結果ページ上部の広告ブロックを利用者が畳めるようにする操作を追加しつ"
+   }
+  ]
+ },
+ {
+  "emoji": "🔪",
+  "count": 6,
+  "files": 3,
+  "top_ctx": [
+   "YesterdayweexplainedwhyDeepSeek-V4-Proch",
+   "WhythePriceButcherTurned",
+   "昨日、私たちはDeepSeek-V4-Proが百度AI回答の引用基準をどう変えた",
+   "価格の屠殺者がなぜ翻したか"
+  ],
+  "samples": [
+   {
+    "file": "blog/deepseek-api-price-hike-2026.html",
+    "cls": "container",
+    "txt": "Yesterday we explained why DeepSeek-V4-Pro changed the standard for wh"
+   },
+   {
+    "file": "blog/deepseek-api-price-hike-2026.html",
+    "cls": "h2",
+    "txt": "🔪 Why the Price Butcher Turned"
+   },
+   {
+    "file": "ja/blog/deepseek-api-price-hike-2026.html",
+    "cls": "container",
+    "txt": "昨日、私たちはDeepSeek-V4-Proが百度AI回答の引用基準をどう変えたかを解説しました。今日はその続報です——DeepSeekは本"
+   }
+  ]
+ },
+ {
+  "emoji": "🪜",
+  "count": 6,
+  "files": 3,
+  "top_ctx": [
+   "Formostof2026,theconversationaroundGener",
+   "The10-TierSourceAuthorityHierarchy",
+   "2026年の大部分において、中国の生成式エンジン最適化（GEO）に関する議論は、",
+   "10段階ソース権威階層"
+  ],
+  "samples": [
+   {
+    "file": "blog/wenxin-10-tier-source-authority-2026.html",
+    "cls": "container",
+    "txt": "For most of 2026, the conversation around Generative Engine Optimizati"
+   },
+   {
+    "file": "blog/wenxin-10-tier-source-authority-2026.html",
+    "cls": "h2",
+    "txt": "🪜 The 10-Tier Source Authority Hierarchy"
+   },
+   {
+    "file": "ja/blog/wenxin-10-tier-source-authority-2026.html",
+    "cls": "container",
+    "txt": "2026年の大部分において、中国の生成式エンジン最適化（GEO）に関する議論は、AI検索が「重要かどうか」と「どれだけの可視性を提供できるか"
+   }
+  ]
+ },
+ {
+  "emoji": "🦅",
+  "count": 5,
+  "files": 5,
+  "top_ctx": [
+   "Doubao(ByteDance)—300M+MAU,fastestgrowin",
+   "豆包（ByteDance）—月間3億人超、最速成長Kimi（Moonshot）—",
+   "Doubao(ByteDance)—3억+MAU,가장빠르게성장Kimi(Moo",
+   "더우바오(ByteDance)—MAU3억+,가장빠르게성장키미(Moonsho"
+  ],
+  "samples": [
+   {
+    "file": "blog/ai-assistants-vs-baidu.html",
+    "cls": "platform-pills",
+    "txt": "🦅 Doubao (ByteDance) — 300M+ MAU, fastest growing\n        🌙 Kimi (Moon"
+   },
+   {
+    "file": "blog/baidu-2025-earnings-geo.html",
+    "cls": "platform-pills",
+    "txt": "🦅 Doubao (ByteDance) — 300M+ MAU, fastest growing\n        🌙 Kimi (Moon"
+   },
+   {
+    "file": "ja/blog/baidu-2025-earnings-geo.html",
+    "cls": "platform-pills",
+    "txt": "🦅 豆包（ByteDance） — 月間3億人超、最速成長\n        🌙 Kimi（Moonshot） — 研究者・Z世代に人気\n  "
+   }
+  ]
+ },
+ {
+  "emoji": "🌙",
+  "count": 5,
+  "files": 5,
+  "top_ctx": [
+   "Doubao(ByteDance)—300M+MAU,fastestgrowin",
+   "豆包（ByteDance）—月間3億人超、最速成長Kimi（Moonshot）—",
+   "Doubao(ByteDance)—3억+MAU,가장빠르게성장Kimi(Moo",
+   "더우바오(ByteDance)—MAU3억+,가장빠르게성장키미(Moonsho"
+  ],
+  "samples": [
+   {
+    "file": "blog/ai-assistants-vs-baidu.html",
+    "cls": "platform-pills",
+    "txt": "🦅 Doubao (ByteDance) — 300M+ MAU, fastest growing\n        🌙 Kimi (Moon"
+   },
+   {
+    "file": "blog/baidu-2025-earnings-geo.html",
+    "cls": "platform-pills",
+    "txt": "🦅 Doubao (ByteDance) — 300M+ MAU, fastest growing\n        🌙 Kimi (Moon"
+   },
+   {
+    "file": "ja/blog/baidu-2025-earnings-geo.html",
+    "cls": "platform-pills",
+    "txt": "🦅 豆包（ByteDance） — 月間3億人超、最速成長\n        🌙 Kimi（Moonshot） — 研究者・Z世代に人気\n  "
+   }
+  ]
+ },
+ {
+  "emoji": "💎",
+  "count": 5,
+  "files": 5,
+  "top_ctx": [
+   "GEO/AI-OptimizedBuildauthority→appearinA",
+   "CostSavingsvsGoogle",
+   "GEO/AI最適化権威性を構築→AI回答に登場構造化・引用可能なコンテンツを作成",
+   "Google比コスト削減"
+  ],
+  "samples": [
+   {
+    "file": "blog/baidu-2025-earnings-geo.html",
+    "cls": "comparison-card new",
+    "txt": "🟢 GEO / AI-Optimized\n          \n            🧠 Build authority → appear"
+   },
+   {
+    "file": "blog/faq-international-brands.html",
+    "cls": "stat-label",
+    "txt": "💎 Cost Savings vs Google"
+   },
+   {
+    "file": "ja/blog/baidu-2025-earnings-geo.html",
+    "cls": "comparison-card new",
+    "txt": "🟢 GEO / AI最適化\n          \n            🧠 権威性を構築 → AI回答に登場\n            📝 "
+   }
+  ]
+ },
+ {
+  "emoji": "📞",
+  "count": 5,
+  "files": 4,
+  "top_ctx": [
+   "Fortwoquarters,theexplanationforBaidu'sf",
+   "Whatmanagementactuallysaid"
+  ],
+  "samples": [
+   {
+    "file": "blog/baidu-merchant-agent-crm-handoff-2026.html",
+    "cls": "stat-card",
+    "txt": "📞"
+   },
+   {
+    "file": "blog/baidu-q3-2026-ad-priority-call.html",
+    "cls": "container",
+    "txt": "For two quarters, the explanation for Baidu's falling ad revenue was a"
+   },
+   {
+    "file": "blog/baidu-q3-2026-ad-priority-call.html",
+    "cls": "h2",
+    "txt": "📞 What management actually said"
+   }
+  ]
+ },
+ {
+  "emoji": "➕",
+  "count": 5,
+  "files": 3,
+  "top_ctx": [
+   "NewAccount",
+   "新規アカウント"
+  ],
+  "samples": [
+   {
+    "file": "blog/baidu-ppc-different-domain.html",
+    "cls": "platform-card",
+    "txt": "➕"
+   },
+   {
+    "file": "blog/baidu-ppc-different-domain.html",
+    "cls": "option-row",
+    "txt": "➕New Account"
+   },
+   {
+    "file": "ja/blog/baidu-ppc-different-domain.html",
+    "cls": "option-row",
+    "txt": "➕新規アカウント"
+   }
+  ]
+ },
+ {
+  "emoji": "✈",
+  "count": 5,
+  "files": 5,
+  "top_ctx": [
+   "Alldomesticcarriersonboard",
+   "Tourism",
+   "全航空会社を網羅",
+   "観光"
+  ],
+  "samples": [
+   {
+    "file": "blog/baidu-search-service-layer-booking-card-2026.html",
+    "cls": "stat-label",
+    "txt": "✈️ All domestic carriers onboard"
+   },
+   {
+    "file": "blog/chinese-consumers-decision-journey.html",
+    "cls": "journey-flow",
+    "txt": "✈️ Tourism"
+   },
+   {
+    "file": "ja/blog/baidu-search-service-layer-booking-card-2026.html",
+    "cls": "stat-label",
+    "txt": "✈️ 全航空会社を網羅"
+   }
+  ]
+ },
+ {
+  "emoji": "📺",
+  "count": 5,
+  "files": 5,
+  "top_ctx": [
+   "Unboxingandexperiencevideo",
+   "SearchAdsBrandZoneContentEcosystemDispla",
+   "開封・体験動画",
+   "検索広告ブランドゾーンコンテンツエコシステムディスプレイ＆ソーシャルAIツール"
+  ],
+  "samples": [
+   {
+    "file": "blog/china-gen-z-experience-spending-baidu-search-map-2026.html",
+    "cls": "stat-label",
+    "txt": "📺 Unboxing and experience video"
+   },
+   {
+    "file": "blog/chinese-consumers-decision-journey.html",
+    "cls": "platform-pills",
+    "txt": "🔍 Search Ads\n  🎯 Brand Zone\n  📚 Content Ecosystem\n  📺 Display & Social"
+   },
+   {
+    "file": "ja/blog/china-gen-z-experience-spending-baidu-search-map-2026.html",
+    "cls": "stat-label",
+    "txt": "📺 開封・体験動画"
+   }
+  ]
+ },
+ {
+  "emoji": "🧹",
+  "count": 5,
+  "files": 5,
+  "top_ctx": [
+   "プラットフォームのメンテナンス告知は、めったに注目されない。しかしBaiduが休",
+   "관련기사검색광고바이두,비활성계정키워드일괄삭제예정—광고주가알아야할사항바이두",
+   "관련기사검색광고바이두광고과금모델완벽정리:CPM,CPC,oCPM의차이와선택",
+   "관련기사검색광고바이두광고성과진단도구:캠페인이갑자기하락한이유를찾아드립니다B"
+  ],
+  "samples": [
+   {
+    "file": "ja/blog/baidu-inactive-keyword-cleanup-2025.html",
+    "cls": "container",
+    "txt": "プラットフォームのメンテナンス告知は、めったに注目されない。しかしBaiduが休眠アカウントのキーワードを一括削除すると発表したとき、そこに"
+   },
+   {
+    "file": "ko/blog/baidu-conflicting-negative-keywords-feature.html",
+    "cls": "container",
+    "txt": "관련 기사\n      \n        \n          검색 광고\n          🧹 바이두, 비활성 계정 키워드 일괄 삭"
+   },
+   {
+    "file": "ko/blog/baidu-inactive-keyword-cleanup-2025.html",
+    "cls": "stats-grid",
+    "txt": "🧹"
+   }
+  ]
+ },
+ {
+  "emoji": "🥈",
+  "count": 4,
+  "files": 4,
+  "top_ctx": [
+   "ERNIEBot(yiyan.baidu.com)DeepSeek(chat.d"
+  ],
+  "samples": [
+   {
+    "file": "china-geo.html",
+    "cls": "geo-platform-card",
+    "txt": "🥈"
+   },
+   {
+    "file": "blog/geo-monitoring-brand-ai-search.html",
+    "cls": "platform-pills",
+    "txt": "🥇 ERNIE Bot (yiyan.baidu.com)\n      🥈 DeepSeek (chat.deepseek.com)\n   "
+   },
+   {
+    "file": "ja/blog/geo-monitoring-brand-ai-search.html",
+    "cls": "platform-pills",
+    "txt": "🥇 ERNIE Bot (yiyan.baidu.com)\n      🥈 DeepSeek (chat.deepseek.com)\n   "
+   }
+  ]
+ },
+ {
+  "emoji": "🥉",
+  "count": 4,
+  "files": 4,
+  "top_ctx": [
+   "ERNIEBot(yiyan.baidu.com)DeepSeek(chat.d"
+  ],
+  "samples": [
+   {
+    "file": "china-geo.html",
+    "cls": "geo-platform-card",
+    "txt": "🥉"
+   },
+   {
+    "file": "blog/geo-monitoring-brand-ai-search.html",
+    "cls": "platform-pills",
+    "txt": "🥇 ERNIE Bot (yiyan.baidu.com)\n      🥈 DeepSeek (chat.deepseek.com)\n   "
+   },
+   {
+    "file": "ja/blog/geo-monitoring-brand-ai-search.html",
+    "cls": "platform-pills",
+    "txt": "🥇 ERNIE Bot (yiyan.baidu.com)\n      🥈 DeepSeek (chat.deepseek.com)\n   "
+   }
+  ]
+ },
+ {
+  "emoji": "💲",
+  "count": 4,
+  "files": 3,
+  "top_ctx": [
+   "WhatIsCPC(CostPerClick)?",
+   "CPC（クリック単価）とは？",
+   "관련기사검색광고바이두광고과금모델완벽정리:CPM,CPC,oCPM의차이와선택",
+   "CPC(클릭당비용)란?"
+  ],
+  "samples": [
+   {
+    "file": "blog/baidu-ppc-terms-explained.html",
+    "cls": "h2",
+    "txt": "💲 What Is CPC (Cost Per Click)?"
+   },
+   {
+    "file": "ja/blog/baidu-ppc-terms-explained.html",
+    "cls": "h2",
+    "txt": "💲 CPC（クリック単価）とは？"
+   },
+   {
+    "file": "ko/blog/baidu-ppc-terms-explained.html",
+    "cls": "container",
+    "txt": "관련 기사\n      \n        \n          검색 광고\n          📊 바이두 광고 과금 모델 완벽 정리: "
+   }
+  ]
+ },
+ {
+  "emoji": "✨",
+  "count": 4,
+  "files": 3,
+  "top_ctx": [
+   "VideoBestPracticesforBaiduSearch",
+   "百度検索広告の動画ベストプラクティス",
+   "관련기사시장인사이트바이두광고제작워크플로우간소화새로운크리에이티브업그레이드로",
+   "바이두검색용비디오모범사례"
+  ],
+  "samples": [
+   {
+    "file": "blog/baidu-search-ad-video-format-guide.html",
+    "cls": "h2",
+    "txt": "✨ Video Best Practices for Baidu Search"
+   },
+   {
+    "file": "ja/blog/baidu-search-ad-video-format-guide.html",
+    "cls": "h2",
+    "txt": "✨ 百度検索広告の動画ベストプラクティス"
+   },
+   {
+    "file": "ko/blog/baidu-search-ad-video-format-guide.html",
+    "cls": "container",
+    "txt": "관련 기사\n      \n        \n          시장 인사이트\n          ✨ 바이두 광고 제작 워크플로우 간소"
+   }
+  ]
+ },
+ {
+  "emoji": "👤",
+  "count": 4,
+  "files": 4,
+  "top_ctx": [
+   "Realuserreviews",
+   "WhoisSearching,andWhatTheyWant",
+   "実体験レビュー",
+   "실제후기"
+  ],
+  "samples": [
+   {
+    "file": "blog/china-gen-z-experience-spending-baidu-search-map-2026.html",
+    "cls": "stat-label",
+    "txt": "👤 Real user reviews"
+   },
+   {
+    "file": "blog/chinese-consumers-decision-journey.html",
+    "cls": "h2",
+    "txt": "👤 Who is Searching, and What They Want"
+   },
+   {
+    "file": "ja/blog/china-gen-z-experience-spending-baidu-search-map-2026.html",
+    "cls": "stat-label",
+    "txt": "👤 実体験レビュー"
+   }
+  ]
+ },
+ {
+  "emoji": "✗",
+  "count": 4,
+  "files": 4,
+  "top_ctx": [
+   "TraditionalChannelsLimitedhours,geograph",
+   "従来チャネル限られた時間と地理的リーチ遅いレポーティングキャンペーン途中の最適化",
+   "전통매체채널제한된운영시간,지역적도달범위느리고지연된보고캠페인중간에최적화어려"
+  ],
+  "samples": [
+   {
+    "file": "blog/digital-marketing-china.html",
+    "cls": "comparison-card traditional",
+    "txt": "✗ Traditional Channels\n            \n              Limited hours, geogr"
+   },
+   {
+    "file": "ja/blog/baidu-brand-protection-guide.html",
+    "cls": "check-no",
+    "txt": "✗"
+   },
+   {
+    "file": "ja/blog/digital-marketing-china.html",
+    "cls": "comparison-card traditional",
+    "txt": "✗ 従来チャネル\n            限られた時間と地理的リーチ遅いレポーティングキャンペーン途中の最適化が困難幅広いターゲティング、無"
+   }
+  ]
+ },
+ {
+  "emoji": "🕸",
+  "count": 3,
+  "files": 3,
+  "top_ctx": [
+   "BaiduKnowledgeGraphandEntitySEO:HowChine",
+   "百度ナレッジグラフ×エンティティSEO：中国のAIにブランドを認識させる方法Ba",
+   "바이두지식그래프×엔티티SEO:중국AI가브랜드를인식하게하는방법바이두지식그래"
+  ],
+  "samples": [
+   {
+    "file": "blog.html",
+    "cls": "blog-card-content",
+    "txt": "🕸️ Baidu Knowledge Graph and Entity SEO: How Chinese AI Models Find Yo"
+   },
+   {
+    "file": "ja/blog.html",
+    "cls": "blog-card-content",
+    "txt": "🕸️ 百度ナレッジグラフ×エンティティSEO：中国のAIにブランドを認識させる方法\n            Baiduのナレッジグラフとエン"
+   },
+   {
+    "file": "ko/blog.html",
+    "cls": "blog-card-content",
+    "txt": "🕸️ 바이두 지식 그래프 × 엔티티 SEO: 중국 AI가 브랜드를 인식하게 하는 방법\n            바이두 지식 그래프"
+   }
+  ]
+ },
+ {
+  "emoji": "📬",
+  "count": 3,
+  "files": 3,
+  "top_ctx": [
+   "GetinTouch",
+   "お問い合わせ",
+   "연락하기"
+  ],
+  "samples": [
+   {
+    "file": "contact.html",
+    "cls": "container",
+    "txt": "📬 Get in Touch"
+   },
+   {
+    "file": "ja/contact.html",
+    "cls": "container",
+    "txt": "📬 お問い合わせ"
+   },
+   {
+    "file": "ko/contact.html",
+    "cls": "container",
+    "txt": "📬 연락하기"
+   }
+  ]
+ },
+ {
+  "emoji": "🧾",
+  "count": 3,
+  "files": 3,
+  "top_ctx": [
+   "HowmuchdoesitcosttoopenaBaiduaccount?+Pr",
+   "百度アカウントの開設費用はいくらですか？+前払い広告費：最低2,400元サービス",
+   "Baidu계정개설비용은얼마입니까?+선불광고비:최소2,400위안.서비스수수"
+  ],
+  "samples": [
+   {
+    "file": "faq.html",
+    "cls": "faq-item",
+    "txt": "🧾 How much does it cost to open a Baidu account?\n          +\n        \n"
+   },
+   {
+    "file": "ja/faq.html",
+    "cls": "faq-item",
+    "txt": "🧾 百度アカウントの開設費用はいくらですか？\n          +\n        \n        \n          前払い広告費："
+   },
+   {
+    "file": "ko/faq.html",
+    "cls": "faq-item",
+    "txt": "🧾 Baidu 계정 개설 비용은 얼마입니까?\n          +\n        \n        \n          선불 광고"
+   }
+  ]
+ },
+ {
+  "emoji": "🚷",
+  "count": 3,
+  "files": 3,
+  "top_ctx": [
+   "WhatarecommonprohibitedwordsinBaiduads?+",
+   "百度広告でよくある禁止用語は何ですか？+以下のような絶対的表現を含む禁止用語がよ",
+   "Baidu광고에서흔히금지되는표현은무엇입니까?+흔한금지어는다음과같은절대적표"
+  ],
+  "samples": [
+   {
+    "file": "faq.html",
+    "cls": "faq-item",
+    "txt": "🚷 What are common prohibited words in Baidu ads?\n          +\n        \n"
+   },
+   {
+    "file": "ja/faq.html",
+    "cls": "faq-item",
+    "txt": "🚷 百度広告でよくある禁止用語は何ですか？\n          +\n        \n        \n          以下のような絶対"
+   },
+   {
+    "file": "ko/faq.html",
+    "cls": "faq-item",
+    "txt": "🚷 Baidu 광고에서 흔히 금지되는 표현은 무엇입니까?\n          +\n        \n        \n        "
+   }
+  ]
+ },
+ {
+  "emoji": "🏥",
+  "count": 3,
+  "files": 3,
+  "top_ctx": [
+   "Dohealthcare/financeindustrieshavespecia",
+   "医療・金融業界には特別な要件がありますか？+はい。医療や金融などの規制業界では以",
+   "의료·금융업종에특별한요건이있습니까?+네.의료·금융등규제대상업종은다음이필요"
+  ],
+  "samples": [
+   {
+    "file": "faq.html",
+    "cls": "faq-item",
+    "txt": "🏥 Do healthcare/finance industries have special requirements?\n        "
+   },
+   {
+    "file": "ja/faq.html",
+    "cls": "faq-item",
+    "txt": "🏥 医療・金融業界には特別な要件がありますか？\n          +\n        \n        \n          はい。 医療"
+   },
+   {
+    "file": "ko/faq.html",
+    "cls": "faq-item",
+    "txt": "🏥 의료·금융 업종에 특별한 요건이 있습니까?\n          +\n        \n        \n          네. 의"
+   }
+  ]
+ },
+ {
+  "emoji": "😊",
+  "count": 3,
+  "files": 3,
+  "top_ctx": [
+   "Dofeedadsfeelintrusiveandannoyusers?+The",
+   "フィード広告は邪魔に感じられ、ユーザーに不快感を与えませんか？+自然に溶け込みま",
+   "피드광고가사용자를방해하고짜증나게하지않습니까?+자연스럽게녹아듭니다.피드광고"
+  ],
+  "samples": [
+   {
+    "file": "faq.html",
+    "cls": "faq-item",
+    "txt": "😊 Do feed ads feel intrusive and annoy users?\n          +\n        \n   "
+   },
+   {
+    "file": "ja/faq.html",
+    "cls": "faq-item",
+    "txt": "😊 フィード広告は邪魔に感じられ、ユーザーに不快感を与えませんか？\n          +\n        \n        \n      "
+   },
+   {
+    "file": "ko/faq.html",
+    "cls": "faq-item",
+    "txt": "😊 피드 광고가 사용자를 방해하고 짜증나게 하지 않습니까?\n          +\n        \n        \n       "
+   }
+  ]
+ },
+ {
+  "emoji": "✏",
+  "count": 3,
+  "files": 3,
+  "top_ctx": [
+   "Canwedecidewhatgoesintothebrandzonedispl",
+   "ブランドゾーンの表示内容は自由に決められますか？後で変更する必要が生じた場合は？",
+   "브랜드존에표시할내용을직접정할수있습니까?나중에변경이필요하면어떻게합니까?+편"
+  ],
+  "samples": [
+   {
+    "file": "faq.html",
+    "cls": "faq-item",
+    "txt": "✏️ Can we decide what goes into the brand zone display? What if we nee"
+   },
+   {
+    "file": "ja/faq.html",
+    "cls": "faq-item",
+    "txt": "✏️ ブランドゾーンの表示内容は自由に決められますか？後で変更する必要が生じた場合は？\n          +\n        \n     "
+   },
+   {
+    "file": "ko/faq.html",
+    "cls": "faq-item",
+    "txt": "✏️ 브랜드 존에 표시할 내용을 직접 정할 수 있습니까? 나중에 변경이 필요하면 어떻게 합니까?\n          +\n    "
+   }
+  ]
+ },
+ {
+  "emoji": "🧲",
+  "count": 3,
+  "files": 3,
+  "top_ctx": [
+   "Myfeedadsarespendingthebudgetfastbutnotg",
+   "フィード広告の予算はすぐ消化されるのにリードが発生しません。何を確認すべきですか",
+   "피드광고가예산을빠르게소진하는데리드가생기지않습니다.무엇을봐야합니까?+전환없"
+  ],
+  "samples": [
+   {
+    "file": "faq.html",
+    "cls": "faq-item",
+    "txt": "🧲 My feed ads are spending the budget fast but not generating leads. W"
+   },
+   {
+    "file": "ja/faq.html",
+    "cls": "faq-item",
+    "txt": "🧲 フィード広告の予算はすぐ消化されるのにリードが発生しません。何を確認すべきですか？\n          +\n        \n     "
+   },
+   {
+    "file": "ko/faq.html",
+    "cls": "faq-item",
+    "txt": "🧲 피드 광고가 예산을 빠르게 소진하는데 리드가 생기지 않습니다. 무엇을 봐야 합니까?\n          +\n        \n"
+   }
+  ]
+ },
+ {
+  "emoji": "🙋",
+  "count": 3,
+  "files": 3,
+  "top_ctx": [
+   "Stillhavequestions?",
+   "まだ質問がありますか？",
+   "아직궁금하신가요?"
+  ],
+  "samples": [
+   {
+    "file": "faq.html",
+    "cls": "h2",
+    "txt": "Still have questions? 🙋"
+   },
+   {
+    "file": "ja/faq.html",
+    "cls": "h2",
+    "txt": "まだ質問がありますか？ 🙋"
+   },
+   {
+    "file": "ko/faq.html",
+    "cls": "h2",
+    "txt": "아직 궁금하신가요? 🙋"
+   }
+  ]
+ },
+ {
+  "emoji": "🔐",
+  "count": 3,
+  "files": 3,
+  "top_ctx": [
+   "TheWindowIsClosing",
+   "関連記事検索広告BaiduMCCアカウント：複数アカウント管理の完全ガイドMyC",
+   "윈도우가닫히고있습니다"
+  ],
+  "samples": [
+   {
+    "file": "blog/ai-assistants-vs-baidu.html",
+    "cls": "h2",
+    "txt": "🔐 The Window Is Closing"
+   },
+   {
+    "file": "ja/blog/baidu-ppc-account-status-guide.html",
+    "cls": "container",
+    "txt": "関連記事\n      \n        \n          検索広告\n          🖥️ Baidu MCCアカウント：複数アカウン"
+   },
+   {
+    "file": "ko/blog/ai-assistants-vs-baidu.html",
+    "cls": "h2",
+    "txt": "🔐 윈도우가 닫히고 있습니다"
+   }
+  ]
+ },
+ {
+  "emoji": "🪟",
+  "count": 3,
+  "files": 3,
+  "top_ctx": [
+   "TheTwo-WindowMoment",
+   "二重の窓",
+   "이중창구의순간"
+  ],
+  "samples": [
+   {
+    "file": "blog/ai-search-war-china-2026.html",
+    "cls": "h2",
+    "txt": "🪟 The Two-Window Moment"
+   },
+   {
+    "file": "ja/blog/ai-search-war-china-2026.html",
+    "cls": "h2",
+    "txt": "🪟 二重の窓"
+   },
+   {
+    "file": "ko/blog/ai-search-war-china-2026.html",
+    "cls": "h2",
+    "txt": "🪟 이중 창구의 순간"
+   }
+  ]
+ },
+ {
+  "emoji": "💥",
+  "count": 3,
+  "files": 3,
+  "top_ctx": [
+   "Tooktheadinterfaceitself",
+   "広告インターフェースそのものを奪った",
+   "광고인터페이스그자체를빼앗음"
+  ],
+  "samples": [
+   {
+    "file": "blog/baidu-2025-earnings-geo.html",
+    "cls": "wave-impact",
+    "txt": "💥 Took the ad interface itself"
+   },
+   {
+    "file": "ja/blog/baidu-2025-earnings-geo.html",
+    "cls": "wave-impact",
+    "txt": "💥 広告インターフェースそのものを奪った"
+   },
+   {
+    "file": "ko/blog/baidu-2025-earnings-geo.html",
+    "cls": "wave-impact",
+    "txt": "💥 광고 인터페이스 그 자체를 빼앗음"
+   }
+  ]
+ },
+ {
+  "emoji": "🌊",
+  "count": 3,
+  "files": 3,
+  "top_ctx": [
+   "TheTwoWavesThatKilledTraditionalSearchAd",
+   "従来型検索広告を殺した2つの波",
+   "전통검색광고를죽인두가지물결"
+  ],
+  "samples": [
+   {
+    "file": "blog/baidu-2025-earnings-geo.html",
+    "cls": "h2",
+    "txt": "🌊 The Two Waves That Killed Traditional Search Ads"
+   },
+   {
+    "file": "ja/blog/baidu-2025-earnings-geo.html",
+    "cls": "h2",
+    "txt": "🌊 従来型検索広告を殺した2つの波"
+   },
+   {
+    "file": "ko/blog/baidu-2025-earnings-geo.html",
+    "cls": "h2",
+    "txt": "🌊 전통 검색 광고를 죽인 두 가지 물결"
+   }
+  ]
+ },
+ {
+  "emoji": "🔮",
+  "count": 3,
+  "files": 3,
+  "top_ctx": [
+   "ReadingtheTeaLeavesonAIMonetization",
+   "AIマネタイズの兆候を読む",
+   "AI수익화의징후읽기"
+  ],
+  "samples": [
+   {
+    "file": "blog/baidu-2025-earnings-geo.html",
+    "cls": "h2",
+    "txt": "🔮 Reading the Tea Leaves on AI Monetization"
+   },
+   {
+    "file": "ja/blog/baidu-2025-earnings-geo.html",
+    "cls": "h2",
+    "txt": "🔮 AIマネタイズの兆候を読む"
+   },
+   {
+    "file": "ko/blog/baidu-2025-earnings-geo.html",
+    "cls": "h2",
+    "txt": "🔮 AI 수익화의 징후 읽기"
+   }
+  ]
+ },
+ {
+  "emoji": "🥊",
+  "count": 3,
+  "files": 3,
+  "top_ctx": [
+   "WhyBaiduBeatsSocialforLeadGen",
+   "リード獲得では百度がSNSより優位な理由",
+   "리드생성에서바이두가소셜을압도하는이유"
+  ],
+  "samples": [
+   {
+    "file": "blog/baidu-ads-foreign-business.html",
+    "cls": "h2",
+    "txt": "🥊 Why Baidu Beats Social for Lead Gen"
+   },
+   {
+    "file": "ja/blog/baidu-ads-foreign-business.html",
+    "cls": "h2",
+    "txt": "🥊 リード獲得では百度がSNSより優位な理由"
+   },
+   {
+    "file": "ko/blog/baidu-ads-foreign-business.html",
+    "cls": "h2",
+    "txt": "🥊 리드 생성에서 바이두가 소셜을 압도하는 이유"
+   }
+  ]
+ },
+ {
+  "emoji": "🎛",
+  "count": 3,
+  "files": 3,
+  "top_ctx": [
+   "One-clickvolumenowexistsonlyinsideAIMax",
+   "ワンクリック配信拡大はAIMaxの中にしか存在しなくなった",
+   "원클릭물량확대는이제AIMax안에만존재합니다"
+  ],
+  "samples": [
+   {
+    "file": "blog/baidu-aimax-one-click-volume-2026.html",
+    "cls": "h2",
+    "txt": "🎛️ One-click volume now exists only inside AIMax"
+   },
+   {
+    "file": "ja/blog/baidu-aimax-one-click-volume-2026.html",
+    "cls": "h2",
+    "txt": "🎛️ ワンクリック配信拡大は AIMax の中にしか存在しなくなった"
+   },
+   {
+    "file": "ko/blog/baidu-aimax-one-click-volume-2026.html",
+    "cls": "h2",
+    "txt": "🎛️ 원클릭 물량 확대는 이제 AIMax 안에만 존재합니다"
+   }
+  ]
+ },
+ {
+  "emoji": "🕐",
+  "count": 3,
+  "files": 3,
+  "top_ctx": [],
+  "samples": [
+   {
+    "file": "blog/baidu-feed-ads-history-operation-records-upgrade.html",
+    "cls": "container",
+    "txt": "🕐"
+   },
+   {
+    "file": "ja/blog/baidu-feed-ads-history-operation-records-upgrade.html",
+    "cls": "stat-card",
+    "txt": "🕐"
+   },
+   {
+    "file": "ko/blog/baidu-feed-ads-history-operation-records-upgrade.html",
+    "cls": "stat-card",
+    "txt": "🕐"
+   }
+  ]
+ },
+ {
+  "emoji": "📥",
+  "count": 3,
+  "files": 3,
+  "top_ctx": [
+   "블로그다른글피드광고바이두ServiceDirect:리드수집형신규광고유형검색"
+  ],
+  "samples": [
+   {
+    "file": "blog/baidu-feed-ads-history-operation-records-upgrade.html",
+    "cls": "result-feature",
+    "txt": "📥"
+   },
+   {
+    "file": "ja/blog/baidu-feed-ads-history-operation-records-upgrade.html",
+    "cls": "result-feature",
+    "txt": "📥"
+   },
+   {
+    "file": "ko/blog/baidu-marketing-product-updates-june-2026.html",
+    "cls": "container",
+    "txt": "블로그 다른 글\n      \n        \n          피드 광고\n          📥 바이두 Service Direc"
+   }
+  ]
+ },
+ {
+  "emoji": "🔷",
+  "count": 3,
+  "files": 3,
+  "top_ctx": [
+   "ExactPhrase",
+   "完全フレーズ"
+  ],
+  "samples": [
+   {
+    "file": "blog/baidu-keyword-match-types-guide.html",
+    "cls": "match-bar",
+    "txt": "🔷 Exact Phrase"
+   },
+   {
+    "file": "ja/blog/baidu-keyword-match-types-guide.html",
+    "cls": "match-bar",
+    "txt": "🔷 完全フレーズ"
+   },
+   {
+    "file": "ko/blog/baidu-keyword-match-types-guide.html",
+    "cls": "match-bar",
+    "txt": "🔷 Exact Phrase"
+   }
+  ]
+ },
+ {
+  "emoji": "🔶",
+  "count": 3,
+  "files": 3,
+  "top_ctx": [
+   "Phrase",
+   "フレーズ一致"
+  ],
+  "samples": [
+   {
+    "file": "blog/baidu-keyword-match-types-guide.html",
+    "cls": "match-bar",
+    "txt": "🔶 Phrase"
+   },
+   {
+    "file": "ja/blog/baidu-keyword-match-types-guide.html",
+    "cls": "match-bar",
+    "txt": "🔶 フレーズ一致"
+   },
+   {
+    "file": "ko/blog/baidu-keyword-match-types-guide.html",
+    "cls": "match-bar",
+    "txt": "🔶 Phrase"
+   }
+  ]
+ },
+ {
+  "emoji": "👀",
+  "count": 3,
+  "files": 3,
+  "top_ctx": [
+   "WhatOverseasAdvertisersShouldWatch",
+   "海外広告主が注目すべき3つのポイント",
+   "해외광고주가주목해야할세가지"
+  ],
+  "samples": [
+   {
+    "file": "blog/baidu-kunlunxin-ai-chip-ipo-2026.html",
+    "cls": "h2",
+    "txt": "👀 What Overseas Advertisers Should Watch"
+   },
+   {
+    "file": "ja/blog/baidu-kunlunxin-ai-chip-ipo-2026.html",
+    "cls": "h2",
+    "txt": "👀 海外広告主が注目すべき3つのポイント"
+   },
+   {
+    "file": "ko/blog/baidu-kunlunxin-ai-chip-ipo-2026.html",
+    "cls": "h2",
+    "txt": "👀 해외 광고주가 주목해야 할 세 가지"
+   }
+  ]
+ },
+ {
+  "emoji": "📂",
+  "count": 3,
+  "files": 3,
+  "top_ctx": [],
+  "samples": [
+   {
+    "file": "blog/baidu-ppc-terms-explained.html",
+    "cls": "tip-card",
+    "txt": "📂"
+   },
+   {
+    "file": "ja/blog/baidu-ppc-terms-explained.html",
+    "cls": "tip-card",
+    "txt": "📂"
+   },
+   {
+    "file": "ko/blog/baidu-ppc-terms-explained.html",
+    "cls": "tip-card",
+    "txt": "📂"
+   }
+  ]
+ },
+ {
+  "emoji": "🔻",
+  "count": 3,
+  "files": 3,
+  "top_ctx": [
+   "WhyAdsAreShrinking—ThreeForcesatWork",
+   "広告縮小の理由——働く三つの力",
+   "광고축소의이유—작동하는세가지힘"
+  ],
+  "samples": [
+   {
+    "file": "blog/baidu-q1-2026-ads-decline-ai-surge.html",
+    "cls": "h2",
+    "txt": "🔻 Why Ads Are Shrinking — Three Forces at Work"
+   },
+   {
+    "file": "ja/blog/baidu-q1-2026-ads-decline-ai-surge.html",
+    "cls": "h2",
+    "txt": "🔻 広告縮小の理由——働く三つの力"
+   },
+   {
+    "file": "ko/blog/baidu-q1-2026-ads-decline-ai-surge.html",
+    "cls": "h2",
+    "txt": "🔻 광고 축소의 이유 — 작동하는 세 가지 힘"
+   }
+  ]
+ },
+ {
+  "emoji": "💾",
+  "count": 3,
+  "files": 3,
+  "top_ctx": [],
+  "samples": [
+   {
+    "file": "blog/baidu-search-ad-video-format-guide.html",
+    "cls": "spec-row",
+    "txt": "💾"
+   },
+   {
+    "file": "ja/blog/baidu-search-ad-video-format-guide.html",
+    "cls": "spec-row",
+    "txt": "💾"
+   },
+   {
+    "file": "ko/blog/baidu-search-ad-video-format-guide.html",
+    "cls": "spec-row",
+    "txt": "💾"
+   }
+  ]
+ },
+ {
+  "emoji": "🔲",
+  "count": 3,
+  "files": 3,
+  "top_ctx": [],
+  "samples": [
+   {
+    "file": "blog/baidu-search-ad-video-format-guide.html",
+    "cls": "spec-row",
+    "txt": "🔲"
+   },
+   {
+    "file": "ja/blog/baidu-search-ad-video-format-guide.html",
+    "cls": "spec-row",
+    "txt": "🔲"
+   },
+   {
+    "file": "ko/blog/baidu-search-ad-video-format-guide.html",
+    "cls": "spec-row",
+    "txt": "🔲"
+   }
+  ]
+ },
+ {
+  "emoji": "🪥",
+  "count": 3,
+  "files": 3,
+  "top_ctx": [
+   "Toothpastebrandsallclaiming“No.1”",
+   "同時に「No.1」を主張した歯磨き粉ブランド",
+   "동시에'1위'를주장한치약브랜드"
+  ],
+  "samples": [
+   {
+    "file": "blog/china-ad-claim-compliance-2026.html",
+    "cls": "stat-label",
+    "txt": "🪥 Toothpaste brands all claiming “No.1”"
+   },
+   {
+    "file": "ja/blog/china-ad-claim-compliance-2026.html",
+    "cls": "stat-label",
+    "txt": "🪥 同時に「No.1」を主張した歯磨き粉ブランド"
+   },
+   {
+    "file": "ko/blog/china-ad-claim-compliance-2026.html",
+    "cls": "stat-label",
+    "txt": "🪥 동시에 '1위'를 주장한 치약 브랜드"
+   }
+  ]
+ },
+ {
+  "emoji": "📣",
+  "count": 3,
+  "files": 3,
+  "top_ctx": [
+   "KOLrecommendation",
+   "KOL推薦",
+   "KOL추천"
+  ],
+  "samples": [
+   {
+    "file": "blog/china-gen-z-experience-spending-baidu-search-map-2026.html",
+    "cls": "stat-label",
+    "txt": "📣 KOL recommendation"
+   },
+   {
+    "file": "ja/blog/china-gen-z-experience-spending-baidu-search-map-2026.html",
+    "cls": "stat-label",
+    "txt": "📣 KOL推薦"
+   },
+   {
+    "file": "ko/blog/china-gen-z-experience-spending-baidu-search-map-2026.html",
+    "cls": "stat-label",
+    "txt": "📣 KOL 추천"
+   }
+  ]
+ },
+ {
+  "emoji": "🏋",
+  "count": 3,
+  "files": 3,
+  "top_ctx": [
+   "Fitness,classes",
+   "運動・教室",
+   "운동기구"
+  ],
+  "samples": [
+   {
+    "file": "blog/china-gen-z-experience-spending-baidu-search-map-2026.html",
+    "cls": "stat-label",
+    "txt": "🏋 Fitness, classes"
+   },
+   {
+    "file": "ja/blog/china-gen-z-experience-spending-baidu-search-map-2026.html",
+    "cls": "stat-label",
+    "txt": "🏋 運動・教室"
+   },
+   {
+    "file": "ko/blog/china-gen-z-experience-spending-baidu-search-map-2026.html",
+    "cls": "stat-label",
+    "txt": "🏋 운동 기구"
+   }
+  ]
+ },
+ {
+  "emoji": "💄",
+  "count": 3,
+  "files": 3,
+  "top_ctx": [
+   "Skincare,aesthetics",
+   "スキンケア・美容",
+   "스킨케어"
+  ],
+  "samples": [
+   {
+    "file": "blog/china-gen-z-experience-spending-baidu-search-map-2026.html",
+    "cls": "stat-label",
+    "txt": "💄 Skincare, aesthetics"
+   },
+   {
+    "file": "ja/blog/china-gen-z-experience-spending-baidu-search-map-2026.html",
+    "cls": "stat-label",
+    "txt": "💄 スキンケア・美容"
+   },
+   {
+    "file": "ko/blog/china-gen-z-experience-spending-baidu-search-map-2026.html",
+    "cls": "stat-label",
+    "txt": "💄 스킨케어"
+   }
+  ]
+ },
+ {
+  "emoji": "🏩",
+  "count": 3,
+  "files": 3,
+  "top_ctx": [
+   "Collectibles",
+   "コレクション",
+   "컬렉터블"
+  ],
+  "samples": [
+   {
+    "file": "blog/china-gen-z-experience-spending-baidu-search-map-2026.html",
+    "cls": "stat-label",
+    "txt": "🏩 Collectibles"
+   },
+   {
+    "file": "ja/blog/china-gen-z-experience-spending-baidu-search-map-2026.html",
+    "cls": "stat-label",
+    "txt": "🏩 コレクション"
+   },
+   {
+    "file": "ko/blog/china-gen-z-experience-spending-baidu-search-map-2026.html",
+    "cls": "stat-label",
+    "txt": "🏩 컬렉터블"
+   }
+  ]
+ },
+ {
+  "emoji": "📎",
+  "count": 3,
+  "files": 3,
+  "top_ctx": [
+   "Notesonthesource",
+   "出典について",
+   "출처에관하여"
+  ],
+  "samples": [
+   {
+    "file": "blog/china-gen-z-experience-spending-baidu-search-map-2026.html",
+    "cls": "h2",
+    "txt": "📎 Notes on the source"
+   },
+   {
+    "file": "ja/blog/china-gen-z-experience-spending-baidu-search-map-2026.html",
+    "cls": "h2",
+    "txt": "📎 出典について"
+   },
+   {
+    "file": "ko/blog/china-gen-z-experience-spending-baidu-search-map-2026.html",
+    "cls": "h2",
+    "txt": "📎 출처에 관하여"
+   }
+  ]
+ },
+ {
+  "emoji": "📕",
+  "count": 3,
+  "files": 3,
+  "top_ctx": [
+   "BaiduSearch—high-intentcaptureDouyin—dis",
+   "百度検索—高意図の獲得抖音—発見と認知WeChat—エコシステムとミニプログラム",
+   "Baidu검색—고의도유입포착Douyin—발견및인지도WeChat—생태계및미"
+  ],
+  "samples": [
+   {
+    "file": "blog/china-internet-numbers-2025.html",
+    "cls": "platform-pills",
+    "txt": "🔍 Baidu Search — high-intent capture\n        🎵 Douyin — discovery & aw"
+   },
+   {
+    "file": "ja/blog/china-internet-numbers-2025.html",
+    "cls": "platform-pills",
+    "txt": "🔍 百度検索 — 高意図の獲得\n        🎵 抖音 — 発見と認知\n        💬 WeChat — エコシステムとミニプログラム"
+   },
+   {
+    "file": "ko/blog/china-internet-numbers-2025.html",
+    "cls": "platform-pills",
+    "txt": "🔍 Baidu 검색 — 고의도 유입 포착\n        🎵 Douyin — 발견 및 인지도\n        💬 WeChat — "
+   }
+  ]
+ },
+ {
+  "emoji": "💙",
+  "count": 3,
+  "files": 3,
+  "top_ctx": [
+   "WeChatPayAlipay"
+  ],
+  "samples": [
+   {
+    "file": "blog/china-internet-numbers-2025.html",
+    "cls": "platform-pills",
+    "txt": "💬 WeChat Pay\n        💙 Alipay"
+   },
+   {
+    "file": "ja/blog/china-internet-numbers-2025.html",
+    "cls": "platform-pills",
+    "txt": "💬 WeChat Pay\n        💙 Alipay"
+   },
+   {
+    "file": "ko/blog/china-internet-numbers-2025.html",
+    "cls": "platform-pills",
+    "txt": "💬 WeChat Pay\n        💙 Alipay"
+   }
+  ]
+ },
+ {
+  "emoji": "🚪",
+  "count": 3,
+  "files": 3,
+  "top_ctx": [
+   "Theclausesthatreadasanopeningforoverseas",
+   "海外ブランドへの追い風と読める条項",
+   "해외브랜드에게기회로읽히는조항"
+  ],
+  "samples": [
+   {
+    "file": "blog/china-quality-ecommerce-notice-2026.html",
+    "cls": "h2",
+    "txt": "🚪 The clauses that read as an opening for overseas brands"
+   },
+   {
+    "file": "ja/blog/china-quality-ecommerce-notice-2026.html",
+    "cls": "h2",
+    "txt": "🚪 海外ブランドへの追い風と読める条項"
+   },
+   {
+    "file": "ko/blog/china-quality-ecommerce-notice-2026.html",
+    "cls": "h2",
+    "txt": "🚪 해외 브랜드에게 기회로 읽히는 조항"
+   }
+  ]
+ },
+ {
+  "emoji": "🟣",
+  "count": 3,
+  "files": 3,
+  "top_ctx": [
+   "oCPM:YourConversationWiththeSystem",
+   "oCPM：システムとの対話",
+   "oCPM:시스템과의대화"
+  ],
+  "samples": [
+   {
+    "file": "blog/cpm-ocpm-ecpm-explained.html",
+    "cls": "h2",
+    "txt": "🟣 oCPM: Your Conversation With the System"
+   },
+   {
+    "file": "ja/blog/cpm-ocpm-ecpm-explained.html",
+    "cls": "h2",
+    "txt": "🟣 oCPM：システムとの対話"
+   },
+   {
+    "file": "ko/blog/cpm-ocpm-ecpm-explained.html",
+    "cls": "h2",
+    "txt": "🟣 oCPM: 시스템과의 대화"
+   }
+  ]
+ },
+ {
+  "emoji": "💹",
+  "count": 3,
+  "files": 3,
+  "top_ctx": [
+   "PeakOutputPriceHike",
+   "ピーク時出力価格の値上げ",
+   "피크출력가격인상"
+  ],
+  "samples": [
+   {
+    "file": "blog/deepseek-api-price-hike-2026.html",
+    "cls": "stat-label",
+    "txt": "💹 Peak Output Price Hike"
+   },
+   {
+    "file": "ja/blog/deepseek-api-price-hike-2026.html",
+    "cls": "stat-label",
+    "txt": "💹 ピーク時出力価格の値上げ"
+   },
+   {
+    "file": "ko/blog/deepseek-api-price-hike-2026.html",
+    "cls": "stat-label",
+    "txt": "💹 피크 출력 가격 인상"
+   }
+  ]
+ },
+ {
+  "emoji": "📑",
+  "count": 3,
+  "files": 3,
+  "top_ctx": [
+   "OwnContentorLicensedSoftware?Delivery=Ci",
+   "自社公開かソフトライセンスか？納品=引用数、公開数ではないコンプライアンスリスク",
+   "자체게시인가소프트웨어라이선스인가?납품=인용수,게시수아님컴플라이언스리스크서"
+  ],
+  "samples": [
+   {
+    "file": "blog/geo-industry-crackdown-25k-2026.html",
+    "cls": "platform-pills",
+    "txt": "🖥️ Own Content or Licensed Software?\n      📑 Delivery = Citations, Not"
+   },
+   {
+    "file": "ja/blog/geo-industry-crackdown-25k-2026.html",
+    "cls": "platform-pills",
+    "txt": "🖥️ 自社公開かソフトライセンスか？\n      📑 納品=引用数、公開数ではない\n      ⚖️ コンプライアンスリスクを書面で\n   "
+   },
+   {
+    "file": "ko/blog/geo-industry-crackdown-25k-2026.html",
+    "cls": "platform-pills",
+    "txt": "🖥️ 자체 게시인가 소프트웨어 라이선스인가?\n      📑 납품=인용 수, 게시 수 아님\n      ⚖️ 컴플라이언스 리스크 "
+   }
+  ]
+ },
+ {
+  "emoji": "🪆",
+  "count": 3,
+  "files": 3,
+  "top_ctx": [
+   "The\"Matryoshka\"BusinessModel",
+   "「マトリョーシカ型」ビジネスモデル",
+   "'마트료시카형'비즈니스모델"
+  ],
+  "samples": [
+   {
+    "file": "blog/geo-industry-crackdown-25k-2026.html",
+    "cls": "h2",
+    "txt": "🪆 The \"Matryoshka\" Business Model"
+   },
+   {
+    "file": "ja/blog/geo-industry-crackdown-25k-2026.html",
+    "cls": "h2",
+    "txt": "🪆 「マトリョーシカ型」ビジネスモデル"
+   },
+   {
+    "file": "ko/blog/geo-industry-crackdown-25k-2026.html",
+    "cls": "h2",
+    "txt": "🪆 '마트료시카형' 비즈니스 모델"
+   }
+  ]
+ },
+ {
+  "emoji": "♻",
+  "count": 3,
+  "files": 3,
+  "top_ctx": [
+   "TheRecovery—WhoCameBackandWhoDidn't",
+   "回復——誰が戻り、誰が戻らなかったか",
+   "회복—누가돌아왔고누가돌아오지않았나"
+  ],
+  "samples": [
+   {
+    "file": "blog/geo-stress-test-doubao-july-2026.html",
+    "cls": "h2",
+    "txt": "♻️ The Recovery — Who Came Back and Who Didn't"
+   },
+   {
+    "file": "ja/blog/geo-stress-test-doubao-july-2026.html",
+    "cls": "h2",
+    "txt": "♻️ 回復——誰が戻り、誰が戻らなかったか"
+   },
+   {
+    "file": "ko/blog/geo-stress-test-doubao-july-2026.html",
+    "cls": "h2",
+    "txt": "♻️ 회복 — 누가 돌아왔고 누가 돌아오지 않았나"
+   }
+  ]
+ },
+ {
+  "emoji": "👟",
+  "count": 3,
+  "files": 3,
+  "top_ctx": [
+   "Footwearshare",
+   "靴の比率",
+   "신발비중"
+  ],
+  "samples": [
+   {
+    "file": "blog/poizon-authentication-data-china-trust-2026.html",
+    "cls": "stat-label",
+    "txt": "👟 Footwear share"
+   },
+   {
+    "file": "ja/blog/poizon-authentication-data-china-trust-2026.html",
+    "cls": "stat-label",
+    "txt": "👟 靴の比率"
+   },
+   {
+    "file": "ko/blog/poizon-authentication-data-china-trust-2026.html",
+    "cls": "stat-label",
+    "txt": "👟 신발 비중"
+   }
+  ]
+ },
+ {
+  "emoji": "🚙",
+  "count": 3,
+  "files": 3,
+  "top_ctx": [
+   "VehicleModelsCovered",
+   "対象車種",
+   "대상차종"
+  ],
+  "samples": [
+   {
+    "file": "blog/tesla-doubao-in-car-ai-entry-2026.html",
+    "cls": "stat-label",
+    "txt": "🚙 Vehicle Models Covered"
+   },
+   {
+    "file": "ja/blog/tesla-doubao-in-car-ai-entry-2026.html",
+    "cls": "stat-label",
+    "txt": "🚙 対象車種"
+   },
+   {
+    "file": "ko/blog/tesla-doubao-in-car-ai-entry-2026.html",
+    "cls": "stat-label",
+    "txt": "🚙 대상 차종"
+   }
+  ]
+ },
+ {
+  "emoji": "📲",
+  "count": 2,
+  "files": 2,
+  "top_ctx": [
+   "Phase2:LandingPageandCampaignBuild(Weeks",
+   "페이즈2:랜딩페이지및캠페인구축(3~6주차)"
+  ],
+  "samples": [
+   {
+    "file": "blog/b2b-manufacturer-baidu-case-study.html",
+    "cls": "h2",
+    "txt": "📲 Phase 2: Landing Page and Campaign Build (Weeks 3–6)"
+   },
+   {
+    "file": "ko/blog/b2b-manufacturer-baidu-case-study.html",
+    "cls": "h2",
+    "txt": "📲 페이즈 2: 랜딩 페이지 및 캠페인 구축 (3~6주차)"
+   }
+  ]
+ },
+ {
+  "emoji": "🏪",
+  "count": 2,
+  "files": 2,
+  "top_ctx": [
+   "1.로컬비즈니스의\"순풍\"—고객의검색에서시작된다"
+  ],
+  "samples": [
+   {
+    "file": "blog/baidu-landing-page-audit-rejection-reasons.html",
+    "cls": "page-type-card",
+    "txt": "🏪"
+   },
+   {
+    "file": "ko/blog/baidu-2026-new-opportunities.html",
+    "cls": "h2",
+    "txt": "🏪 1. 로컬 비즈니스의 \"순풍\" — 고객의 검색에서 시작된다"
+   }
+  ]
+ },
+ {
+  "emoji": "🎞",
+  "count": 2,
+  "files": 2,
+  "top_ctx": [],
+  "samples": [
+   {
+    "file": "blog/baidu-paid-search-video-ads.html",
+    "cls": "stat-card",
+    "txt": "🎞️"
+   },
+   {
+    "file": "ko/blog/baidu-paid-search-video-ads.html",
+    "cls": "stat-card",
+    "txt": "🎞️"
+   }
+  ]
+ },
+ {
+  "emoji": "🤫",
+  "count": 2,
+  "files": 1,
+  "top_ctx": [
+   "아무도말하지않는B2B트래픽문제BPP에서만나는B2B마케팅책임자들은대부분같은",
+   "아무도말하지않는B2B트래픽문제"
+  ],
+  "samples": [
+   {
+    "file": "ko/blog/why-b2b-baidu-search.html",
+    "cls": "container",
+    "txt": "🤫 아무도 말하지 않는 B2B 트래픽 문제\n\nBPP에서 만나는 B2B 마케팅 책임자들은 대부분 같은 불만을 이야기합니다. \"링"
+   },
+   {
+    "file": "ko/blog/why-b2b-baidu-search.html",
+    "cls": "h2",
+    "txt": "🤫 아무도 말하지 않는 B2B 트래픽 문제"
+   }
+  ]
+ },
+ {
+  "emoji": "💼",
+  "count": 1,
+  "files": 1,
+  "top_ctx": [
+   "代理店を利用するとスケジュールはどう変わるか"
+  ],
+  "samples": [
+   {
+    "file": "ja/blog/baidu-brand-protection-guide.html",
+    "cls": "h2",
+    "txt": "💼 代理店を利用するとスケジュールはどう変わるか"
+   }
+  ]
+ },
+ {
+  "emoji": "📘",
+  "count": 1,
+  "files": 1,
+  "top_ctx": [
+   "관련기사플랫폼바이두MCC계정:여러바이두PPC계정을한곳에서관리하는완전가이드"
+  ],
+  "samples": [
+   {
+    "file": "ko/blog/2020-baidu-b2b-industry-insights.html",
+    "cls": "container",
+    "txt": "관련 기사\n    \n      \n      \n        플랫폼\n        🗂️ 바이두 MCC 계정: 여러 바이두 PPC"
+   }
+  ]
+ },
+ {
+  "emoji": "🏦",
+  "count": 1,
+  "files": 1,
+  "top_ctx": [],
+  "samples": [
+   {
+    "file": "ko/blog/ai-marketing-whitepapers-2026-baidu-insights.html",
+    "cls": "stat-card",
+    "txt": "🏦"
+   }
+  ]
+ },
+ {
+  "emoji": "🌟",
+  "count": 1,
+  "files": 1,
+  "top_ctx": [
+   "들어가며"
+  ],
+  "samples": [
+   {
+    "file": "ko/blog/baidu-2026-new-opportunities.html",
+    "cls": "h2",
+    "txt": "🌟 들어가며"
+   }
+  ]
+ }
+]
