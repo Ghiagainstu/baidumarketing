@@ -424,7 +424,11 @@
       .footer-top { grid-template-columns: 1fr; }
       .footer-bottom { flex-direction: column; text-align: center; }
     }
-  </style>
+  
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
+</style>
 
   <script type="application/ld+json">
 {
@@ -540,19 +544,19 @@
   <div class="container">
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 32px; text-align: center;">
       <div>
-        <div style="font-size: 2.2rem; font-weight: 800; color: var(--blue); line-height: 1;">💰 <span class="counter" data-target="200">0</span>+</div>
+        <div style="font-size: 2.2rem; font-weight: 800; color: var(--blue); line-height: 1;"><img class="bpp-icon" src="/assets/icons/coins.svg" alt="" aria-hidden="true"> <span class="counter" data-target="200">0</span>+</div>
         <div style="font-size: .9rem; color: var(--gray-600); margin-top: 8px; font-weight: 500;">Accounts Opened</div>
       </div>
       <div>
-        <div style="font-size: 2.2rem; font-weight: 800; color: var(--blue); line-height: 1;">📊 $<span class="counter" data-target="50">0</span>M+</div>
+        <div style="font-size: 2.2rem; font-weight: 800; color: var(--blue); line-height: 1;"><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"> $<span class="counter" data-target="50">0</span>M+</div>
         <div style="font-size: .9rem; color: var(--gray-600); margin-top: 8px; font-weight: 500;">Ad Spend Managed</div>
       </div>
       <div>
-        <div style="font-size: 2.2rem; font-weight: 800; color: var(--blue); line-height: 1;">🤖 <span class="counter" data-target="30">0</span>%</div>
+        <div style="font-size: 2.2rem; font-weight: 800; color: var(--blue); line-height: 1;"><img class="bpp-icon" src="/assets/icons/bot.svg" alt="" aria-hidden="true"> <span class="counter" data-target="30">0</span>%</div>
         <div style="font-size: .9rem; color: var(--gray-600); margin-top: 8px; font-weight: 500;">Average Cost Reduction</div>
       </div>
       <div>
-        <div style="font-size: 2.2rem; font-weight: 800; color: var(--blue); line-height: 1;">⚡ <span class="counter" data-target="72">0</span>hr</div>
+        <div style="font-size: 2.2rem; font-weight: 800; color: var(--blue); line-height: 1;"><img class="bpp-icon" src="/assets/icons/zap.svg" alt="" aria-hidden="true"> <span class="counter" data-target="72">0</span>hr</div>
         <div style="font-size: .9rem; color: var(--gray-600); margin-top: 8px; font-weight: 500;">Average Setup Time</div>
       </div>
     </div>
@@ -565,7 +569,7 @@
 
       <div class="pricing-card">
         <div class="pricing-tier">One-Time</div>
-        <div class="pricing-name">💰 Account Opening</div>
+        <div class="pricing-name"><img class="bpp-icon" src="/assets/icons/coins.svg" alt="" aria-hidden="true"> Account Opening</div>
         <div class="pricing-price">
           <div class="pricing-amount"><sup>$</sup>100<span style="font-size:1.4rem;font-weight:500">+</span></div>
           <div class="pricing-note">One-time setup fee, per account</div>
@@ -584,7 +588,7 @@
       <div class="pricing-card featured">
         <div class="pricing-badge">Most Popular</div>
         <div class="pricing-tier">Ongoing</div>
-        <div class="pricing-name">💳 Budget Top-Up</div>
+        <div class="pricing-name"><img class="bpp-icon" src="/assets/icons/credit-card.svg" alt="" aria-hidden="true"> Budget Top-Up</div>
         <div class="pricing-price">
           <div class="pricing-amount"><span style="font-size:1.6rem;font-weight:600">From </span>2.5%</div>
           <div class="pricing-note">Of deposit amount · Tiered rates available</div>
@@ -602,7 +606,7 @@
 
       <div class="pricing-card">
         <div class="pricing-tier">Monthly Service · AI-Powered</div>
-        <div class="pricing-name">🤖 Campaign Management</div>
+        <div class="pricing-name"><img class="bpp-icon" src="/assets/icons/bot.svg" alt="" aria-hidden="true"> Campaign Management</div>
         <div class="pricing-price">
           <div class="pricing-amount"><span style="font-size:1.6rem;font-weight:600">From </span>6%</div>
           <div class="pricing-note">Of monthly ad spend · Lowest in the market</div>
@@ -634,7 +638,7 @@
     <div class="faq-mini-list">
       <div class="faq-item">
         <button class="faq-question">
-          💰 Are there fees besides the advertising budget?
+          <img class="bpp-icon" src="/assets/icons/coins.svg" alt="" aria-hidden="true"> Are there fees besides the advertising budget?
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -643,7 +647,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          💳 What is the minimum top-up amount?
+          <img class="bpp-icon" src="/assets/icons/credit-card.svg" alt="" aria-hidden="true"> What is the minimum top-up amount?
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -652,7 +656,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          🔓 How much does it cost to open a Baidu account?
+          <img class="bpp-icon" src="/assets/icons/unlock.svg" alt="" aria-hidden="true"> How much does it cost to open a Baidu account?
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -671,7 +675,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          📊 How much does each click cost?
+          <img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"> How much does each click cost?
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -686,7 +690,7 @@
 <!-- CTA -->
 <section style="background: linear-gradient(135deg, var(--blue) 0%, var(--blue-dark) 100%); color: #fff; text-align: center;">
   <div class="container">
-    <h2 style="font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 800; margin-bottom: 16px;">📝 Need a Custom Quote?</h2>
+    <h2 style="font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 800; margin-bottom: 16px;"><img class="bpp-icon" src="/assets/icons/file-text.svg" alt="" aria-hidden="true"> Need a Custom Quote?</h2>
     <p style="font-size: 1.05rem; opacity: .85; max-width: 500px; margin: 0 auto 32px; line-height: 1.7;">Enterprise budgets over $50,000/month get custom pricing. Let's talk.</p>
     <a href="/contact" class="btn-pricing primary" style="background: #fff; color: var(--blue); max-width: 280px; margin: 0 auto; box-shadow: 0 4px 14px rgba(0,0,0,.2);">Get a Custom Quote →</a>
   </div>

@@ -427,7 +427,11 @@
       .footer-top { grid-template-columns: 1fr; }
       .footer-bottom { flex-direction: column; text-align: center; }
     }
-  </style>
+  
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
+</style>
 
   <script type="application/ld+json">
 {
@@ -1000,7 +1004,7 @@
   <div class="container">
     <div class="breadcrumb"><a href="/ja">ホーム</a> / よくある質問</div>
     <div class="hero-badge" style="margin-bottom:16px;">59件の質問に回答済み</div>
-    <h1>Baidu SEM <em>よくある質問</em> 💡</h1>
+    <h1>Baidu SEM <em>よくある質問</em> <img class="bpp-icon" src="/assets/icons/lightbulb.svg" alt="" aria-hidden="true"></h1>
     <p>アカウント開設からoCPC最適化まで、海外企業が百度広告を運用するために必要なすべてを、わかりやすく解説します。</p>
   </div>
 </section>
@@ -1009,7 +1013,7 @@
   <div class="container">
     <div class="section-header center">
       <div class="section-label">59件の質問に回答済み</div>
-      <h2 class="section-title">よくある質問 ❓</h2>
+      <h2 class="section-title">よくある質問 <img class="bpp-icon" src="/assets/icons/question.svg" alt="" aria-hidden="true"></h2>
     </div>
 
     <!-- Category: アカウントと開設 -->
@@ -1020,7 +1024,7 @@
     <div class="faq-list">
       <div class="faq-item">
         <button class="faq-question">
-          🏢 中国国内企業でなくても百度アカウントを開設できますか？
+          <img class="bpp-icon" src="/assets/icons/building.svg" alt="" aria-hidden="true"> 中国国内企業でなくても百度アカウントを開設できますか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1029,7 +1033,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          🔄 海外企業と中国国内企業の百度アカウントに違いはありますか？
+          <img class="bpp-icon" src="/assets/icons/refresh-cw.svg" alt="" aria-hidden="true"> 海外企業と中国国内企業の百度アカウントに違いはありますか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1038,7 +1042,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          📋 百度アカウント開設に必要な書類は何ですか？
+          <img class="bpp-icon" src="/assets/icons/clipboard-list.svg" alt="" aria-hidden="true"> 百度アカウント開設に必要な書類は何ですか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1057,7 +1061,7 @@
     <div class="faq-list">
       <div class="faq-item">
         <button class="faq-question">
-          💰 広告予算以外に費用はかかりますか？
+          <img class="bpp-icon" src="/assets/icons/coins.svg" alt="" aria-hidden="true"> 広告予算以外に費用はかかりますか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1066,7 +1070,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          💳 最低チャージ額はいくらですか？
+          <img class="bpp-icon" src="/assets/icons/credit-card.svg" alt="" aria-hidden="true"> 最低チャージ額はいくらですか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1075,7 +1079,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          🧾 百度アカウントの開設費用はいくらですか？
+          <img class="bpp-icon" src="/assets/icons/receipt.svg" alt="" aria-hidden="true"> 百度アカウントの開設費用はいくらですか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1094,7 +1098,7 @@
     <div class="faq-list">
       <div class="faq-item">
         <button class="faq-question">
-          🚫 百度は後払いに対応していますか？
+          <img class="bpp-icon" src="/assets/icons/ban.svg" alt="" aria-hidden="true"> 百度は後払いに対応していますか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1103,7 +1107,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          🧮 百度広告の課金方式はどのようになっていますか？
+          <img class="bpp-icon" src="/assets/icons/calculator.svg" alt="" aria-hidden="true"> 百度広告の課金方式はどのようになっていますか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1112,7 +1116,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          📊 1クリックあたりの費用は？最低月額予算はいくらですか？
+          <img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"> 1クリックあたりの費用は？最低月額予算はいくらですか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1131,7 +1135,7 @@
     <div class="faq-list">
       <div class="faq-item">
         <button class="faq-question">
-          ⛔ アカウントが「審査不合格」と表示されている場合、広告配信できますか？
+          <img class="bpp-icon" src="/assets/icons/no-entry.svg" alt="" aria-hidden="true"> アカウントが「審査不合格」と表示されている場合、広告配信できますか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1140,7 +1144,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          🚩 広告が却下される主な理由は何ですか？
+          <img class="bpp-icon" src="/assets/icons/flag.svg" alt="" aria-hidden="true"> 広告が却下される主な理由は何ですか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1149,7 +1153,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          🚷 百度広告でよくある禁止用語は何ですか？
+          <img class="bpp-icon" src="/assets/icons/no-pedestrian.svg" alt="" aria-hidden="true"> 百度広告でよくある禁止用語は何ですか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1158,7 +1162,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          🔧 広告審査に不合格となった場合、どうすればいいですか？
+          <img class="bpp-icon" src="/assets/icons/wrench.svg" alt="" aria-hidden="true"> 広告審査に不合格となった場合、どうすればいいですか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1167,7 +1171,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          🏥 医療・金融業界には特別な要件がありますか？
+          <img class="bpp-icon" src="/assets/icons/hospital.svg" alt="" aria-hidden="true"> 医療・金融業界には特別な要件がありますか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1186,7 +1190,7 @@
     <div class="faq-list">
       <div class="faq-item">
         <button class="faq-question">
-          🎯 フィード広告はユーザーに能動的にプッシュされるので、無関係なトラフィックが大量に来ませんか？
+          <img class="bpp-icon" src="/assets/icons/target.svg" alt="" aria-hidden="true"> フィード広告はユーザーに能動的にプッシュされるので、無関係なトラフィックが大量に来ませんか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1195,7 +1199,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          📉 予算が少ないのですが、フィード広告の参入障壁は高いですか？
+          <img class="bpp-icon" src="/assets/icons/trending-down.svg" alt="" aria-hidden="true"> 予算が少ないのですが、フィード広告の参入障壁は高いですか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1204,7 +1208,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          👥 チームにクリエイティブやキャンペーン管理ができる人がいません。それでもフィード広告を配信できますか？
+          <img class="bpp-icon" src="/assets/icons/users.svg" alt="" aria-hidden="true"> チームにクリエイティブやキャンペーン管理ができる人がいません。それでもフィード広告を配信できますか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1213,7 +1217,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          😊 フィード広告は邪魔に感じられ、ユーザーに不快感を与えませんか？
+          <img class="bpp-icon" src="/assets/icons/smile.svg" alt="" aria-hidden="true"> フィード広告は邪魔に感じられ、ユーザーに不快感を与えませんか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1222,7 +1226,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          📈 フィード広告が効果を上げているかどうか、どうやって確認できますか？データは実際に見られますか？
+          <img class="bpp-icon" src="/assets/icons/trending-up.svg" alt="" aria-hidden="true"> フィード広告が効果を上げているかどうか、どうやって確認できますか？データは実際に見られますか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1231,7 +1235,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          🎯 当社の業界はニッチなオーディエンスですが、フィード広告で適切な人にリーチできますか？
+          <img class="bpp-icon" src="/assets/icons/target.svg" alt="" aria-hidden="true"> 当社の業界はニッチなオーディエンスですが、フィード広告で適切な人にリーチできますか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1240,7 +1244,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          🤖 フィード広告の自動ターゲティングはどのように機能しますか？
+          <img class="bpp-icon" src="/assets/icons/bot.svg" alt="" aria-hidden="true"> フィード広告の自動ターゲティングはどのように機能しますか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1249,7 +1253,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          🎨 フィード広告のクリエイティブを最適化するには？
+          <img class="bpp-icon" src="/assets/icons/palette.svg" alt="" aria-hidden="true"> フィード広告のクリエイティブを最適化するには？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1277,7 +1281,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          💸 ブランドゾーンは高額ですか？中小企業でも利用できますか？
+          <img class="bpp-icon" src="/assets/icons/money-with-wings.svg" alt="" aria-hidden="true"> ブランドゾーンは高額ですか？中小企業でも利用できますか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1286,7 +1290,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          🎯 ブランドゾーンでターゲット顧客にだけリーチできますか？無駄なインプレッションは多くなりませんか？
+          <img class="bpp-icon" src="/assets/icons/target.svg" alt="" aria-hidden="true"> ブランドゾーンでターゲット顧客にだけリーチできますか？無駄なインプレッションは多くなりませんか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1295,7 +1299,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          ✏️ ブランドゾーンの表示内容は自由に決められますか？後で変更する必要が生じた場合は？
+          <img class="bpp-icon" src="/assets/icons/pencil.svg" alt="" aria-hidden="true"> ブランドゾーンの表示内容は自由に決められますか？後で変更する必要が生じた場合は？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1304,7 +1308,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          📊 ブランドゾーンが実際にブランドに役立っているかどうか、どう測定すればいいですか？
+          <img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"> ブランドゾーンが実際にブランドに役立っているかどうか、どう測定すればいいですか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1313,7 +1317,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          🛠️ ブランドゾーンを利用したことがありません。デザインや運用を自社で行う必要がありますか？
+          <img class="bpp-icon" src="/assets/icons/tools.svg" alt="" aria-hidden="true"> ブランドゾーンを利用したことがありません。デザインや運用を自社で行う必要がありますか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1332,7 +1336,7 @@
     <div class="faq-list">
       <div class="faq-item">
         <button class="faq-question">
-          🤖 oCPCとは何ですか？手動入札とどう違いますか？
+          <img class="bpp-icon" src="/assets/icons/bot.svg" alt="" aria-hidden="true"> oCPCとは何ですか？手動入札とどう違いますか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1341,7 +1345,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          📏 oCPCが正常に機能するには、どのくらいのコンバージョン数が必要ですか？
+          <img class="bpp-icon" src="/assets/icons/measure.svg" alt="" aria-hidden="true"> oCPCが正常に機能するには、どのくらいのコンバージョン数が必要ですか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1350,7 +1354,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          🔄 oCPCの第1段階から進まないのはなぜですか？
+          <img class="bpp-icon" src="/assets/icons/refresh-cw.svg" alt="" aria-hidden="true"> oCPCの第1段階から進まないのはなぜですか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1359,7 +1363,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          ⚠️ 広告費がoCPCの目標値を超えています。何を確認すべきですか？
+          <img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"> 広告費がoCPCの目標値を超えています。何を確認すべきですか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1368,7 +1372,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          🛡️ oCPCで無効なリードが発生した場合はどうなりますか？
+          <img class="bpp-icon" src="/assets/icons/shield.svg" alt="" aria-hidden="true"> oCPCで無効なリードが発生した場合はどうなりますか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1377,7 +1381,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          🔗 oCPCのコンバージョン数が自社CRMのデータと一致しません。なぜですか？
+          <img class="bpp-icon" src="/assets/icons/link.svg" alt="" aria-hidden="true"> oCPCのコンバージョン数が自社CRMのデータと一致しません。なぜですか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1386,7 +1390,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          💡 共有予算とは何ですか？いつ使うべきですか？
+          <img class="bpp-icon" src="/assets/icons/lightbulb.svg" alt="" aria-hidden="true"> 共有予算とは何ですか？いつ使うべきですか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1405,7 +1409,7 @@
     <div class="faq-list">
       <div class="faq-item">
         <button class="faq-question">
-          🔍 広告は表示されているのに誰もコンバージョンしません。最初に何を確認すべきですか？
+          <img class="bpp-icon" src="/assets/icons/search.svg" alt="" aria-hidden="true"> 広告は表示されているのに誰もコンバージョンしません。最初に何を確認すべきですか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1414,7 +1418,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          📈 キーワード入札額は高いのに広告が表示されません。なぜですか？
+          <img class="bpp-icon" src="/assets/icons/trending-up.svg" alt="" aria-hidden="true"> キーワード入札額は高いのに広告が表示されません。なぜですか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1423,7 +1427,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          📉 何も変更していないのに、広告費が前月比15～20%増加しました。何が起きているのでしょうか？
+          <img class="bpp-icon" src="/assets/icons/trending-down.svg" alt="" aria-hidden="true"> 何も変更していないのに、広告費が前月比15～20%増加しました。何が起きているのでしょうか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1432,7 +1436,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          📊 インプレッションが少なく、クリックもわずかです。ボリュームを増やすには？
+          <img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"> インプレッションが少なく、クリックもわずかです。ボリュームを増やすには？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1441,7 +1445,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          🛡️ クリック詐欺や競合によるクリック攻撃からどう守ればいいですか？
+          <img class="bpp-icon" src="/assets/icons/shield.svg" alt="" aria-hidden="true"> クリック詐欺や競合によるクリック攻撃からどう守ればいいですか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1450,7 +1454,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          🌐 百度SEMはGoogle広告とどう違いますか？Googleの戦略をそのまま流用できますか？
+          <img class="bpp-icon" src="/assets/icons/globe.svg" alt="" aria-hidden="true"> 百度SEMはGoogle広告とどう違いますか？Googleの戦略をそのまま流用できますか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1468,7 +1472,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          🧲 フィード広告の予算はすぐ消化されるのにリードが発生しません。何を確認すべきですか？
+          <img class="bpp-icon" src="/assets/icons/magnet.svg" alt="" aria-hidden="true"> フィード広告の予算はすぐ消化されるのにリードが発生しません。何を確認すべきですか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1477,7 +1481,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          📉 中国の検索エンジン利用率は低下傾向のようです。それでも百度検索広告に投資すべきですか？
+          <img class="bpp-icon" src="/assets/icons/trending-down.svg" alt="" aria-hidden="true"> 中国の検索エンジン利用率は低下傾向のようです。それでも百度検索広告に投資すべきですか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1486,7 +1490,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          🧠 中国で生成AIが急速に成長していますが、AIツールは百度広告のパフォーマンスに悪影響を与えますか？
+          <img class="bpp-icon" src="/assets/icons/brain.svg" alt="" aria-hidden="true"> 中国で生成AIが急速に成長していますが、AIツールは百度広告のパフォーマンスに悪影響を与えますか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1495,7 +1499,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          📊 百度におけるCPM、oCPM、eCPMの違いは何ですか？
+          <img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"> 百度におけるCPM、oCPM、eCPMの違いは何ですか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1504,7 +1508,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          🎯 百度キャンペーンではoCPMと手動入札のどちらを使うべきですか？
+          <img class="bpp-icon" src="/assets/icons/target.svg" alt="" aria-hidden="true"> 百度キャンペーンではoCPMと手動入札のどちらを使うべきですか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1513,7 +1517,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          📉 百度のCPMが上がり続けています。何が問題ですか？
+          <img class="bpp-icon" src="/assets/icons/trending-down.svg" alt="" aria-hidden="true"> 百度のCPMが上がり続けています。何が問題ですか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1522,7 +1526,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          📈 CPM上昇は常に悪いことですか？CPMが上がったのにCPAが下がりました。
+          <img class="bpp-icon" src="/assets/icons/trending-up.svg" alt="" aria-hidden="true"> CPM上昇は常に悪いことですか？CPMが上がったのにCPAが下がりました。
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1531,7 +1535,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          🔍 キャンペーンの健全性を評価するために、CPMと併せてどの指標を確認すべきですか？
+          <img class="bpp-icon" src="/assets/icons/search.svg" alt="" aria-hidden="true"> キャンペーンの健全性を評価するために、CPMと併せてどの指標を確認すべきですか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1540,7 +1544,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          💳 百度におけるCPM、CPC、oCPMの違いは何ですか？
+          <img class="bpp-icon" src="/assets/icons/credit-card.svg" alt="" aria-hidden="true"> 百度におけるCPM、CPC、oCPMの違いは何ですか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1560,7 +1564,7 @@
     <div class="faq-list">
       <div class="faq-item">
         <button class="faq-question">
-          🏭 どのB2B業界がBaiduで最も検索トラフィックを獲得していますか？
+          <img class="bpp-icon" src="/assets/icons/factory.svg" alt="" aria-hidden="true"> どのB2B業界がBaiduで最も検索トラフィックを獲得していますか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1569,7 +1573,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          🔍 中国のB2Bバイヤーは実際どのようにサプライヤーを検索していますか？
+          <img class="bpp-icon" src="/assets/icons/search.svg" alt="" aria-hidden="true"> 中国のB2Bバイヤーは実際どのようにサプライヤーを検索していますか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1578,7 +1582,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          🤖 海外のB2B企業もBaiduのAI広告ツールを利用できますか？
+          <img class="bpp-icon" src="/assets/icons/bot.svg" alt="" aria-hidden="true"> 海外のB2B企業もBaiduのAI広告ツールを利用できますか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1587,7 +1591,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          🛒 AiCaiGou（愛購買）とは何ですか？工業製品を出品すべきですか？
+          <img class="bpp-icon" src="/assets/icons/shopping-cart.svg" alt="" aria-hidden="true"> AiCaiGou（愛購買）とは何ですか？工業製品を出品すべきですか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1605,7 +1609,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          💰 B2B企業はどのようにしてBaiduでの顧客獲得コストを削減できますか？
+          <img class="bpp-icon" src="/assets/icons/coins.svg" alt="" aria-hidden="true"> B2B企業はどのようにしてBaiduでの顧客獲得コストを削減できますか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1614,7 +1618,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          📍 B2Bキャンペーンでは中国のどの地域をターゲットにすべきですか？
+          <img class="bpp-icon" src="/assets/icons/map-pin.svg" alt="" aria-hidden="true"> B2Bキャンペーンでは中国のどの地域をターゲットにすべきですか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1623,7 +1627,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          📋 Baidu B2Bマーケティング5ステップ手法とは何ですか？
+          <img class="bpp-icon" src="/assets/icons/clipboard-list.svg" alt="" aria-hidden="true"> Baidu B2Bマーケティング5ステップ手法とは何ですか？
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -1639,7 +1643,7 @@
         <div class="faq-cta-stat"><div class="faq-cta-num">9</div><div class="faq-cta-label">トピックカテゴリ</div></div>
         <div class="faq-cta-stat"><div class="faq-cta-num">24/7</div><div class="faq-cta-label">エキスパートサポート</div></div>
       </div>
-      <h2 style="font-size:1.5rem;font-weight:700;margin-bottom:8px;margin-top:32px;">まだ質問がありますか？ 🙋</h2>
+      <h2 style="font-size:1.5rem;font-weight:700;margin-bottom:8px;margin-top:32px;">まだ質問がありますか？ <img class="bpp-icon" src="/assets/icons/raised-hand.svg" alt="" aria-hidden="true"></h2>
       <p style="font-size:.95rem;color:var(--gray-600);margin-bottom:24px;">パーソナライズされた回答が必要ですか？お気軽にお問い合わせください。</p>
       <a href="/ja/contact" class="btn-primary" style="display:inline-block;">お問い合わせ →</a>
     </div>

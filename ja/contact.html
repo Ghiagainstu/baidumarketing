@@ -449,7 +449,11 @@
       .footer-top { grid-template-columns: 1fr; }
       .footer-bottom { flex-direction: column; text-align: center; }
     }
-  </style>
+  
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
+</style>
 
   <script type="application/ld+json">
 {
@@ -554,7 +558,7 @@
 <div style="position:absolute;bottom:-120px;left:-60px;width:350px;height:350px;background:radial-gradient(circle,rgba(124,58,237,.05) 0%,transparent 70%);pointer-events:none;" aria-hidden="true"></div>
   <div class="container">
     <div class="breadcrumb"><a href="/ja">ホーム</a> / お問い合わせ</div>
-    <div class="hero-badge" style="margin-bottom:16px;">💬 お問い合わせ</div>
+    <div class="hero-badge" style="margin-bottom:16px;"><img class="bpp-icon" src="/assets/icons/message-circle.svg" alt="" aria-hidden="true"> お問い合わせ</div>
     <h1>百度広告を<em>始めませんか</em>？</h1>
     <p>フォームにご入力ください。チームが<strong>1営業日以内</strong>にご連絡いたします。お客様の要件を確認し、<strong>カスタマイズされたプロポーザル</strong>——お客様の状況に応じた戦略を含む——をお送りいたします。</p>
   </div>
@@ -564,35 +568,35 @@
   <div class="container">
     <div class="contact-wrapper">
       <div class="contact-info">
-        <div class="section-label">📬 お問い合わせ</div>
+        <div class="section-label"><img class="bpp-icon" src="/assets/icons/mailbox.svg" alt="" aria-hidden="true"> お問い合わせ</div>
         <h2>百度広告を<br />始めませんか？</h2>
         <p>フォームにご入力ください。チームが<strong>1営業日以内</strong>にご連絡いたします。お客様の要件を確認し、<strong>カスタマイズされたプロポーザル</strong>——お客様の状況に応じた戦略を含む——をお送りいたします。</p>
         <div class="contact-highlights">
           <div class="contact-highlight">
             <div class="ch-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2932E1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,4 12,13 2,4"/></svg></div>
             <div>
-              <div class="ch-label">📧 メール</div>
+              <div class="ch-label"><img class="bpp-icon" src="/assets/icons/mail.svg" alt="" aria-hidden="true"> メール</div>
               <div class="ch-value"><span class="obf-email" data-u="baidu" data-d="baidumarketing.com"></span></div>
             </div>
           </div>
           <div class="contact-highlight">
             <div class="ch-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2932E1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><polyline points="12 9 12 13 15 16"/><line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="2" x2="14.5" y2="3.5"/></svg></div>
             <div>
-              <div class="ch-label">⚡ 返信時間</div>
+              <div class="ch-label"><img class="bpp-icon" src="/assets/icons/zap.svg" alt="" aria-hidden="true"> 返信時間</div>
               <div class="ch-value"><strong>1営業日以内</strong>に返信</div>
             </div>
           </div>
           <div class="contact-highlight">
             <div class="ch-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2932E1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10A15.3 15.3 0 0 1 12 2z"/><ellipse cx="12" cy="12" rx="4" ry="10"/></svg></div>
             <div>
-              <div class="ch-label">🌍 対応対象</div>
+              <div class="ch-label"><img class="bpp-icon" src="/assets/icons/globe-2.svg" alt="" aria-hidden="true"> 対応対象</div>
               <div class="ch-value"><strong>世界中の</strong>企業・エージェンシー対応</div>
             </div>
           </div>
           <div class="contact-highlight">
             <div class="ch-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2932E1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></div>
             <div>
-              <div class="ch-label">🔗 当社の強み</div>
+              <div class="ch-label"><img class="bpp-icon" src="/assets/icons/link.svg" alt="" aria-hidden="true"> 当社の強み</div>
               <div class="ch-value">百度公式＆トップエージェンシーとの<strong>直接接続</strong></div>
             </div>
           </div>
@@ -668,10 +672,10 @@
 <!-- TRUST STRIP -->
 <div style="background: var(--gray-50); border-top: 1px solid var(--gray-200); border-bottom: 1px solid var(--gray-200); padding: 28px 0;">
   <div class="container" style="display: flex; justify-content: center; gap: 40px; flex-wrap: wrap; align-items: center;">
-    <span style="font-size: .85rem; color: var(--gray-600); display: flex; align-items: center; gap: 8px;"><span style="font-size: 1.1rem;">🔒</span> <strong>機密保持</strong> — お客様情報は共有されません</span>
-    <span style="font-size: .85rem; color: var(--gray-600); display: flex; align-items: center; gap: 8px;"><span style="font-size: 1.1rem;">⚡</span> <strong>1営業日以内</strong>に返信</span>
-    <span style="font-size: .85rem; color: var(--gray-600); display: flex; align-items: center; gap: 8px;"><span style="font-size: 1.1rem;">🤝</span> 初回相談<strong>無料</strong></span>
-    <span style="font-size: .85rem; color: var(--gray-600); display: flex; align-items: center; gap: 8px;"><span style="font-size: 1.1rem;">🌍</span> <strong>30ヶ国以上</strong>に対応</span>
+    <span style="font-size: .85rem; color: var(--gray-600); display: flex; align-items: center; gap: 8px;"><span style="font-size: 1.1rem;"><img class="bpp-icon" src="/assets/icons/lock.svg" alt="" aria-hidden="true"></span> <strong>機密保持</strong> — お客様情報は共有されません</span>
+    <span style="font-size: .85rem; color: var(--gray-600); display: flex; align-items: center; gap: 8px;"><span style="font-size: 1.1rem;"><img class="bpp-icon" src="/assets/icons/zap.svg" alt="" aria-hidden="true"></span> <strong>1営業日以内</strong>に返信</span>
+    <span style="font-size: .85rem; color: var(--gray-600); display: flex; align-items: center; gap: 8px;"><span style="font-size: 1.1rem;"><img class="bpp-icon" src="/assets/icons/handshake.svg" alt="" aria-hidden="true"></span> 初回相談<strong>無料</strong></span>
+    <span style="font-size: .85rem; color: var(--gray-600); display: flex; align-items: center; gap: 8px;"><span style="font-size: 1.1rem;"><img class="bpp-icon" src="/assets/icons/globe-2.svg" alt="" aria-hidden="true"></span> <strong>30ヶ国以上</strong>に対応</span>
   </div>
 </div>
 

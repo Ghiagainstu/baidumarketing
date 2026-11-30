@@ -430,7 +430,11 @@
     html[lang="ko"] .nav-cta { font-size: .8rem; padding: 8px 16px; }
     html[lang="ko"] .nav-links a { white-space: nowrap; }
     html[lang="ko"] .nav-cta { font-size: .82rem; padding: 8px 18px; }
-  </style>
+  
+    /* BPP ICONS */
+    .bpp-icon { width: 1.1em; height: 1.1em; vertical-align: -0.15em; display: inline-block; flex-shrink: 0; }
+    [data-theme="dark"] .bpp-icon { filter: brightness(1.15); }
+</style>
 
   <script type="application/ld+json">
 {
@@ -546,19 +550,19 @@
   <div class="container">
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 32px; text-align: center;">
       <div>
-        <div style="font-size: 2.2rem; font-weight: 800; color: var(--blue); line-height: 1;">💰 <span class="counter" data-target="200">0</span>+</div>
+        <div style="font-size: 2.2rem; font-weight: 800; color: var(--blue); line-height: 1;"><img class="bpp-icon" src="/assets/icons/coins.svg" alt="" aria-hidden="true"> <span class="counter" data-target="200">0</span>+</div>
         <div style="font-size: .9rem; color: var(--gray-600); margin-top: 8px; font-weight: 500;">개설된 계정</div>
       </div>
       <div>
-        <div style="font-size: 2.2rem; font-weight: 800; color: var(--blue); line-height: 1;">📊 $<span class="counter" data-target="50">0</span>M+</div>
+        <div style="font-size: 2.2rem; font-weight: 800; color: var(--blue); line-height: 1;"><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"> $<span class="counter" data-target="50">0</span>M+</div>
         <div style="font-size: .9rem; color: var(--gray-600); margin-top: 8px; font-weight: 500;">관리된 광고 지출</div>
       </div>
       <div>
-        <div style="font-size: 2.2rem; font-weight: 800; color: var(--blue); line-height: 1;">🤖 <span class="counter" data-target="30">0</span>%</div>
+        <div style="font-size: 2.2rem; font-weight: 800; color: var(--blue); line-height: 1;"><img class="bpp-icon" src="/assets/icons/bot.svg" alt="" aria-hidden="true"> <span class="counter" data-target="30">0</span>%</div>
         <div style="font-size: .9rem; color: var(--gray-600); margin-top: 8px; font-weight: 500;">평균 비용 절감</div>
       </div>
       <div>
-        <div style="font-size: 2.2rem; font-weight: 800; color: var(--blue); line-height: 1;">⚡ <span class="counter" data-target="72">0</span>시간</div>
+        <div style="font-size: 2.2rem; font-weight: 800; color: var(--blue); line-height: 1;"><img class="bpp-icon" src="/assets/icons/zap.svg" alt="" aria-hidden="true"> <span class="counter" data-target="72">0</span>시간</div>
         <div style="font-size: .9rem; color: var(--gray-600); margin-top: 8px; font-weight: 500;">평균 설정 시간</div>
       </div>
     </div>
@@ -571,7 +575,7 @@
 
       <div class="pricing-card">
         <div class="pricing-tier">일회성</div>
-        <div class="pricing-name">💰 계정 개설</div>
+        <div class="pricing-name"><img class="bpp-icon" src="/assets/icons/coins.svg" alt="" aria-hidden="true"> 계정 개설</div>
         <div class="pricing-price">
           <div class="pricing-amount"><sup>$</sup>100<span style="font-size:1.4rem;font-weight:500">+</span></div>
           <div class="pricing-note">일회성 설정 수수료, 계정당</div>
@@ -590,7 +594,7 @@
       <div class="pricing-card featured">
         <div class="pricing-badge">가장 인기</div>
         <div class="pricing-tier">진행 중</div>
-        <div class="pricing-name">💳 예산 충전</div>
+        <div class="pricing-name"><img class="bpp-icon" src="/assets/icons/credit-card.svg" alt="" aria-hidden="true"> 예산 충전</div>
         <div class="pricing-price">
           <div class="pricing-amount"><span style="font-size:1.6rem;font-weight:600">시작가 </span>2.5%</div>
           <div class="pricing-note">입금액의 · 단계별 요금 가능</div>
@@ -608,7 +612,7 @@
 
       <div class="pricing-card">
         <div class="pricing-tier">월간 서비스 · AI 기반</div>
-        <div class="pricing-name">🤖 캠페인 관리</div>
+        <div class="pricing-name"><img class="bpp-icon" src="/assets/icons/bot.svg" alt="" aria-hidden="true"> 캠페인 관리</div>
         <div class="pricing-price">
           <div class="pricing-amount"><span style="font-size:1.6rem;font-weight:600">시작가 </span>6%</div>
           <div class="pricing-note">월간 광고 지출의 · 시장 최저</div>
@@ -640,7 +644,7 @@
     <div class="faq-mini-list">
       <div class="faq-item">
         <button class="faq-question">
-          💰 광고 예산 외에 수수료가 있나요?
+          <img class="bpp-icon" src="/assets/icons/coins.svg" alt="" aria-hidden="true"> 광고 예산 외에 수수료가 있나요?
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -649,7 +653,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          💳 최소 충전 금액은 얼마인가요?
+          <img class="bpp-icon" src="/assets/icons/credit-card.svg" alt="" aria-hidden="true"> 최소 충전 금액은 얼마인가요?
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -658,7 +662,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          🔓 바이두 계정 개설 비용은 얼마인가요?
+          <img class="bpp-icon" src="/assets/icons/unlock.svg" alt="" aria-hidden="true"> 바이두 계정 개설 비용은 얼마인가요?
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -677,7 +681,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          📊 클릭당 비용은 얼마인가요?
+          <img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"> 클릭당 비용은 얼마인가요?
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -692,7 +696,7 @@
 <!-- CTA -->
 <section style="background: linear-gradient(135deg, var(--blue) 0%, var(--blue-dark) 100%); color: #fff; text-align: center;">
   <div class="container">
-    <h2 style="font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 800; margin-bottom: 16px;">📝 맞춤 견적이 필요하신가요?</h2>
+    <h2 style="font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 800; margin-bottom: 16px;"><img class="bpp-icon" src="/assets/icons/file-text.svg" alt="" aria-hidden="true"> 맞춤 견적이 필요하신가요?</h2>
     <p style="font-size: 1.05rem; opacity: .85; max-width: 500px; margin: 0 auto 32px; line-height: 1.7;">월 $50,000 이상의 기업 예산은 맞춤 가격을 받을 수 있습니다. 상담해 보세요.</p>
     <a href="/ko/contact" class="btn-pricing primary" style="background: #fff; color: var(--blue); max-width: 280px; margin: 0 auto; box-shadow: 0 4px 14px rgba(0,0,0,.2);">맞춤 견적 받기 →</a>
   </div>
