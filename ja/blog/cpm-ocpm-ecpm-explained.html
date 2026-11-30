@@ -205,7 +205,7 @@
     .takeaway-box h3 { font-size: 1.1rem; font-weight: 700; margin-bottom: 12px; color: #2932E1; }
     .takeaway-box ul { list-style: none !important; display: flex; flex-direction: column; gap: 8px; padding-left: 0 !important; margin: 12px 0 0 0; }
     .takeaway-box ul li { font-size: .9rem; line-height: 1.6; padding-left: 24px; position: relative; color: #374151; }
-    .takeaway-box ul li::before { content: '✓'; position: absolute; left: 0; color: #2932E1; font-weight: 700; }
+    .takeaway-box ul li::before { content:''; position: absolute; left: 0; color: #2932E1; font-weight: 700;  display:inline-block; width:1em; height:1em; background:currentColor; -webkit-mask:url('/assets/icons/check.svg') center/contain no-repeat; mask:url('/assets/icons/check.svg') center/contain no-repeat;}
     [data-theme="dark"] .takeaway-box { background: linear-gradient(180deg, #111827 0%, #1E1B4B 100%); border-color: var(--gray-200); }
     [data-theme="dark"] .takeaway-box h3 { color: #818CF8; }
     [data-theme="dark"] .takeaway-box ul li { color: #D1D5DB; }
@@ -404,7 +404,7 @@
       <p>あなたはoCPMで入札し、エンジンはeCPMでランク付けし、市場価格がCPMとして表面化します。この連鎖を正しく理解すれば、トラフィックのコストがなぜその金額になるのか推測する必要がなくなります。</p>
     </div>
 
-    <h2>🔵 CPM：単なる「トラフィックの高さ」ではない</h2>
+    <h2><img class="bpp-icon" src="/assets/icons/blue-circle.svg" alt="" aria-hidden="true"> CPM：単なる「トラフィックの高さ」ではない</h2>
 
     <p>CPM = Cost Per Mille — 1,000インプレッションあたりのコスト。</p>
 
@@ -417,7 +417,7 @@
       <p>「CPMが高すぎるから下げなければ」。これは速度計が高すぎると言っているようなものです。CPMはシグナルです。問うべきは、なぜ高いのか——入札額なのか、ターゲティングなのか、広告品質なのか、です。</p>
     </div>
 
-    <h2>🟣 oCPM：システムとの対話</h2>
+    <h2><img class="bpp-icon" src="/assets/icons/purple-circle.svg" alt="" aria-hidden="true"> oCPM：システムとの対話</h2>
 
     <p>oCPM = Optimized Cost Per Mille — 中国の主要広告プラットフォーム（百度を含む）の大半が使用する入札方式。</p>
 
@@ -430,7 +430,7 @@
       <p>oCPMは十分なコンバージョンデータ（広告グループあたり週30件以上）があるときに最も効果を発揮します。これがないと、システムに効果的な最適化を行うための十分なシグナルがありません。</p>
     </div>
 
-    <h2>🟡 eCPM：誰も見えないエンジン</h2>
+    <h2><img class="bpp-icon" src="/assets/icons/yellow-circle.svg" alt="" aria-hidden="true"> eCPM：誰も見えないエンジン</h2>
 
     <p>eCPM = Effective Cost Per Mille — 百度（および他のすべてのオークションプラットフォーム）が競合広告をランク付けするために使用する指標。</p>
 
@@ -450,7 +450,7 @@
     <table class="comparison-table">
     <tr><th>指標</th><th>誰がコントロールするか</th><th>役割</th><th>最適化できるか</th></tr>
     <tr><td>oCPM</td><td>あなた（広告主）</td><td>入札戦略を設定</td><td><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 目標入札額と予算を設定</td></tr>
-    <tr><td>eCPM</td><td>システム</td><td>オークションで広告をランク付け</td><td>🟡 品質スコアを通じて間接的に</td></tr>
+    <tr><td>eCPM</td><td>システム</td><td>オークションで広告をランク付け</td><td><img class="bpp-icon" src="/assets/icons/yellow-circle.svg" alt="" aria-hidden="true"> 品質スコアを通じて間接的に</td></tr>
     <tr><td>CPM</td><td>市場</td><td>実際に支払う金額を反映</td><td><img class="bpp-icon" src="/assets/icons/x.svg" alt="" aria-hidden="true"> アウトプットであり、レバーではない</td></tr>
     </table>
 

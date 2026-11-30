@@ -213,7 +213,7 @@
     .takeaway-box h3 { font-size: 1.1rem; font-weight: 700; margin-bottom: 12px; color: #2932E1; }
     .takeaway-box ul { list-style: none !important; display: flex; flex-direction: column; gap: 8px; padding-left: 0 !important; margin: 12px 0 0 0; }
     .takeaway-box ul li { font-size: .9rem; line-height: 1.6; padding-left: 24px; position: relative; color: #374151; }
-    .takeaway-box ul li::before { content: '✓'; position: absolute; left: 0; color: #2932E1; font-weight: 700; }
+    .takeaway-box ul li::before { content:''; position: absolute; left: 0; color: #2932E1; font-weight: 700;  display:inline-block; width:1em; height:1em; background:currentColor; -webkit-mask:url('/assets/icons/check.svg') center/contain no-repeat; mask:url('/assets/icons/check.svg') center/contain no-repeat;}
     [data-theme="dark"] .takeaway-box { background: linear-gradient(180deg, #111827 0%, #1E1B4B 100%); border-color: var(--gray-200); }
     [data-theme="dark"] .takeaway-box h3 { color: #818CF8; }
     [data-theme="dark"] .takeaway-box ul li { color: #D1D5DB; }
@@ -375,9 +375,9 @@
     <p>최적화를 시작하기 전에, 이 모델들이 실제로 무엇을 인용하는지 이해해야 합니다. 각 중국 AI 모델은 서로 다른 데이터 소스를 가지고 있습니다.</p>
 
     <table class="comparison-table">
-    <tr><th>🔵 ERNIE (바이두)</th><td>바이두 에코시스템 콘텐츠를 우선. 바이커 엔트리는 어떤 단일 소스보다 가중치가 높음.</td></tr>
-    <tr><th>🟢 DeepSeek</th><td>학술 논문, 산업 보고서, 기술적 깊이가 있는 데이터 분석을 중시.</td></tr>
-    <tr><th>🟠 Doubao (ByteDance)</th><td>뉴스와 소셜 콘텐츠에서 수집. 중국 미디어 보도가 가시성에 직접적 영향.</td></tr>
+    <tr><th><img class="bpp-icon" src="/assets/icons/blue-circle.svg" alt="" aria-hidden="true"> ERNIE (바이두)</th><td>바이두 에코시스템 콘텐츠를 우선. 바이커 엔트리는 어떤 단일 소스보다 가중치가 높음.</td></tr>
+    <tr><th><img class="bpp-icon" src="/assets/icons/green-circle.svg" alt="" aria-hidden="true"> DeepSeek</th><td>학술 논문, 산업 보고서, 기술적 깊이가 있는 데이터 분석을 중시.</td></tr>
+    <tr><th><img class="bpp-icon" src="/assets/icons/orange-circle.svg" alt="" aria-hidden="true"> Doubao (ByteDance)</th><td>뉴스와 소셜 콘텐츠에서 수집. 중국 미디어 보도가 가시성에 직접적 영향.</td></tr>
     </table>
 
     <h3>ERNIE (바이두 원신이언)</h3>

@@ -143,7 +143,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
     .takeaway-box h3 { font-size: 1rem; font-weight: 700; margin-bottom: 12px; color: var(--blue); display: flex; align-items: center; gap: 8px; }
     .takeaway-box ul { list-style: none !important; padding-left: 0 !important; list-style: none; display: flex; flex-direction: column; gap: 8px; padding-left: 0; margin: 0;  !important}
     .takeaway-box ul li { padding-left: 24px !important; font-size: .9rem; line-height: 1.6; padding-left: 20px; position: relative;  !important}
-    .takeaway-box ul li::before { content: '✓'; position: absolute; left: 0; color: var(--blue); font-weight: 700; }
+    .takeaway-box ul li::before { content:''; position: absolute; left: 0; color: var(--blue); font-weight: 700;  display:inline-block; width:1em; height:1em; background:currentColor; -webkit-mask:url('/assets/icons/check.svg') center/contain no-repeat; mask:url('/assets/icons/check.svg') center/contain no-repeat;}
 
     .comparison-table { width: 100%; border-collapse: separate; border-spacing: 0; border-radius: 12px; overflow: hidden; margin: 24px 0; font-size: .9rem; }
     .comparison-table th { background: var(--blue-light); color: var(--blue-dark); font-weight: 600; padding: 14px 18px; text-align: left; }
@@ -627,7 +627,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
 
       <div class="comparison-grid">
         <div class="comparison-card old">
-          <h4>🔴 SEO / 従来型PPC</h4>
+          <h4><img class="bpp-icon" src="/assets/icons/red-circle.svg" alt="" aria-hidden="true"> SEO / 従来型PPC</h4>
           <ul>
             <li><img class="bpp-icon" src="/assets/icons/target.svg" alt="" aria-hidden="true"> キーワードに入札 → SERPに表示</li>
             <li><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"> CTR（クリック率）、品質スコアを最適化</li>
@@ -637,7 +637,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
           </ul>
         </div>
         <div class="comparison-card new">
-          <h4>🟢 GEO / AI最適化</h4>
+          <h4><img class="bpp-icon" src="/assets/icons/green-circle.svg" alt="" aria-hidden="true"> GEO / AI最適化</h4>
           <ul>
             <li><img class="bpp-icon" src="/assets/icons/brain.svg" alt="" aria-hidden="true"> 権威性を構築 → AI回答に登場</li>
             <li><img class="bpp-icon" src="/assets/icons/file-text.svg" alt="" aria-hidden="true"> 構造化・引用可能なコンテンツを作成</li>
@@ -780,17 +780,17 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
         <div class="timeline-chart-inner">
           <div class="timeline-chart-items">
             <div class="timeline-chart-item">
-              <div class="timeline-chart-dot">🔵</div>
+              <div class="timeline-chart-dot"><img class="bpp-icon" src="/assets/icons/blue-circle.svg" alt="" aria-hidden="true"></div>
               <div class="timeline-chart-year">2026年</div>
               <div class="timeline-chart-desc">従来型広告が依然として主力。AIクエリは急速に成長中。スポンサー付きAI回答は初期テスト段階。</div>
             </div>
             <div class="timeline-chart-item">
-              <div class="timeline-chart-dot">🟡</div>
+              <div class="timeline-chart-dot"><img class="bpp-icon" src="/assets/icons/yellow-circle.svg" alt="" aria-hidden="true"></div>
               <div class="timeline-chart-year">2027年</div>
               <div class="timeline-chart-desc">AI回答が重要なクエリに登場。予算がシフトし始める。百度が本格的なAI広告プラットフォームをローンチ。</div>
             </div>
             <div class="timeline-chart-item">
-              <div class="timeline-chart-dot">🟢</div>
+              <div class="timeline-chart-dot"><img class="bpp-icon" src="/assets/icons/green-circle.svg" alt="" aria-hidden="true"></div>
               <div class="timeline-chart-year">2028年以降</div>
               <div class="timeline-chart-desc">AIアシスタントがデフォルトに。従来型検索広告は劇的に縮小。GEOはPPCと同等の重要性に。</div>
             </div>
@@ -809,17 +809,17 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
 
       <div class="budget-bars">
         <div class="budget-bar-item">
-          <div class="budget-bar-label"><span>🔴 維持（PPC）</span> <span>60〜70%</span></div>
+          <div class="budget-bar-label"><span><img class="bpp-icon" src="/assets/icons/red-circle.svg" alt="" aria-hidden="true"> 維持（PPC）</span> <span>60〜70%</span></div>
           <div class="budget-bar-track"><div class="budget-bar-fill blue" style="width:65%"></div></div>
           <div class="budget-bar-note">キャンペーンを継続。競合撤退により効率が改善する可能性あり。CPA（顧客獲得単価）を注意深く監視。</div>
         </div>
         <div class="budget-bar-item">
-          <div class="budget-bar-label"><span>🟡 試行（AIネイティブ）</span> <span>20〜30%</span></div>
+          <div class="budget-bar-label"><span><img class="bpp-icon" src="/assets/icons/yellow-circle.svg" alt="" aria-hidden="true"> 試行（AIネイティブ）</span> <span>20〜30%</span></div>
           <div class="budget-bar-track"><div class="budget-bar-fill amber" style="width:25%"></div></div>
           <div class="budget-bar-note">ローンチ次第、スポンサー付きAI回答と新フォーマットをテスト。早期にKPIを学習。</div>
         </div>
         <div class="budget-bar-item">
-          <div class="budget-bar-label"><span>🟢 投資（GEO）</span> <span>10〜20%</span></div>
+          <div class="budget-bar-label"><span><img class="bpp-icon" src="/assets/icons/green-circle.svg" alt="" aria-hidden="true"> 投資（GEO）</span> <span>10〜20%</span></div>
           <div class="budget-bar-track"><div class="budget-bar-fill green" style="width:15%"></div></div>
           <div class="budget-bar-note">中国語コンテンツ、百度百科、知乎プレゼンス、メディアリレーション。遅効性だが将来の大きなリターン。</div>
         </div>

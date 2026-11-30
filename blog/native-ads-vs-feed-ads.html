@@ -327,7 +327,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
     .concept-card .def { font-size: .95rem; font-style: italic; color: var(--gray-500); margin-bottom: 20px; padding: 12px 16px; background: var(--gray-50); border-radius: 8px; border-left: 3px solid var(--gray-300); line-height: 1.6; }
     .concept-card ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 12px; }
     .concept-card ul li { font-size: .9rem; color: var(--gray-600); line-height: 1.5; padding-left: 24px; position: relative; }
-    .concept-card ul li::before { content: '✓'; position: absolute; left: 0; color: #10B981; font-weight: 700; }
+    .concept-card ul li::before { content:''; position: absolute; left: 0; color: #10B981; font-weight: 700;  display:inline-block; width:1em; height:1em; background:currentColor; -webkit-mask:url('/assets/icons/check.svg') center/contain no-repeat; mask:url('/assets/icons/check.svg') center/contain no-repeat;}
     .concept-card:first-child ul li::before { color: #3B82F6; }
     [data-theme="dark"] .concept-card { background: var(--gray-100); border-color: var(--gray-200); }
     [data-theme="dark"] .concept-card h3 { color: var(--gray-800); }

@@ -207,7 +207,7 @@
     .takeaway-box h3 { font-size: 1.1rem; font-weight: 700; margin-bottom: 12px; color: #2932E1; }
     .takeaway-box ul { list-style: none !important; display: flex; flex-direction: column; gap: 8px; padding-left: 0 !important; margin: 12px 0 0 0; }
     .takeaway-box ul li { font-size: .9rem; line-height: 1.6; padding-left: 24px; position: relative; color: #374151; }
-    .takeaway-box ul li::before { content: '✓'; position: absolute; left: 0; color: #2932E1; font-weight: 700; }
+    .takeaway-box ul li::before { content:''; position: absolute; left: 0; color: #2932E1; font-weight: 700;  display:inline-block; width:1em; height:1em; background:currentColor; -webkit-mask:url('/assets/icons/check.svg') center/contain no-repeat; mask:url('/assets/icons/check.svg') center/contain no-repeat;}
     [data-theme="dark"] .takeaway-box { background: linear-gradient(180deg, #111827 0%, #1E1B4B 100%); border-color: var(--gray-200); }
     [data-theme="dark"] .takeaway-box h3 { color: #818CF8; }
     [data-theme="dark"] .takeaway-box ul li { color: #D1D5DB; }
@@ -368,9 +368,9 @@
 <p>If you are planning to advertise in China, you have probably heard two names over and over: Baidu and Douyin. Baidu is China's dominant search engine. Douyin (the Chinese version of TikTok) is the country's most engaging short-video platform. Both offer advertising. Both reach hundreds of millions of users. But for B2B advertisers, they are fundamentally different tools.</p>
     <p>Choosing the wrong platform does not just waste budget &mdash; it wastes months of effort while your competitors move ahead. Here is a clear, honest comparison to help you decide.</p>
     <div class="vs-header">
-  <div class="side baidu"><div class="icon">🔵</div><div class="name">Baidu</div><div class="desc">Search Intent<br>Users actively look for solutions</div></div>
+  <div class="side baidu"><div class="icon"><img class="bpp-icon" src="/assets/icons/blue-circle.svg" alt="" aria-hidden="true"></div><div class="name">Baidu</div><div class="desc">Search Intent<br>Users actively look for solutions</div></div>
   <div class="vs-badge">VS</div>
-  <div class="side douyin"><div class="icon">🟠</div><div class="name">Douyin</div><div class="desc">Discovery Mode<br>Users passively watch content</div></div>
+  <div class="side douyin"><div class="icon"><img class="bpp-icon" src="/assets/icons/orange-circle.svg" alt="" aria-hidden="true"></div><div class="name">Douyin</div><div class="desc">Discovery Mode<br>Users passively watch content</div></div>
 </div>
 <h2>The Core Difference: Intent vs. Discovery</h2>
     <p>The single most important distinction:</p>
@@ -423,7 +423,7 @@
       <li><strong>Your budget is limited</strong> (more efficient CPL, less content production cost)</li>
     </ul>
     <div class="callout callout-warning">
-  <strong>🟠 Douyin makes sense when:</strong> You sell visually appealing B2C products, brand awareness is the primary goal, you have video production resources, or you are already established in China and want an awareness layer.
+  <strong><img class="bpp-icon" src="/assets/icons/orange-circle.svg" alt="" aria-hidden="true"> Douyin makes sense when:</strong> You sell visually appealing B2C products, brand awareness is the primary goal, you have video production resources, or you are already established in China and want an awareness layer.
 </div>
 <h2>When to Choose Douyin</h2>
     <p>Douyin makes sense when:</p>

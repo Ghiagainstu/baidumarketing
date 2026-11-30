@@ -387,8 +387,8 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
 .vs-col li { font-size: .88rem; line-height: 1.5; padding-left: 20px; position: relative; }
 .vs-col.old li { color: #7F1D1D; }
 .vs-col.new li { color: #065F46; }
-.vs-col.old li::before { content: '✗'; position: absolute; left: 0; color: #EF4444; font-weight: 700; }
-.vs-col.new li::before { content: '✓'; position: absolute; left: 0; color: #10B981; font-weight: 700; }
+.vs-col.old li::before { content:''; position: absolute; left: 0; color: #EF4444; font-weight: 700;  display:inline-block; width:1em; height:1em; background:currentColor; -webkit-mask:url('/assets/icons/x.svg') center/contain no-repeat; mask:url('/assets/icons/x.svg') center/contain no-repeat;}
+.vs-col.new li::before { content:''; position: absolute; left: 0; color: #10B981; font-weight: 700;  display:inline-block; width:1em; height:1em; background:currentColor; -webkit-mask:url('/assets/icons/check.svg') center/contain no-repeat; mask:url('/assets/icons/check.svg') center/contain no-repeat;}
 .vs-divider { display: flex; align-items: center; justify-content: center; padding: 0 16px; }
 .vs-badge { background: var(--gradient-brand); color: #fff; font-size: .75rem; font-weight: 800; padding: 6px 10px; border-radius: 8px; text-transform: uppercase; letter-spacing: .05em; }
 [data-theme="dark"] .vs-col.old { background: rgba(239,68,68,.08); border-color: rgba(239,68,68,.3); }
@@ -425,8 +425,8 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
 .did-list { display: flex; flex-direction: column; gap: 10px; margin: 20px 0; padding: 24px; background: var(--gray-50); border: 1px solid var(--gray-200); border-radius: var(--radius); }
 .did-list-label { font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--gray-400); margin-bottom: 4px; }
 .did-item { display: flex; align-items: center; gap: 10px; font-size: .9rem; color: var(--gray-700); }
-.did-item::before { content: '✓'; width: 22px; height: 22px; border-radius: 50%; background: #D1FAE5; color: #059669; font-size: .75rem; font-weight: 800; display: grid; place-items: center; flex-shrink: 0; }
-.did-item.stale::before { background: #FEF3C7; color: #D97706; content: '✗'; }
+.did-item::before { content:''; width: 22px; height: 22px; border-radius: 50%; background: #D1FAE5; color: #059669; font-size: .75rem; font-weight: 800; display: grid; place-items: center; flex-shrink: 0;  background-image:url('/assets/icons/check.svg'); background-repeat:no-repeat; background-position:center; background-size:70%;}
+.did-item.stale::before { background: #FEF3C7; color: #D97706; content:'';  background-image:url('/assets/icons/x.svg'); background-repeat:no-repeat; background-position:center; background-size:70%;}
 [data-theme="dark"] .did-list { background: var(--gray-100); border-color: var(--gray-200); }
 
 /* Mistake cards */
@@ -549,7 +549,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
     <div class="stats-grid">
         <div class="stat-card"><div class="stat-number"><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 예</div><div class="stat-label"><img class="bpp-icon" src="/assets/icons/megaphone.svg" alt="" aria-hidden="true"> AI는 결국 광고를 게재할 것입니다</div></div>
         <div class="stat-card"><div class="stat-number"><img class="bpp-icon" src="/assets/icons/ban.svg" alt="" aria-hidden="true"> 아니요</div><div class="stat-label"><img class="bpp-icon" src="/assets/icons/shield.svg" alt="" aria-hidden="true"> 바이두식 혼란은 없을 것입니다</div></div>
-        <div class="stat-card"><div class="stat-number"><img class="bpp-icon" src="/assets/icons/rocket.svg" alt="" aria-hidden="true"> 지금</div><div class="stat-label">🟢 유기적 윈도우가 아직 열려있습니다</div></div>
+        <div class="stat-card"><div class="stat-number"><img class="bpp-icon" src="/assets/icons/rocket.svg" alt="" aria-hidden="true"> 지금</div><div class="stat-label"><img class="bpp-icon" src="/assets/icons/green-circle.svg" alt="" aria-hidden="true"> 유기적 윈도우가 아직 열려있습니다</div></div>
       </div>
 
       <div class="callout callout-insight">
@@ -650,7 +650,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
         <div class="timeline-title">⏰ GEO 타임라인: 세 단계</div>
         <div class="timeline">
           <div class="timeline-item">
-            <div class="timeline-dot">🔵</div>
+            <div class="timeline-dot"><img class="bpp-icon" src="/assets/icons/blue-circle.svg" alt="" aria-hidden="true"></div>
             <div>
               <div class="timeline-label">무료 탑승</div>
               <div class="timeline-desc">유기적 언급만. 유료 플레이 없음. 순수 콘텐츠 품질 경쟁.</div>
@@ -658,7 +658,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
             </div>
           </div>
           <div class="timeline-item">
-            <div class="timeline-dot">🟡</div>
+            <div class="timeline-dot"><img class="bpp-icon" src="/assets/icons/yellow-circle.svg" alt="" aria-hidden="true"></div>
             <div>
               <div class="timeline-label">유료 배치</div>
               <div class="timeline-desc">광고 백엔드 출시. 키워드에서 모델 신뢰 점수로 최적화 전환.</div>
@@ -666,7 +666,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
             </div>
           </div>
           <div class="timeline-item">
-            <div class="timeline-dot">🟢</div>
+            <div class="timeline-dot"><img class="bpp-icon" src="/assets/icons/green-circle.svg" alt="" aria-hidden="true"></div>
             <div>
               <div class="timeline-label">완전 통합</div>
               <div class="timeline-desc">AI가 기본 상거래 인터페이스가 됨. 대화형, 네이티브, 유용한 광고.</div>

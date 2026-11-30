@@ -108,12 +108,12 @@ html[lang="ko"] .nav-links a { white-space: nowrap; }
 }
 .article-content li:hover { transform: translateX(6px); box-shadow: 0 6px 20px rgba(41,50,225,.12); border-color: #2932E1; }
 .article-content li::before {
-  content: '✓'; position: absolute; left: 16px; top: 16px;
+  content:''; position: absolute; left: 16px; top: 16px;
   color: #fff; font-weight: 700; font-size: .75rem;
   width: 22px; height: 22px; border-radius: 6px;
   background: linear-gradient(135deg, #2932E1, #4F46E5);
   display: flex; align-items: center; justify-content: center;
-}
+ background-image:url('/assets/icons/check.svg'); background-repeat:no-repeat; background-position:center; background-size:70%;}
 .article-content ol li::before {
   content: counter(list-counter); counter-increment: list-counter;
   font-size: .75rem; width: 22px; height: 22px;

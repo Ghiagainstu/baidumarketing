@@ -285,7 +285,7 @@
     .pricing-divider { height: 1px; background: var(--gray-200); margin: 24px 0; }
     .pricing-features { list-style: none; display: flex; flex-direction: column; gap: 12px; margin-bottom: 28px; }
     .pricing-features li { display: flex; align-items: flex-start; gap: 10px; font-size: .9rem; color: var(--gray-600); }
-    .pricing-features li::before { content: '✓'; color: #fff; background: var(--blue); width: 18px; height: 18px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700; flex-shrink: 0; margin-top: 1px; }
+    .pricing-features li::before { content:''; color: #fff; background: var(--blue); width: 18px; height: 18px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700; flex-shrink: 0; margin-top: 1px;  background-image:url('/assets/icons/check.svg'); background-repeat:no-repeat; background-position:center; background-size:70%;}
     .btn-pricing { display: block; text-align: center; padding: 14px; border-radius: 8px; font-weight: 600; font-size: .95rem; transition: background .2s, color .2s, border-color .2s; width: 100%; }
     .btn-pricing.primary { background: var(--gradient-brand); color: #fff; }
     .btn-pricing.primary:hover { transform: translateY(-1px); box-shadow: 0 4px 16px rgba(41,50,225,.3); }

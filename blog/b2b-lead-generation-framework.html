@@ -333,7 +333,7 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
     .takeaway-box h3 { font-size: 1rem; font-weight: 700; margin-bottom: 12px; color: var(--blue); display: flex; align-items: center; gap: 8px; }
     .takeaway-box ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
     .takeaway-box ul li { font-size: .9rem; line-height: 1.6; padding-left: 20px; position: relative; color: var(--gray-700); }
-    .takeaway-box ul li::before { content: '✓'; position: absolute; left: 0; color: var(--blue); font-weight: 700; }
+    .takeaway-box ul li::before { content:''; position: absolute; left: 0; color: var(--blue); font-weight: 700;  display:inline-block; width:1em; height:1em; background:currentColor; -webkit-mask:url('/assets/icons/check.svg') center/contain no-repeat; mask:url('/assets/icons/check.svg') center/contain no-repeat;}
     [data-theme="dark"] .takeaway-box { background: rgba(99,102,241,.08); border-color: rgba(99,102,241,.2); }
     [data-theme="dark"] .takeaway-box ul li { color: var(--gray-600); }
 
