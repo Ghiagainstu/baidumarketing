@@ -555,73 +555,71 @@
   <section class="article-section">
     <div class="container">
       <article class="article-content">
-      <h2><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"> パニックの瞬間</h2>
-<p>朝9時。Baiduキャンペーンのダッシュボードを確認します。広告費が前週比で一夜にして40%減少。インプレッションが減少し、クリック数も減少。そして、その理由がまったくわかりません。 </p>
-<p>Baiduキャンペーンをリモートで管理する海外広告主にとって、これは繰り返し悪夢です。プラットフォームのアルゴリズム変更？競合に入札負け？アカウント設定を誤って切り替えた？中国語のレポートを読めないまま推測するしかありません。推測している間にも予算は消費され続けます。 </p>
-<h2><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"> Baiduがリリースしたもの（2022年7月）</h2>
-<p>Baiduの検索プロモーションプラットフォームに、全トラフィックで利用可能な<strong>異常変動診断ツール</strong>が追加されました。レポートを手動で探索する代わりに、ツールがキャンペーンを分析し、60秒以内に明確で構造化された回答を提供します。 </p>
 <div class="stats-grid">
-  <div class="stat-card">
-    <div class="stat-icon"><img class="bpp-icon" src="/assets/icons/search.svg" alt="" aria-hidden="true"></div>
-    <div class="stat-number">4つの根本原因カテゴリ</div>
-    <div class="stat-label">アカウント変更、競争、トラフィック、設定</div>
-  </div>
-  <div class="stat-card">
-    <div class="stat-icon">⏱️</div>
-    <div class="stat-number">30〜60秒</div>
-    <div class="stat-label">1分以内に診断完了</div>
-  </div>
-  <div class="stat-card">
-    <div class="stat-icon"><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"></div>
-    <div class="stat-number">3段階の分析</div>
-    <div class="stat-label">トリガー → 入札 → インプレッション/クリック</div>
-  </div>
+  <div class="stat-card"><div class="stat-icon"><img class="bpp-icon" src="/assets/icons/clock.svg" alt="" aria-hidden="true"></div><div class="stat-value">30〜60秒</div><div class="stat-label">診断は1分以内に完了</div></div>
+  <div class="stat-card"><div class="stat-icon"><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"></div><div class="stat-value">3段階</div><div class="stat-label">トリガー → 入札 → 表示/クリック</div></div>
 </div>
-<p><strong>仕組み:</strong></p>
-<p>1. 異常変動を示したキャンペーンまたはoCPC入札戦略を選択 2. 異常日と比較日を指定（変動は20%以上、消費額100元以上、クリック数10以上が必要） 3. 提出ボタンを押す——約60秒以内に完全な診断結果が表示される </p>
-<strong>分析される3段階:</strong>
+
+<p>この診断が便利なのは、「どの段階で止まっているか」を切り分けてくれる点です。いきなり入札を上げる前に、そもそもオークションに出られていないのか、出たが負けているのか、勝ったがクリックされないのか。段階が分かれば、打ち手も一つに絞れます。</p>
+
+<strong>仕組み：</strong>
+<p>1. 異常な変動を示したキャンペーンまたはoCPC入札戦略を選ぶ。2. 異常日と比較日を選ぶ（変動は20%超、支出は100元以上、クリックは10回超）。3. 送信——約60秒で、ツールが完全な診断を返します。</p>
+
+<strong>分析される3つの段階：</strong>
 <table class="comparison-table">
-  <thead>
-    <tr><th>段階</th><th>確認内容</th><th>一般的な修正</th></tr>
-  </thead>
+  <thead><tr><th>段階</th><th>何をチェックするか</th><th>よくある修正</th></tr></thead>
   <tbody>
-    <tr><td>広告トリガー</td><td>オークションに参加できたか？（ターゲティング幅、通過率）</td><td>ターゲティング拡大；除外キーワード確認</td></tr>
-    <tr><td>入札ランキング</td><td>オークションに勝ったか？（品質×入札の競争力）</td><td>入札額増加；広告関連性の改善</td></tr>
-    <tr><td>インプレッション/クリック</td><td>ユーザーはエンゲージしたか？（CTRトレンド）</td><td>クリエイティブ更新；新しいコピーをテスト</td></tr>
+    <tr><td>広告のトリガー</td><td>広告はオークションの対象になったか？（ターゲティング幅、通過率）</td><td>ターゲティングを広げる。除外キーワードを見直す</td></tr>
+    <tr><td>入札ランキング</td><td>オークションに勝ったか？（広告品質 × 入札強度）</td><td>入札を上げる。広告の関連性を高める</td></tr>
+    <tr><td>表示とクリック</td><td>ユーザーは反応したか？（CTRの推移）</td><td>クリエイティブを更新。新しいコピーを試す</td></tr>
   </tbody>
 </table>
-<h2><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"> 各診断ツールの使い分け</h2>
-<p>Baiduには完全な診断ツール群があります。どれを使うべきかの判断が重要です。 </p>
+
+<p>3つの段階は、上流から順に確認します。トリガーで落ちていれば、キーワードやターゲティングの問題。入札で負けていれば、単価か品質の問題。表示されてクリックされないなら、クリエイティブの問題。順番を飛ばすと、的外れな修正をしてしまいます。</p>
+
+<h2><img class="bpp-icon" src="/assets/icons/clock.svg" alt="" aria-hidden="true"> 各診断ツールの使い分け</h2>
+<p>百度には診断ツールが一通り揃っています。どれを使うかを知ることが重要です。</p>
 <table class="comparison-table">
   <thead><tr><th>診断ツール</th><th>最適な用途</th></tr></thead>
   <tbody>
-    <tr><td>インプレッション診断</td><td>インプレッションゼロのキーワード</td></tr>
-    <tr><td>配信管理診断分析</td><td>インプレッションが低いキーワード</td></tr>
-    <tr><td><strong>異常変動診断</strong></td><td><strong>突然のインプレッション/消費額の変動</strong></td></tr>
-    <tr><td>品質度事前チェック</td><td>投下前のキーワード-ランディングページ関連性</td></tr>
+    <tr><td>表示診断</td><td>インプレッションがゼロのキーワード</td></tr>
+    <tr><td>配信診断</td><td>インプレッションが少ないキーワード</td></tr>
+    <tr><td><strong>異常変動診断</strong></td><td><strong>インプレッション/支出の急な低下や急増</strong></td></tr>
+    <tr><td>キーワード品質事前チェック</td><td>公開前のキーワードとランディングページの関連性</td></tr>
   </tbody>
 </table>
 <div class="callout callout-tip">
-  <strong><img class="bpp-icon" src="/assets/icons/lightbulb.svg" alt="" aria-hidden="true"> 実践アドバイス:</strong> 変更を加える前に、まず診断を実行してください。最も多い失敗は、入札、キーワード、ターゲティングを同時に慌てて調整することです。これでは元の問題が隠蔽され、将来の診断が困難になります。
-</div>
-<h2><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"> 海外ブランドにとっての壁</h2>
-<p>診断ツールはBaiduの中国語広告プラットフォーム内にあります。効果的に利用するには、以下が必要です。 1. 十分なデータ履歴のあるBaidu広告アカウント 2. 中国語の診断結論を読める能力 3. 根本原因分析を正しく解釈する専門知識 </p>
-<p>中国語を話すPPCマネージャーがいない海外チームにとって、このツールは読まれないままの貴重なデータを生成します。 </p>
-<h2><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"> BPPが診断をアクションに変える方法</h2>
-<div class="takeaway">
-  <h4><img class="bpp-icon" src="/assets/icons/target.svg" alt="" aria-hidden="true"> BPPのソリューション</h4>
-  <ul>
-    <ul><li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> BPPは週次でBaiduの診断ツールをあなたのキャンペーンで実行——問題になる前に異常を検知</li>
-    <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 中国語の診断レポートを英語のアクションアイテムに翻訳——推測ではなく結論を提供</li>
-    <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 根本原因をトリアージ：設定の修正なら即座に適用；競争シフトなら入札戦略を調整</li>
-    <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> すべての変動と修正を文書化——キャンペーンの履歴が時間とともに知性を構築</li></ul>
-</div>
-<div class="cta-box">
-<h2>Baiduキャンペーンのパフォーマンスがなぜ変動したのか、そして何をすべきかを知りたいですか？</h2>
-<a href="/ja/contact" class="cta-btn">BPPチームに問い合わせる</a>
+  <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/lightbulb.svg" alt="" aria-hidden="true"></span>
+  <div><strong>ヒント：</strong> 変更を加える前に診断を実行してください。最もよくある失敗は、入札・キーワード・ターゲティングを同時にいじってしまい、元の問題を覆い隠してしまうことです。</div>
 </div>
 
-          </article>
+<p>診断の閾値（変動20%超、支出100元以上、クリック10回超）は、ノイズを除くためのものです。小さな変動まで拾うと、かえって本質が見えなくなります。ある程度の大きさの異常に絞ることで、分析が現実的になります。</p>
+
+<h2><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"> 海外ブランドにとっての壁</h2>
+<p>診断ツールは百度の中国語広告プラットフォームの中にあります。効果的に使うには、十分なデータ履歴のある百度広告アカウント、中国語の診断結論を読む力、根本原因分析を正しく解釈する専門性が必要です。</p>
+<p>中国語のPPC担当者がいない海外チームにとって、このツールは貴重なデータを生成しても、読まれずに放置されます。</p>
+
+<p>海外チームがこのツールを使いこなせないのは、機能がないからではなく、中国語の結論を読み解く時間と専門性がないからです。数字は出ても、それが何を意味するかが分からなければ、判断にはつながりません。</p>
+
+<h2><img class="bpp-icon" src="/assets/icons/wrench.svg" alt="" aria-hidden="true"> BPPが診断をアクションに変える方法</h2>
+<div class="takeaway-box">
+  <h4><img class="bpp-icon" src="/assets/icons/target.svg" alt="" aria-hidden="true"> BPPの対応</h4>
+  <ul>
+    <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 百度の診断ツールをキャンペーンに毎週実行し、異常が問題になる前に捉える</li>
+    <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 中国語の診断レポートを英語のアクション項目に翻訳——結論だけを渡す</li>
+    <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 根本原因を仕分け：設定の修正なら即適用、競合の変化なら入札戦略を調整</li>
+    <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> すべての変動と修正を記録——キャンペーン履歴が知見として積み上がる</li>
+  </ul>
+</div>
+
+<p>診断は、問題が起きてからではなく、起きる前に回すほうが効きます。毎週決まった曜日に診断を回し、異常の兆しを早めに捉える。その習慣が、大きな落ち込みを防ぎます。小さな兆しを、大きな事故にしないことが運用の力です。</p>
+
+<div class="cta-box">
+  <h3><img class="bpp-icon" src="/assets/icons/rocket.svg" alt="" aria-hidden="true"> 百度キャンペーンの診断を受ける</h3>
+  <p>アカウントについてお聞かせください。完全な診断を実行し、何が起きているか、どうすればよいかを具体的にお見せします。</p>
+  <a href="/contact" class="cta-btn">BPPに相談する &rarr;</a>
+</div>
+</article>
     </div>
   </section>
 </main>
