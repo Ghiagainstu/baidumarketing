@@ -458,104 +458,62 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
   <section class="article-section">
     <div class="container">
       <article class="article-content">
-<h2>중복 집계의 문제점</h2>
+<h2><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"> 중복 집계의 문제점</h2>
+<p>BPP에서 자주 보는 시나리오입니다. 고객이 바이두에서 '원클릭 채팅 문의'를 전환 목표로 설정합니다. 채팅 위젯과 리드 API 둘 다로 연결하면 더 확실히 측정될 거라고 생각합니다. 결과는? 같은 전환이 두 번 집계됩니다.</p>
+<p>바이두 시스템 안에서는 실제 10건에 대해 oCPC가 20건의 전환으로 인식합니다. 실재하지 않는 지표를 향해 최적화가 이뤄지고, CPA는 실제의 절반으로 보이며, 예산 판단은 부풀려진 데이터에 기댑니다.</p>
+<p>같은 전환 유형에 여러 접근 경로를 쓰는 캠페인은 모두 이 위험에 노출됩니다.</p>
+<p>까다로운 점은, 데이터가 부풀려져 있어도 화면상으로는 '아주 잘 되고 있다'고 보인다는 것입니다. CPA는 절반으로, 전환은 두 배로. 숫자만 보면 예산을 늘리고 싶어집니다. 하지만 그것은 존재하지 않는 성과에 투자하는 것일지도 모릅니다.</p>
 
-<p>BPP에서 자주 목격하는 시나리오입니다. 클라이언트가 바이두에서 '원클릭 채팅 문의'를 전환 목표로 설정합니다. 채팅 위젯과 리드 API 양쪽에서 연결하면 더 확실하게 추적할 수 있을 것이라 생각합니다. 결과는? 동일한 전환이 2번 집계됩니다.</p>
-
-<p>바이두 시스템 내에서 oCPC는 실제 10건의 전환을 20건으로 인식합니다. 존재하지 않는 지표를 향해 최적화가 이루어지고, CPA는 실제의 절반으로 보이며, 예산 판단은 부풀려진 데이터에 기반합니다.</p>
-
-<p>동일한 전환 유형에 여러 접근 방식을 사용하는 모든 캠페인이 이 위험에 직면합니다.</p>
-
-<h2>바이두가 수정한 부분</h2>
-
-<p>2021년 11월부터 바이두의 전환 추적에 <strong>중복 제거 기능</strong>이 내장되었습니다. 동일한 전환 이벤트가 여러 채널을 통해 보고되면, 시스템이 자동으로 중복을 필터링합니다.</p>
-
+<h2><img class="bpp-icon" src="/assets/icons/refresh-cw.svg" alt="" aria-hidden="true"> 바이두가 수정한 부분</h2>
+<p>2021년 11월부터 바이두의 전환 측정에 <strong>중복 제거 기능</strong>이 내장되었습니다. 동일한 전환 이벤트가 여러 채널로 보고되면 시스템이 자동으로 중복을 제외합니다.</p>
 <div class="stats-grid">
-<div class="stat-card">
-<div class="stat-icon"><img class="bpp-icon" src="/assets/icons/search.svg" alt="" aria-hidden="true"></div>
-<div class="stat-number">자동 감지</div>
-<div class="stat-label">중복 전환 이벤트 자동 식별</div>
+  <div class="stat-card"><div class="stat-icon"><img class="bpp-icon" src="/assets/icons/search.svg" alt="" aria-hidden="true"></div><div class="stat-number">자동 감지</div><div class="stat-label">중복 전환을 자동 식별</div></div>
+  <div class="stat-card"><div class="stat-icon"><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"></div><div class="stat-number">깨끗한 데이터</div><div class="stat-label">실제 전환 수를 리포트에 반영</div></div>
+  <div class="stat-card"><div class="stat-icon"><img class="bpp-icon" src="/assets/icons/target.svg" alt="" aria-hidden="true"></div><div class="stat-number">현명한 oCPC</div><div class="stat-label">실재 데이터 기반 알고리즘 최적화</div></div>
 </div>
-<div class="stat-card">
-<div class="stat-icon"><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"></div>
-<div class="stat-number">깨끗한 데이터</div>
-<div class="stat-label">실제 전환 수를 리포트에 반영</div>
-</div>
-<div class="stat-card">
-<div class="stat-icon"><img class="bpp-icon" src="/assets/icons/target.svg" alt="" aria-hidden="true"></div>
-<div class="stat-number">스마트 oCPC</div>
-<div class="stat-label">실제 데이터 기반 알고리즘 최적화</div>
-</div>
-</div>
+<strong>이 기능이 감지하는 흔한 중복 패턴:</strong>
+<ul><li>채팅 도구 인증 + 리드 API로 같은 전환 목표 측정</li><li>같은 페이지 이벤트에서 여러 추적 스크립트가 발화</li><li>크로스 플랫폼 픽셀의 중복</li></ul>
 
-<p><strong>이 기능이 감지하는 일반적인 중복 패턴:</strong></p>
-<ul>
-<li>채팅 도구 인증 + 리드 API로 동일 전환 목표 추적</li>
-<li>동일 페이지 이벤트에서 여러 추적 스크립트 실행</li>
-<li>크로스 플랫폼 픽셀 중복</li>
-</ul>
-
-<h2>캠페인 성과에 미치는 영향</h2>
-
+<h2><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"> 캠페인 성과에 미치는 영향</h2>
 <table class="comparison-table">
-<p><thead></p>
-<p><tr><th>지표</th><th>중복 있음</th><th>중복 제거 후</th></tr></p>
-<p></thead></p>
-<p><tbody></p>
-<p><tr><td>전환 수</td><td>부풀려짐 (2배 이상)</td><td>정확</td></tr></p>
-<p><tr><td>CPA</td><td>인위적으로 낮음</td><td>현실적</td></tr></p>
-<p><tr><td>oCPC 최적화</td><td>존재하지 않는 데이터에 최적화</td><td>실제 행동에 최적화</td></tr></p>
-<p><tr><td>예산 판단</td><td>잘못된 ROI 기반</td><td>실제 ROI 기반</td></tr></p>
-<p></tbody></p>
+  <thead><tr><th>지표</th><th>중복 있음</th><th>중복 제거 후</th></tr></thead>
+  <tbody>
+    <tr><td>전환 수</td><td>부풀려짐(2배 이상)</td><td>정확</td></tr>
+    <tr><td>CPA</td><td>인위적으로 낮음</td><td>현실적</td></tr>
+    <tr><td>oCPC 최적화</td><td>존재하지 않는 데이터에 최적화</td><td>실제 행동에 최적화</td></tr>
+    <tr><td>예산 판단</td><td>잘못된 ROI 기준</td><td>실제 ROI 기준</td></tr>
+  </tbody>
 </table>
-
-<div class="callout tip">
-<p><strong><img class="bpp-icon" src="/assets/icons/lightbulb.svg" alt="" aria-hidden="true"> 실전 조언:</strong> 자동 중복 제거가 도입되었더라도, 분기마다 한 번씩 전환 추적 설정을 감사하세요. 각 전환 목표에 추적 방법이 하나만 있는지 확인하십시오. 이중화는 가용성에 좋지만, 데이터 정확성에는 해롭습니다.</p>
+<div class="callout callout-tip">
+  <span class="callout-icon"><img class="bpp-icon" src="/assets/icons/lightbulb.svg" alt="" aria-hidden="true"></span>
+  <div><strong>실전 조언:</strong> 자동 중복 제거가 도입돼도 분기에 한 번은 전환 측정 설정을 감사하십시오. 각 전환 목표에 측정 방법이 하나뿐인지 확인하세요. 이중화는 가동률에는 좋지만 데이터 정확도에는 나쁩니다.</div>
 </div>
 
-<h2>해외 브랜드가 직면한 장벽</h2>
+<h2><img class="bpp-icon" src="/assets/icons/lock.svg" alt="" aria-hidden="true"> 해외 브랜드가 직면한 장벽</h2>
+<p>바이두의 전환 측정 생태계는 중국 국내용입니다. 적절한 측정을 설정하려면 다음이 필요합니다. 1. 바이두 광고 계정(중국 사업자등록증 필요) 2. 바이두 측정 SDK/API와의 기술적 통합 3. 바이두의 전환 기여 방식에 대한 이해(구글 광고와 다릅니다)</p>
+<p>중국에 현지 법인이 없는 해외 팀에게 1단계만으로도 큰 과제입니다. 즉 깨끗한 전환 데이터는 처음부터 손 닿지 않는 것일 수 있습니다.</p>
+<p>중복 제거 기능이 있어도, 설정이 어긋나 있으면 소용이 없습니다. 결국 중요한 것은 기능이 아니라, 기능이 제대로 작동하도록 세팅하고 점검하는 사람입니다.</p>
 
-<p>바이두의 전환 추적 생태계는 중국 국내용입니다. 적절한 추적을 설정하려면 다음이 필요합니다.</p>
-<ul>
-<li>바이두 광고 계정 (중국 사업자 등록증 필요)</li>
-<li>바이두 추적 SDK/API와의 기술적 연동</li>
-<li>바이두 전환 어트리뷰션 방식에 대한 이해 (Google Ads와 다릅니다)</li>
-</ul>
-
-<p>중국에 현지 법인이 없는 해외 팀에게는 첫 단계부터 큰 장벽입니다. 즉, 깨끗한 전환 데이터는 처음부터 손에 닿지 않는 것입니다.</p>
-
-<h2>BPP가 깨끗한 전환 데이터를 실현하는 방법</h2>
-
-<div class="takeaway">
-<h4><img class="bpp-icon" src="/assets/icons/target.svg" alt="" aria-hidden="true"> BPP의 솔루션</h4>
-<ul>
-<li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 첫날부터 올바른 방법으로 바이두 계정을 개설하고 전환 추적을 설정합니다 -- 1목표 1추적 방식</li>
-<li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 기존 설정을 감사하여 데이터를 왜곡하는 중복 집계 문제를 식별하고 수정합니다</li>
-<li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 바이두 전환 API와 기존 CRM 및 분석 인프라를 연동합니다</li>
-<li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 매월 바이두 전환 데이터와 내부 시스템 데이터를 대조하여 정합성을 검증합니다</li>
-</ul>
+<h2><img class="bpp-icon" src="/assets/icons/handshake.svg" alt="" aria-hidden="true"> BPP가 깨끗한 전환 데이터를 실현하는 방법</h2>
+<div class="takeaway-box">
+  <h4><img class="bpp-icon" src="/assets/icons/target.svg" alt="" aria-hidden="true"> BPP의 해결책</h4>
+  <ul>
+    <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 첫날부터 올바른 방법으로 바이두 계정을 열고 전환 측정을 설정 — 1목표 1측정 방식</li>
+    <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 기존 설정을 감사해 데이터를 왜곡하는 중복 측정 문제를 찾아 수정</li>
+    <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 바이두 전환 API와 기존 CRM·분석 기반을 연동</li>
+    <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 매월 바이두 전환 데이터와 사내 시스템 데이터를 대조해 정합성을 검증</li>
+  </ul>
 </div>
+<p>결국 깨끗한 데이터는 한 번의 설정이 아니라, 계속 확인하는 운영에서 나옵니다. 그 운영이 있으면, 어떤 리포트를 봐도 숫자를 믿고 판단할 수 있습니다.</p>
 
-<p><strong>깨끗한 데이터가 더 현명한 의사결정을 이끕니다. BPP가 당신의 바이두 전환 데이터를 정확하게 유지합니다.</strong></p>
+<p>중복 측정은 눈에 잘 띄지 않습니다. 두 개의 스크립트가 동시에 불을 켜도 화면에는 전환 1건처럼 보이니까요. 문제는 그 숫자를 기준으로 입찰과 예산이 움직인다는 점입니다.</p><p>실무에서는 일단 다 연결해 두자는 유혹이 큽니다. 하지만 측정 경로가 늘어날수록 중복 위험도 커집니다. 하나의 전환 목표에는 하나의 측정 방식, 이 원칙이 가장 안전합니다.</p><p>정리하면 중복 제거는 바이두가 준 안전장치입니다. 하지만 안전장치를 믿기 전에, 그 안전장치가 작동하도록 설정을 정리하는 것이 먼저입니다. 그 순서를 지키는 팀이 데이터를 신뢰할 수 있습니다. 숫자를 믿을 수 있어야 그 위에서 어떤 판단이든 할 수 있으니까요. 데이터의 신뢰가 모든 판단의 시작입니다. 그 시작을 함께 세우는 것이 BPP의 역할입니다.</p>
 
-<p>→ <a href="https://www.baidumarketing.com/contact">BPP 팀에 문의하기</a></p>
-    
-      <div class="takeaway-box">
-        <h3><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 핵심 요약</h3>
-        <ul>
-          <li><strong>로컬 비즈니스:</strong> 바이두 스토어 멤버십이 중소기업에 프리미엄 스토어 가시성과 직접 전화 버튼을 제공합니다.</li>
-          <li><strong>이커머스:</strong> 후이보싱 AI 디지털 휴먼 라이브로 거의 제로 마진 비용으로 24시간 판매가 가능합니다.</li>
-          <li><strong>B2B:</strong> 아이차이거우 + B2B AI 에이전트 + 상장통이 안정적인 조달 리드를 보장합니다.</li>
-          <li><strong>AI 기반:</strong> AI 광고 구축 + 판매자 AI 에이전트가 모든 광고주에게 평등한 기회를 제공합니다.</li>
-        </ul>
-      </div>
-    
-      <div class="cta-box">
-        <h3>2026년 바이두의 새로운 기회를 탐색하세요</h3>
-        <p>2026년 고객 획득 기회 진단 리포트를 무료로 받으시려면 지금 바로 문의하세요.</p>
-        <a href="/ko/contact" class="cta-btn">상담 예약하기 →</a>
-      </div>
-    </article>
+<div class="cta-box">
+  <h3><img class="bpp-icon" src="/assets/icons/rocket.svg" alt="" aria-hidden="true"> 깨끗한 데이터가 더 현명한 결정을 이끕니다</h3>
+  <p>BPP가 귀사의 바이두 전환 데이터를 정확하게 유지합니다.</p>
+  <a href="/contact" class="cta-btn">BPP에 문의하기 &rarr;</a>
+</div>
+</article>
       </div>
   </main>
     <footer>
