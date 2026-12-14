@@ -347,115 +347,81 @@
   <section class="article-section">
     <div class="container">
       <article class="article-content">
-
-
-
-<p>플랫폼 이관 작업은 귀찮은 일이다. 하지만 바이두가 URL 관리 시스템의 불필요한 계층을 삭제할 때, 결과는 더 단순한 캠페인 구조가 된다— 이관 기간을 잘 넘기면.</p>
-
-<strong>2025년 6월 5일</strong>부터, 바이두는 광고 소재 레벨에서 LP URL 설정을 지원하지 않는다. 알아야 할 것과 해야 할 일을 정리한다.
+<p>플랫폼 이관 작업은 대체로 번거롭습니다. 하지만 바이두가 URL 관리 시스템에서 불필요한 계층을 삭제하면, 남는 것은 더 단순한 캠페인 구조입니다 — 이관 기간을 잘 넘긴다는 전제 아래에서요.</p>
+<p><strong>2025년 6월 5일</strong>부터 바이두는 광고 소재 레벨에서 랜딩 페이지 URL 설정을 지원하지 않습니다. 무엇이 바뀌고 무엇을 해야 하는지 정리합니다.</p>
 
 <h2>바이두가 이렇게 하는 이유</h2>
-
-<p>바이두의 URL 우선순위 시스템은 3계층 구조:</p>
-
-<p>```</p>
-<p>키워드 URL > 광고 소재 URL > 광고 그룹 URL</p>
-<p>```</p>
-
-<p>실제로, 많은 광고주가 동일 광고 그룹 내 모든 광고 소재에 같은 URL을 설정한다. 광고 소재 레벨 URL은 불필요한 계층— 복잡성을 늘리고 가치를 추가하지 않음. 삭제로 플랫폼이 단순화되고 바이두의 클릭→전환 예측 모델 정확도가 향상.</p>
+<p>바이두의 URL 우선순위 시스템은 세 계층으로 되어 있습니다.</p>
+<pre><code>키워드 URL &gt; 광고 소재 URL &gt; 광고 그룹 URL</code></pre>
+<p>실제 운영에서는 대부분의 광고주가 같은 광고 그룹 안의 모든 소재에 동일한 URL을 설정합니다. 즉 광고 소재 레벨 URL은 거의 쓰이지 않으면서 설정 항목만 늘리는 상태였습니다. 불필요한 계층을 없애면 플랫폼이 단순해질 뿐 아니라, 바이두의 클릭→전환 예측 모델 정확도도 올라갑니다. 어느 소재가 어느 페이지로 가는지에 대한 모호함이 줄기 때문입니다.</p>
+<p>해외 팀의 눈에는 '또 설정 항목이 늘었다 줄었다'로 보이기 쉽지만, 본질은 데이터 일관성을 높이는 정리입니다.</p>
 
 <h2>이관 스케줄</h2>
-
 <div class="stats-grid">
-  <div class="stat-card">
-    <div class="stat-icon"><img class="bpp-icon" src="/assets/icons/megaphone.svg" alt="" aria-hidden="true"></div>
-    <div class="stat-number">5월 22일</div>
-    <div class="stat-label">종료 예고 발표</div>
-  </div>
-  <div class="stat-card">
-    <div class="stat-icon"><img class="bpp-icon" src="/assets/icons/ban.svg" alt="" aria-hidden="true"></div>
-    <div class="stat-number">6월 5일</div>
-    <div class="stat-label">신규 추가/수정 불가</div>
-  </div>
-  <div class="stat-card">
-    <div class="stat-icon"><img class="bpp-icon" src="/assets/icons/trash.svg" alt="" aria-hidden="true"></div>
-    <div class="stat-number">이관 기간</div>
-    <div class="stat-label">기존 URL 유효, 삭제 가능</div>
-  </div>
+  <div class="stat-card"><div class="stat-icon"><img class="bpp-icon" src="/assets/icons/megaphone.svg" alt="" aria-hidden="true"></div><div class="stat-number">5월 22일</div><div class="stat-label">종료 예고 발표</div></div>
+  <div class="stat-card"><div class="stat-icon"><img class="bpp-icon" src="/assets/icons/ban.svg" alt="" aria-hidden="true"></div><div class="stat-number">6월 5일</div><div class="stat-label">신규 추가/수정 불가</div></div>
+  <div class="stat-card"><div class="stat-icon"><img class="bpp-icon" src="/assets/icons/trash.svg" alt="" aria-hidden="true"></div><div class="stat-number">이관 기간</div><div class="stat-label">기존 URL 유효, 삭제만 가능</div></div>
 </div>
+<p>중요한 것은 6월 5일이 '신규 추가·수정 중지'이지, 기존 URL이 즉시 멈추는 것은 아니라는 점입니다. 다만 기존 URL도 삭제만 가능해지므로, 방치하면 나중에 손댈 수 없게 됩니다.</p>
 
 <h2>어떤 시나리오에 해당하는가?</h2>
-
-<p>| <strong>1</strong> | 광고 소재 URL = 광고 그룹 URL | <img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 조치 불필요. |</p>
-<p>| <strong>2</strong> | 광고 소재 URL = 광고 그룹 URL + 트래킹 파라미터 | <img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"> 광고 그룹 레벨에서 `{creative}` 와일드카드 사용하여 각 광고 소재 추적. |</p>
-<p>| <strong>3</strong> | 광고 소재 URL ≠ 광고 그룹 URL, 그러나 모든 광고 소재에서 동일 URL | <img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"> URL을 광고 그룹 레벨로 이동. |</p>
-<p>| <strong>4</strong> | 각 광고 소재에서 다른 URL | <img class="bpp-icon" src="/assets/icons/wrench.svg" alt="" aria-hidden="true"> 재구성: 1제품 = 1 광고 그룹. URL은 키워드 레벨 또는 광고 그룹 레벨에서 설정. |</p>
-
-<div class="callout tip">
-  <strong><img class="bpp-icon" src="/assets/icons/lightbulb.svg" alt="" aria-hidden="true"> 이관 마감일:</strong> 2025년 6월 5일. 이날 이후, 광고 소재 레벨 URL 신규 추가/수정 불가. 기존 URL은 계속 게재되지만 수정 불가— 삭제만 가능. 지금 이관을 시작하여 강제 중단을 피하세요.
+<table class="comparison-table">
+  <thead><tr><th>시나리오</th><th>현재 설정</th><th>필요한 조치</th></tr></thead>
+  <tbody>
+    <tr><td><strong>1</strong></td><td>소재 URL = 광고 그룹 URL</td><td><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 조치 불필요.</td></tr>
+    <tr><td><strong>2</strong></td><td>소재 URL = 광고 그룹 URL + 추적 파라미터</td><td><img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"> 광고 그룹 레벨에서 <code>{creative}</code> 와일드카드로 소재별 추적.</td></tr>
+    <tr><td><strong>3</strong></td><td>소재 URL ≠ 광고 그룹 URL, 단 모든 소재가 동일 URL</td><td><img class="bpp-icon" src="/assets/icons/alert-triangle.svg" alt="" aria-hidden="true"> URL을 광고 그룹 레벨로 이동.</td></tr>
+    <tr><td><strong>4</strong></td><td>소재마다 다른 URL</td><td><img class="bpp-icon" src="/assets/icons/wrench.svg" alt="" aria-hidden="true"> 재구성: 1제품=1광고 그룹. URL은 키워드 또는 광고 그룹 레벨에서 설정.</td></tr>
+  </tbody>
+</table>
+<p>시나리오 1이면 아무것도 하지 않아도 됩니다. 문제는 2~4이고, 특히 4는 '소재마다 다른 URL'이라는 구성 자체를 손봐야 합니다. 시간이 가장 많이 드는 부분입니다.</p>
+<div class="callout callout-tip">
+  <strong><img class="bpp-icon" src="/assets/icons/lightbulb.svg" alt="" aria-hidden="true"> 이관 마감일:</strong> 2025년 6월 5일. 이날 이후 소재 레벨 URL의 신규 추가·수정은 불가합니다. 기존 URL은 계속 게재되지만 수정은 안 되고 삭제만 가능합니다. 강제 중단을 피하려면 지금 이관을 시작하십십시오.
 </div>
 
 <h2>6월 5일 이후의 변화</h2>
-
 <ul>
-<li><img class="bpp-icon" src="/assets/icons/x.svg" alt="" aria-hidden="true"> 신규 광고 소재 레벨 URL 추가 불가</li>
-<li><img class="bpp-icon" src="/assets/icons/x.svg" alt="" aria-hidden="true"> 기존 광고 소재 레벨 URL 수정 불가</li>
-<li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 기존 광고 소재 레벨 URL 삭제 가능</li>
-<li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 기존 URL은 삭제까지 계속 게재</li>
-<li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 광고 그룹 레벨·키워드 레벨 URL 완전 지원</li>
+  <li><img class="bpp-icon" src="/assets/icons/x.svg" alt="" aria-hidden="true"> 신규 소재 레벨 URL 추가 불가</li>
+  <li><img class="bpp-icon" src="/assets/icons/x.svg" alt="" aria-hidden="true"> 기존 소재 레벨 URL 수정 불가</li>
+  <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 기존 소재 레벨 URL 삭제 가능</li>
+  <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 기존 URL은 삭제 전까지 게재 지속</li>
+  <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 광고 그룹·키워드 레벨 URL은 완전 지원</li>
+</ul>
 
-</ul><h2>실용적인 이관 단계</h2>
+<h2>실용적인 이관 단계</h2>
+<ol>
+  <li><strong>계정을 감사한다.</strong>모든 캠페인을 내보내고 각 광고 그룹이 어느 시나리오인지 확인한다.</li>
+  <li><strong>시나리오 1:</strong>조치 불필요. 이미 광고 그룹 레벨 URL을 일관되게 쓰고 있다.</li>
+  <li><strong>시나리오 2:</strong>광고 그룹 URL에 <code>{creative}</code> 와일드카드를 추가한다. 소재 레벨 URL 없이 추적을 유지한다.</li>
+  <li><strong>시나리오 3:</strong>소재 URL을 광고 그룹 레벨로 복사한 뒤 소재 레벨 URL을 삭제한다.</li>
+  <li><strong>시나리오 4:</strong>가장 큰 작업. 각 광고 그룹이 1제품=1랜딩 페이지가 되도록 재구성하고, 예외는 키워드 레벨에서 URL을 설정한다.</li>
+</ol>
 
+<h2>해외 광고주에게 의미하는 것</h2>
+<p>바이두 PPC를 운영하는 글로벌 브랜드에게 이것은 긍정적 변화입니다. 소재 URL은 해외 마케팅 팀을 혼란시키던 불필요한 복잡성이었습니다. 삭제로 다음 이점이 생깁니다.</p>
 <ul>
-<li><strong>계정 점검.</strong> 모든 캠페인을 내보내고 각 광고 그룹이 어떤 시나리오에 해당하는지 확인.</li>
-
-<li><strong>시나리오 1 계정:</strong> 조치 불필요. 이미 광고 그룹 레벨 URL을 통일적으로 사용.</li>
-
-<li><strong>시나리오 2 계정:</strong> 광고 그룹 URL에 `{creative}` 와일드카드 추가. 광고 소재 레벨 URL 필드 없이 광고 소재별 추적 유지.</li>
-
-<li><strong>시나리오 3 계정:</strong> 광고 소재 URL을 광고 그룹 레벨로 복사. 이후 광고 소재 레벨 URL 삭제.</li>
-
-<li><strong>시나리오 4 계정:</strong> 이것이 가장 대규모 이관. 각 광고 그룹이 1제품 = 1LP를 나타내도록 캠페인 재구성. 예외는 키워드 레벨에서 URL 설정.</li>
-
-</ul><h2>해외 광고주에게 의미하는 것</h2>
-
-<p>바이두 PPC를 운영하는 글로벌 브랜드에게, 이것은 긍정적인 변화다. 광고 소재 URL은 해외 마케팅 팀을 혼란시키는 불필요한 복잡성이었다. 삭제로:</p>
-
-<ul>
-<li><strong>더 단순한 캠페인 구조.</strong> 설정·관리 필드가 1개 감소.</li>
-<li><strong>더 좋은 성능 예측.</strong> 바이두 모델이 더 깨끗한 데이터를 확보하며.</li>
-<li><strong>설정 오류 감소.</strong> 중복이 줄면 URL 불일치도 줄어.</li>
-
-</ul>그러나 이관은 바이두 플랫폼을 이해하고 계정에 접근할 수 있는 담당자가 필요.
+  <li><strong>더 단순한 캠페인 구조.</strong>설정·관리할 필드가 하나 줄어든다.</li>
+  <li><strong>더 나은 성과 예측.</strong>바이두 모델이 더 깨끗한 데이터를 얻는다.</li>
+  <li><strong>설정 오류 감소.</strong>중복이 줄면 URL 불일치도 줄어든다.</li>
+</ul>
+<p>다만 이관에는 바이두 플랫폼을 이해하고 계정에 접근할 수 있는 담당자가 필요합니다.</p>
 
 <h2>BPP의 대응</h2>
-
-<div class="takeaway">
+<div class="takeaway-box">
   <h4><img class="bpp-icon" src="/assets/icons/target.svg" alt="" aria-hidden="true"> 이관 체크리스트</h4>
   <ul>
-    <ul>
-<li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 계정 점검하여 해당 시나리오 확인</li>
-    <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 6월 5일까지 이관 완료하여 중단 방지</li>
-    <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> BPP 관리 계정에서 이관 작업 전담 대행</li>
-  </ul></ul>
+    <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 계정을 감사해 해당 시나리오를 특정한다</li>
+    <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> 중단을 피하려면 6월 5일까지 이관을 마친다</li>
+    <li><img class="bpp-icon" src="/assets/icons/check-circle.svg" alt="" aria-hidden="true"> BPP 관리 계정이면 이관 작업을 전담 대행</li>
+  </ul>
 </div>
-
-<p>BPP가 바이두 계정을 운영하는 경우, 이러한 플랫폼 이관도 BPP가 처리— 중국어 공식 발표를 읽을 필요나 이관 절차를 찾을 필요 없습니다.</p>
-
-<p>자신 또는 다른 업체에서 바이두 광고를 운영하는 경우, 지금 바로 광고 소재 URL 설정을 점검하는 것을 권장합니다. 특히 시나리오 4 계정은 재구성에 시간이 필요.</p>
-
-<strong>잘 관리된 바이두 계정은 플랫폼 변화 시 망가지지 않는— 적응한다.</strong>
-
-<p>→ <a href="https://www.baidumarketing.com/contact">BPP 팀에 문의하기</a></p>
-
-    
-<p>이관은 한 번에 끝나는 작업이 아닙니다. 캠페인 구조가 복잡할수록, 옮겨야 할 URL과 소재가 많을수록 시간이 더 걸립니다. 미리 목록을 만들어 두면 막판에 허둥지둥하는 일을 줄일 수 있습니다.</p>
-
-<div class="takeaway-box"><h3><img class="bpp-icon" src="/assets/icons/clipboard-list.svg" alt="" aria-hidden="true"> 핵심 요약</h3><ul><li>바이두가 URL 관리 시스템의 불필요한 계층을 정리하는 중</li><li>이관 기간을 잘 넘기면 캠페인 구조가 더 단순해짐</li><li>계정별 시나리오를 확인하고 미리 URL 목록을 준비</li><li>잘 관리된 계정은 플랫폼 변화에 적응한다</li></ul></div>
+<p>BPP가 바이두 계정을 운영하면 이런 플랫폼 이관도 BPP가 처리합니다. 중국어 공지를 읽을 필요도, 이관 절차를 찾을 필요도 없습니다.</p>
+<p>직접 또는 다른 업체로 바이두 광고를 운영한다면 지금 소재 URL 설정을 감사하십시오. 특히 시나리오 4 계정은 재구성에 시간이 걸립니다.</p>
+<p><strong>잘 관리된 바이두 계정은 플랫폼이 바뀌어도 무너지지 않는다. 적응한다.</strong></p>
 
 <div class="cta-box">
-  <h3><img class="bpp-icon" src="/assets/icons/rocket.svg" alt="" aria-hidden="true"> URL 이관이 걱정되시나요?</h3>
-  <p>BPP가 바이두 캠페인의 URL 이관과 구조 정리를 대신 처리합니다.</p>
+  <h3><img class="bpp-icon" src="/assets/icons/rocket.svg" alt="" aria-hidden="true"> URL 이관을 맡기시겠습니까?</h3>
+  <p>BPP가 바이두 캠페인의 URL 이관과 구조 정리를 감사부터 재구성까지 대행합니다.</p>
   <a href="/contact" class="cta-btn">BPP에 문의하기 &rarr;</a>
 </div>
 </article>
