@@ -1,6 +1,1 @@
-﻿slug,hard_defect(H2/TBL E/J/K),status
-ai-assistants-vs-baidu,TBL 0/1/0,TODO
-baidu-ocpc-skip-data-accumulation,TBL 2/1/1,TODO
-baidu-search-device-bid-coefficient-retirement,TBL 0/1/0,TODO
-geo-get-brand-cited-by-chinese-ai,TBL 3/4/4,TODO
-geo-monitoring-brand-ai-search,TBL 2/2/3,TODO
+﻿slug,hard_defect,status
