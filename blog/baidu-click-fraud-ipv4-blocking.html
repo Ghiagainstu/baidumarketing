@@ -442,6 +442,22 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
 <div class="callout callout-tip">
   <strong><img class="bpp-icon" src="/assets/icons/lightbulb.svg" alt="" aria-hidden="true"> Pro Tip:</strong> Don't wait for obvious fraud patterns. Set up a weekly audit of your IP click logs. Look for single IPs showing &gt;5 clicks with zero conversions, or IPs from regions outside your targeting. Block early and proactively.
 </div>
+<h2><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"> Click Fraud on Baidu</h2>
+<p>Click fraud is a real and persistent problem on Chinese search platforms. Competitors click your ads to burn your budget. Bots crawl landing pages through paid links. Every fake click wastes money and skews campaign data, because oCPC optimizes toward users who do not exist.</p>
+<p>Baidu's built-in click fraud tool, Shangdun, has long offered IP blocking. Until late 2020 it only supported IPv6 addresses, even though most websites and most malicious traffic in China still ran on IPv4. That left a gap.</p>
+<p>In competitive B2B categories, rivals or agencies working for them sometimes send automated clicks to fight over top placements.</p>
+
+<h2><img class="bpp-icon" src="/assets/icons/refresh-cw.svg" alt="" aria-hidden="true"> What Changed in December 2020</h2>
+<p>Baidu added IPv4 blocking to Shangdun's manual display block. You can now block individual IPv4 addresses or IPv4 ranges, up to three IP blocks.</p>
+<div class="stats-grid">
+  <div class="stat-card"><div class="stat-icon"><img class="bpp-icon" src="/assets/icons/shield.svg" alt="" aria-hidden="true"></div><div class="stat-number">1,000 max</div><div class="stat-label">Total block limit, IP + ID + real-time</div></div>
+  <div class="stat-card"><div class="stat-icon"><img class="bpp-icon" src="/assets/icons/globe.svg" alt="" aria-hidden="true"></div><div class="stat-number">IPv4 + IPv6</div><div class="stat-label">Dual-protocol support</div></div>
+  <div class="stat-card"><div class="stat-icon"><img class="bpp-icon" src="/assets/icons/zap.svg" alt="" aria-hidden="true"></div><div class="stat-number">Near real-time</div><div class="stat-label">Blocks take effect within minutes</div></div>
+</div>
+<p>How it works: find suspicious IPs in click data (repeated clicks, zero conversions, odd patterns), add them to Shangdun's manual block list, and those IPs stop seeing your search ads on desktop and mobile.</p>
+<p>One limitation matters. Shangdun blocks on the IP a user uses to reach Baidu. Because of Baidu's IPv6 rollout, a user can reach Baidu over IPv6 and your landing page over IPv4. In that case the block may not apply, so use real-time IP click blocking to cover those gaps.</p>
+<p>Telling a real repeat visitor from a bot is hard. The same IP can belong to someone genuinely researching or to a script. Block narrowly, working from the logs, rather than cutting off everything that looks odd.</p>
+
 <h2><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"> The Barrier for International Brands</h2>
 <p>lives inside Baidu's advertising backend. Using it requires:</p>
 <ol>

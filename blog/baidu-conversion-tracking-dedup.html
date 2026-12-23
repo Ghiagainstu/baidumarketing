@@ -467,6 +467,26 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92);
 <ul><li>Chat tool authorization + Leads API tracking the same conversion goal</li>
 <li>Multiple tracking scripts firing on the same page event</li>
 <li>Cross-platform pixel overlap</li></ul>
+<h2><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"> The Double-Counting Problem</h2>
+<p>A pattern we see often at BPP: a client sets one-click chat inquiry as a conversion goal on Baidu. They connect both the chat widget and the lead API, thinking two signals are safer than one. The result is the same conversion counted twice.</p>
+<p>Inside Baidu's system, oCPC sees 20 conversions for 10 real inquiries. It optimizes toward numbers that do not exist. CPA looks half its real value, and budget decisions rest on inflated data.</p>
+<p>Any campaign using more than one reporting path for the same conversion type runs this risk.</p>
+<p>The awkward part is that inflated data looks good on a dashboard. Half the CPA, twice the conversions. You want to spend more. But you may be paying for results that never happened.</p>
+
+<h2><img class="bpp-icon" src="/assets/icons/refresh-cw.svg" alt="" aria-hidden="true"> What Baidu Fixed</h2>
+<p>Since November 2021, Baidu's conversion tracking includes deduplication. When the same conversion event is reported through multiple channels, the system removes the duplicate.</p>
+<div class="stats-grid">
+  <div class="stat-card"><div class="stat-icon"><img class="bpp-icon" src="/assets/icons/search.svg" alt="" aria-hidden="true"></div><div class="stat-number">Auto-detect</div><div class="stat-label">Spots duplicate conversions</div></div>
+  <div class="stat-card"><div class="stat-icon"><img class="bpp-icon" src="/assets/icons/chart-bar.svg" alt="" aria-hidden="true"></div><div class="stat-number">Clean data</div><div class="stat-label">Reports the real conversion count</div></div>
+  <div class="stat-card"><div class="stat-icon"><img class="bpp-icon" src="/assets/icons/target.svg" alt="" aria-hidden="true"></div><div class="stat-number">Smarter oCPC</div><div class="stat-label">Optimizes on real data</div></div>
+</div>
+<p>Common duplicate patterns this catches:</p>
+<ul>
+  <li>Chat tool authentication plus lead API reporting the same conversion goal</li>
+  <li>Multiple tracking scripts firing on the same page event</li>
+  <li>Duplicate cross-platform pixels</li>
+</ul>
+
 <h2><img class="bpp-icon" src="/assets/icons/lightbulb.svg" alt="" aria-hidden="true"> Why This Matters for Your Campaign Performance</h2>
 <table class="comparison-table">
   <thead>
