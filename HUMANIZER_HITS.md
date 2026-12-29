@@ -74,3 +74,14 @@
 2. **`Leverage` 出现在行动号召/小标题**（"Leverage Baidu's AI Infrastructure"）——改成 "Use" 更自然，但需确认是否满足客户文案语气。
 3. **不动**：emoji、破折号、弯引号、数字、纪律句（hypothetical/仮定/가정）、视觉组件 class、HTML 标签。
 4. 每处改写只在 `<article class="article-content">` 正文内，且用字节级精确替换 + 写盘前断言。
+
+## 验收结论（2026-12-29）
+
+按「仅改正文语义层、不动标题与站点结构」原则复核剩余命中，实际改写 5 处 / 4 文件：
+
+- `baidu-2025-earnings-geo`：`the entire optimization paradigm shifts` → `the whole way you optimize changes`
+- `baidu-geo-targeting-2026-white-paper`：`is the game-changer for B2B advertisers` → `district-level targeting is the part that matters`
+- `baidu-url-wildcard-guide`：`they unlock insights` → `they show you details`
+- `waic-2026-preview-china-ai-direction`：`new application paradigm` ×2 → 具体表述（main way AI applications are used）
+
+其余命中**豁免保留**：① H2/H3 标题性 `landscape` / `Leverage`（三语标题已 0 差异，不动以免破坏对等）；② 引文里的反面示例 `cutting-edge` / `leverages` / `best-in-class`（故意引用禁用措辞）；③ 普通副词 `certainly` / `absolutely`（非聊天腔）；④ 技术词 `seamless steel pipes`、`no paid unlock tier`、`highest-leverage`。
